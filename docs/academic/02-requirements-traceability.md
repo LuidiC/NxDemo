@@ -46,3 +46,17 @@ ATENDIDO significa evidência suficiente para o requisito descrito. PARCIALMENTE
 Esses números são uma decomposição de rastreabilidade, não uma nota. R01-R24 rastreiam o PDF; U01-U04 isolam a atualização posterior. As referências a exemplos Datasus e Wyllie College são materiais de apoio, sem transformá-los em entregáveis adicionais. Não há confirmação de exclusividade do projeto na turma, acesso ao modelo, entrega no Canvas ou aprovação do Tech Lead.
 
 O smoke HTTP existente satisfaz uma parte técnica do teste mínimo, porém não demonstra a etapa de aceitação remota nem o comportamento central de tarefas. As chamadas HTTP diagnósticas não foram adicionadas como uma nova suíte do produto.
+
+## Atualização da Etapa 02 - 02/12/2026
+
+O quadro e as evidências anteriores permanecem como snapshot histórico da Etapa 01. O estado atual completo foi copiado e atualizado em `evidence/stage02-requirements-status.json`, sem sobrescrever requirements-status.json.
+
+| Item                                     | Estado anterior       | Estado atual          | Evidência                                                                           |
+| ---------------------------------------- | --------------------- | --------------------- | ----------------------------------------------------------------------------------- |
+| R02 - classes/arquivos                   | NÃO ATENDIDO          | ATENDIDO              | 13 arquivos, 10 com lógica, 10 classes                                              |
+| R03 - métodos/funções                    | NÃO ATENDIDO          | ATENDIDO              | 30 implementações por AST                                                           |
+| R08 - unidade na etapa de Commit         | PARCIALMENTE ATENDIDO | PARCIALMENTE ATENDIDO | 63 testes locais; gate remoto continua futuro                                       |
+| R09-R11 - integração/aceitação/validação | PARCIALMENTE ATENDIDO | PARCIALMENTE ATENDIDO | 61 regressões novas e 59 cenários HTTP diagnósticos; suítes formais na 03, CI na 04 |
+| U04 - ambientes prévios                  | PARCIALMENTE ATENDIDO | PARCIALMENTE ATENDIDO | Ambiente local validado; deploy/Docker futuros                                      |
+
+Resumo atual de 28 itens: **4 atendidos, 8 parciais, 9 não atendidos, 5 não validados, 2 não aplicáveis**. Os demais itens mantêm classificação e origem anteriores. Exclusividade acadêmica continua dependente de confirmação externa; a autorização expressa do prompt permitiu executar a Etapa 02 sem inventar essa confirmação. O resultado não representa aprovação acadêmica definitiva.

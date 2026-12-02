@@ -39,3 +39,15 @@ Planejar pitch de até 7 min em 09/12/2026 às 19h conforme atualização fornec
 ## Decisões aguardando aprovação externa
 
 Escopo funcional da Etapa 2; padrão Node/lockfile e correções de segurança; cenários e critérios dos testes; formato final dos três gates; habilitação de Actions; destino gratuito do deploy e uso de GHCR; modelo do PGC e política de releases; entrega de slides; exclusividade do projeto; qualquer merge na main. Este registro não autoriza a execução dessas etapas.
+
+## Decisões da Etapa 02 - 02/12/2026
+
+O prompt desta etapa aprovou a Etapa 01 e autorizou explicitamente a evolução funcional; as decisões anteriores permanecem como histórico de seu escopo.
+
+- **D09 - Branch sucessiva:** feat/02-functional-expansion parte do commit aprovado aa80a7e, sem merge na main, PR, Actions ou push upstream. Autoria LuidiC preservada.
+- **D10 - Validação central:** corpo unknown nas fronteiras, oito interfaces compartilhadas e validação runtime independente. Título 1-200 unidades UTF-16 após trim; campos não permitidos rejeitados também em criação. Atualização inteira validada antes de mutar; nenhum pacote de validação adicionado. Alternativa de nova biblioteca descartada por simplicidade.
+- **D11 - Consultas:** q vazio significa coleção inteira filtrada; normalização de espaços/caixa sem remover acentos. q/status combináveis nos dois endpoints de coleção; parâmetros desconhecidos/repetidos rejeitados. Evita retorno silencioso quando o cliente usa filtro inválido.
+- **D12 - Estado e referências:** único array; cópias defensivas rasas para contrato primitivo; IDs seguros positivos, 400 inválido/404 ausente. Complete/reopen usam update idempotente. Estatísticas calculadas por snapshot, sem contadores redundantes; percentual com duas casas e zero no vazio.
+- **D13 - LF:** atributos de repositório/editor/Prettier, sem alterar Git global. Checkout físico normalizado, sem mudar conteúdo versionado do lockfile/workflow/Docker ou snapshots históricos. Commit puramente de formatação separado.
+- **D14 - Segurança:** audits separados e caminhos npm explain confirmados. Crítico somente dev no snapshot atual; sem mudança de dependências. Alternativas compatíveis e migração major Nx descritas em 08, pendentes de aprovação específica. Não confundir versão raiz corrigida com cópia aninhada vulnerável.
+- **D15 - Evidências:** script AST histórico intacto, contagem após staging, JSONs stage02 separados. Regressões essenciais em Jest e diagnóstico HTTP com asserções; cobertura integral e organização das três categorias ficam para a 03. Documentação 01/05 e evidências originais preservadas; 02/03/04 atualizados por apêndices.

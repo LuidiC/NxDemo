@@ -35,3 +35,9 @@ Usar módulos/providers Nest e injeção de dependências. Query/estatísticas/e
 3. **Lançamento**: depende da Aceitação, somente para evento aprovado em main do fork. Constrói/testa imagem, usa tag imutável baseada em SHA e, se aprovado, versão semântica. GHCR é opção de publicação, com permissões mínimas packages:write no job necessário. Define destino gratuito/container, implanta a mesma imagem por digest, valida health após deploy e conserva evidências/rollback. PR valida gates sem publicar/implantar.
 
 Push automático em main é requisito final; merges continuam condicionados à aprovação explícita. Publicar no registry não é implantar. O destino, acesso, custo zero e disponibilidade serão definidos e validados na Etapa 5. A lista acima não altera workflow nem habilita Actions agora.
+
+## Atualização da Etapa 02 - 02/12/2026
+
+Etapa 01 aprovada pelo Tech Lead conforme autorização fornecida. Etapa 02 implementada e submetida à revisão: quatro serviços, rotas, validação atômica, cópias defensivas, política LF, triagem completa/produção, 30 métodos/funções, 64 testes e 59 cenários HTTP aprovados. O plano anterior permanece como registro histórico; a proposta funcional agora está implementada conforme 06/07.
+
+Próximo passo condicionado à revisão: Etapa 03, separar unidade por serviço, integração TestingModule/AppModule/controllers/armazenamento e aceitação por HTTP de processo real. Cobrir CRUD, busca, filtros, estatísticas, validações, estado, erros e idempotência com fixtures isoladas. Remover posteriormente passWithNoTests, configurar relatórios/cobertura e cleanup por processo próprio. A suíte completa não foi antecipada. Segurança exige rodada seletiva aprovada; CI, Actions e deploy permanecem para 04/05. Apresentação de 09/12/2026 segue planejada, sem evidência de entrega/aprovação final.
