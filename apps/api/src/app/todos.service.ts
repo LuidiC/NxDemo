@@ -1,10 +1,10 @@
-import { Injectable, NotFoundException } from '@nestjs/common';
-import type {
-  CreateTodoDto,
-  Todo,
-  TodoListResponse,
-  UpdateTodoDto,
-} from '@nestjs-template/types';
+import {
+  BadRequestException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+import type { Todo, TodoListResponse } from '@nestjs-template/types';
+import { TodoValidationService } from './todo-validation.service';
 
 @Injectable()
 export class TodosService {
@@ -25,17 +25,21 @@ export class TodosService {
 
   private nextId = 3;
 
+  constructor(private readonly validation: TodoValidationService) {}
+
   findAll(): TodoListResponse {
-    return { data: this.todos, total: this.todos.length };
+    return {
+      data: this.todos.map((todo) => ({ ...todo })),
+      total: this.todos.length,
+    };
   }
 
   findOne(id: number): Todo {
-    const todo = this.todos.find((t) => t.id === id);
-    if (!todo) throw new NotFoundException(`Todo #${id} not found`);
-    return todo;
+    return { ...this.getTodo(id) };
   }
 
-  create(dto: CreateTodoDto): Todo {
+  create(input: unknown): Todo {
+    const dto = this.validation.validateCreate(input);
     const todo: Todo = {
       id: this.nextId++,
       title: dto.title,
@@ -43,19 +47,27 @@ export class TodosService {
       createdAt: new Date().toISOString(),
     };
     this.todos.push(todo);
-    return todo;
+    return { ...todo };
   }
 
-  update(id: number, dto: UpdateTodoDto): Todo {
-    const todo = this.findOne(id);
-    if (dto.title !== undefined) todo.title = dto.title;
-    if (dto.completed !== undefined) todo.completed = dto.completed;
-    return todo;
+  update(id: number, input: unknown): Todo {
+    const dto = this.validation.validateUpdate(input);
+    const todo = this.getTodo(id);
+    Object.assign(todo, dto);
+    return { ...todo };
   }
 
   remove(id: number): void {
-    const index = this.todos.findIndex((t) => t.id === id);
-    if (index === -1) throw new NotFoundException(`Todo #${id} not found`);
-    this.todos.splice(index, 1);
+    this.getTodo(id);
+    this.todos = this.todos.filter((todo) => todo.id !== id);
+  }
+
+  private getTodo(id: number): Todo {
+    if (!Number.isSafeInteger(id) || id <= 0) {
+      throw new BadRequestException('id must be a positive safe integer');
+    }
+    const todo = this.todos.find((item) => item.id === id);
+    if (!todo) throw new NotFoundException(`Todo #${id} not found`);
+    return todo;
   }
 }

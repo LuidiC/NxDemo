@@ -26,3 +26,20 @@ export interface TodoListResponse {
   data: Todo[];
   total: number;
 }
+
+export type TodoStatus = 'pending' | 'completed';
+
+export interface TodoFilterParams {
+  status?: TodoStatus;
+}
+
+export interface TodoSearchParams extends TodoFilterParams {
+  q?: string;
+}
+
+export interface TodoStatistics {
+  total: number;
+  completed: number;
+  pending: number;
+  completionPercentage: number;
+}
