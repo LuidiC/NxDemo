@@ -1,0 +1,41 @@
+# 04 - Decisões técnicas
+
+## D01 - Preservar origem e autoria
+
+Decisão aplicada: fork verdadeiro em LuidiC, clone desse fork e branch `chore/01-project-baseline`. Commits locais usam `LuidiC <130425520+LuidiC@users.noreply.github.com>`, endereço público noreply já configurado. Não acrescentar autor/coautor de IA. Alternativa rejeitada: repositório independente, que perderia vínculo. Consequência: histórico original permanece acessível e alterações são isoladas. Push padrão origin e pushurl local do upstream desabilitado reduzem erro operacional. Nenhuma configuração do repositório original foi modificada.
+
+## D02 - Lockfile e ambiente nativo preservados
+
+Aplicado: npm ci no Windows/PowerShell com Node 24.14.1 já instalado. Nenhuma instalação global de ferramentas, alteração de PATH, dependência, lockfile ou sistema. Node 24 satisfaz as engines efetivas. Alternativas: instalar Node 22 ou usar WSL; desnecessárias para o diagnóstico que passou. Pendente: fixar uma versão compatível entre `.nvmrc`, CI, Docker e types do Node, após aprovação. A família 22 precisa de patch >=22.18 para o tsdown atual.
+
+## D03 - Execução diagnóstica Nx
+
+Aplicado somente aos processos: `NX_NO_CLOUD=true`, `NX_DAEMON=false`, `NX_TUI=false`, `CI=true` e pasta curta exclusiva `NX_SOCKET_DIR` sob o TEMP normal do usuário. Targets executados com `--skip-nx-cache`. Não se alterou nx.json/workflow. O sandbox possuía TEMP longo e rede isolada; comandos autorizados rodaram fora dele quando necessário. Tentativa inicial com `NX_CACHE_PROJECT_GRAPH=false` foi retirada porque impedia o executor de ler o grafo e fazia lint pular enforce-module-boundaries. Build e lint foram repetidos com sucesso real. Não desativar regras para obter verde. Ajuda/skills locais usados; Nx MCP não estava exposto nas ferramentas disponíveis.
+
+## D04 - Documentar falhas antes da evolução
+
+Aplicado: manter código e CI herdados intactos. A falha de formatação, o POST sem título, os alertas npm e a indisponibilidade Docker são resultados da auditoria, não justificativas para alterações funcionais nesta etapa. Não executar audit fix/force nem atualizar dependências em massa. Alternativa de corrigir imediatamente foi descartada pelo escopo. Próxima revisão deve priorizar validação de entrada, testes e triagem de vulnerabilidades conforme alcance real.
+
+## D05 - Contagem conservadora e reproduzível
+
+Aplicado: AST TypeScript em fontes rastreadas do produto, com 9 arquivos totais e 6 com lógica. Configs, testes, suporte, docs e script auditor ficam fora da contagem. Interfaces não contam como métodos e construtores/callbacks não contam. Proposta futura usa quatro novos arquivos de lógica, evitando depender de interpretação favorável sobre barrels/módulos. A origem de scaffold não é tratada como prova de código manual.
+
+## D06 - Segurança das execuções locais
+
+Aplicado: e2e e auditoria HTTP usaram portas livres exclusivas; API encerrada ao fim e portas fechadas verificadas. O teardown herdado usa killPort, portanto não foi executado na porta padrão potencialmente ocupada por terceiros. Nenhuma imagem/registry externo foi publicado, nenhum container alheio foi alterado. Dockerfile foi apenas inspecionado; build diagnóstico falhou por daemon ausente. Prune local foi testado como evidência adicional, sem afirmar validação Linux/Alpine.
+
+## D07 - Actions do fork e revisão
+
+Aplicado: Actions permanece desabilitado conforme estado herdado observado. Não reexecutar jobs conhecidos como falhos, não abrir PR, não fazer merge, não alterar pipeline. Pendente de etapa posterior aprovada: eliminar Cloud obrigatório, separar Commit/Aceitação/Lançamento, habilitar Actions e validar no fork. O start-ci-run anterior ao setup-node/npm ci usa CLI não fixado e falhou com 401; fix-ci não recuperou execução obrigatória.
+
+## D08 - Fonte primária, modelo e apresentação
+
+PDF oficial lido e renderizado integralmente; não copiado ao fork público. Modelo referenciado na p.2, Entregáveis 1: [Plano de Gerenciamento de Configuração](https://docs.google.com/document/d/1SzuuLHqmpD_LtYranE4kIlNmNLzDRQO5/edit). A tentativa de leitura pela ferramenta web não conseguiu acessar a página; isso não prova que o usuário não tenha acesso. Obter com a conta adequada na Etapa 6. Não inventar seções do modelo.
+
+Exemplos de apoio da p.3: [Datasus](https://docs.google.com/document/d/1KuExCMc88oFbcw-Z99qPcN0bUbgR1GTI/edit) e [Wyllie College - RUP](https://docs.google.com/document/d/1yJqHf2Ry-4g-e49XPMpoy94Jdhux47Ruck0NJ1xkIFU/edit). Links identificados nas anotações do PDF; conteúdos não acessados. Links públicos foram reduzidos à forma canônica, sem parâmetros de identificação.
+
+Planejar pitch de até 7 min em 09/12/2026 às 19h conforme atualização fornecida, com demonstração ao vivo e sem obrigatoriedade de apresentar PGC oralmente. Preservar PGC PDF e planejamento dos slides; dispensa de usar slides oralmente não prova dispensa de entregá-los. Pendente: confirmar exclusividade do projeto na turma com responsável/professor. Entrega no Canvas e aprovação final são externas e não foram simuladas.
+
+## Decisões aguardando aprovação externa
+
+Escopo funcional da Etapa 2; padrão Node/lockfile e correções de segurança; cenários e critérios dos testes; formato final dos três gates; habilitação de Actions; destino gratuito do deploy e uso de GHCR; modelo do PGC e política de releases; entrega de slides; exclusividade do projeto; qualquer merge na main. Este registro não autoriza a execução dessas etapas.
