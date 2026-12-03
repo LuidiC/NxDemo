@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "status": "produzido para revisão humana",
+  "pages": 13,
+  "headingCount": 22,
+  "tocEntries": 22,
+  "visualPagesReviewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+  "contentEquivalence": "Todas as sequências textuais do corpo Word estão presentes no PDF após normalização de espaços/pontuação; ilustração conferida visualmente.",
+  "checks": {
+    "a4": true,
+    "tocPagesMatch": true,
+    "allHeadingsMatchOfficialStructure": true,
+    "allMembersOnPrivateCover": true,
+    "noTemplateInstructions": true,
+    "noBlankPages": true,
+    "docxZipIntegrity": true,
+    "templateUnchanged": true
+  },
+  "pending": [
+    "professor",
+    "turma",
+    "campus",
+    "revisão humana final",
+    "entrega Canvas"
+  ],
+  "files": [
+    {
+      "name": "Plano_de_Gerenciamento_de_Configuracao_NxDemo.docx",
+      "format": "DOCX",
+      "bytes": 89656,
+      "pages": 13,
+      "sha256": "545eae33ce70876dd5842b41de1959214395c9e4ab0eabd6475f9686a8012c32",
+      "status": "produzido para revisão humana"
+    },
+    {
+      "name": "Plano_de_Gerenciamento_de_Configuracao_NxDemo.pdf",
+      "format": "PDF",
+      "bytes": 286307,
+      "pages": 13,
+      "sha256": "cb72244bc618c1332fdd79b786c676eb210bd6584e96df19f2aa06e4b81b2405",
+      "status": "produzido para revisão humana"
+    }
+  ]
+}

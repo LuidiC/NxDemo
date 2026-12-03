@@ -67,3 +67,9 @@ PR#1 no fork. Run47004880341: Commit e Aceitação Linux aprovados; run470053531
 ## Atualização Etapa 05 — 03/12/2026
 
 PR#1 integrado por merge118472d após conferir head aprovado; push main run47018188084 success. Branch05 isolada, sem merge autorizado. Release candidato run47111066804: Commit/Aceitação/Docker aprovados; publicação GHCR skipped em PR. Docker local disponível; imagem remota implantada em loopback3105, health/smoke e rollback entre duas imagens comprovados. Matriz atual em evidence/stage05-requirements-status.json; detalhes em15/16/17. GHCR e lançamento completo em push main permanecem pendentes de revisão05. Histórico acima preservado.
+
+## Atualização — Etapa 06 (03/12/2026)
+
+Snapshot atual; as seções anteriores permanecem históricas. PR #2 integrado exclusivamente após autorização e verificação do head aprovado; baseline `9be9418f092f2732a37f1711c69beb30b0d7e034`. Pipeline completo de push main, GHCR e implantação por digest comprovados. PGC Word/PDF produzido para revisão; dados acadêmicos pendentes não foram inventados. Nenhum merge dos PRs posteriores, tag ou GitHub Release nesta etapa.
+
+Decisões: preservar SHA/run/attempt/digest como identidade; registrar label candidate real; propor1.0.0/tagv1.0.0 para auditoria futura. Isolar correção zlib/label no PR3, sem integrar. Gerenciamento coletivo sem atribuições individuais inventadas. PGC usa exatamente estrutura RUP; dados nominais somente em arquivos locais. Publicar conteúdo técnico e hashes, sem modelo original/PDF professor/credenciais/logs pessoais. Artifacts por14dias não equivalem a backup independente.

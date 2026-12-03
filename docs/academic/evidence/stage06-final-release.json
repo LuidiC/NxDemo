@@ -1,0 +1,286 @@
+{
+  "stage": "06",
+  "date": "2026-12-03",
+  "actor": "LuidiC",
+  "baseline": "9be9418f092f2732a37f1711c69beb30b0d7e034",
+  "approvedPr2Head": "737585c02f7eeba220c4ff6c4888166a4f6ad8fd",
+  "mergedAt": "2026-12-03T13:31:51Z",
+  "mainRun": {
+    "id": 47116676326,
+    "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47116676326",
+    "event": "push",
+    "head_sha": "9be9418f092f2732a37f1711c69beb30b0d7e034",
+    "run_attempt": 1,
+    "status": null,
+    "conclusion": "success",
+    "created_at": "2026-12-03T13:31:55Z",
+    "updated_at": "2026-12-03T13:35:45Z"
+  },
+  "jobs": [
+    {
+      "id": 144289409250,
+      "name": "Commit Stage",
+      "conclusion": "success",
+      "started_at": "2026-12-03T13:31:58Z",
+      "completed_at": "2026-12-03T13:32:50Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47116676326/job/144289409250"
+    },
+    {
+      "id": 144289976392,
+      "name": "Acceptance Stage",
+      "conclusion": "success",
+      "started_at": "2026-12-03T13:32:53Z",
+      "completed_at": "2026-12-03T13:33:28Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47116676326/job/144289976392"
+    },
+    {
+      "id": 144290362992,
+      "name": "Release Stage",
+      "conclusion": "success",
+      "started_at": "2026-12-03T13:33:30Z",
+      "completed_at": "2026-12-03T13:34:57Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47116676326/job/144290362992"
+    },
+    {
+      "id": 144291282111,
+      "name": "Publish to GHCR (main only)",
+      "conclusion": "success",
+      "started_at": "2026-12-03T13:35:00Z",
+      "completed_at": "2026-12-03T13:35:44Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47116676326/job/144291282111"
+    }
+  ],
+  "tests": {
+    "unit": 56,
+    "integration": 62,
+    "acceptance": 4,
+    "total": 122,
+    "failed": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "statements": 92.21,
+    "branches": 95.23,
+    "functions": 100,
+    "lines": 92.19
+  },
+  "publication": {
+    "tag": "ghcr.io/luidic/nxdemo:sha-9be9418f092f2732a37f1711c69beb30b0d7e034-run-47116676326-attempt-1",
+    "reference": "ghcr.io/luidic/nxdemo@sha256:a2a0dfc28de788e7e5a5cd7ac4b8659b6f5e7cbb1c7d0fdcc027f4fbda540394",
+    "digest": "sha256:a2a0dfc28de788e7e5a5cd7ac4b8659b6f5e7cbb1c7d0fdcc027f4fbda540394",
+    "status": "success",
+    "imageId": "sha256:6af9e37e990c0cfa1b5a25204c56bab6c40caeed0ff753448f4f12e1afbe8e1f",
+    "at": "2026-12-03T13:35:39.956Z"
+  },
+  "visibility": {
+    "observed": "public",
+    "source": "https://github.com/LuidiC/NxDemo/pkgs/container/nxdemo",
+    "agentChangedSetting": false
+  },
+  "identityVerification": {
+    "configMatchesArchive": true,
+    "layersMatchArchive": true,
+    "labelsMatchArchive": true,
+    "registryManifestVerified": true
+  },
+  "archive": {
+    "file": "image.tar",
+    "sha256": "6945bc839769b701696bde8d3cffbd3eca0d8dfc33d1488d33cc295ca357224a",
+    "bytes": 194568192
+  },
+  "security": {
+    "counts": {
+      "MEDIUM": 1
+    },
+    "findings": [
+      {
+        "target": "/scan/image.tar (alpine 3.24.4)",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "id": "CVE-2026-4738",
+        "package": "zlib",
+        "installed": "1.3.2-r1",
+        "fixed": "1.4-r0",
+        "severity": "MEDIUM"
+      }
+    ],
+    "secrets": [],
+    "blockers": 0
+  },
+  "fullNpmAudit": {
+    "moderate": 34,
+    "high": 0,
+    "critical": 0,
+    "scope": "development plus production; not equivalent to OS image scan"
+  },
+  "smokeCi": {
+    "passed": 10,
+    "results": [
+      {
+        "name": "principal",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "health",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "list",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "create",
+        "status": 201,
+        "passed": true
+      },
+      {
+        "name": "read",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "complete",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "statistics",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "delete",
+        "status": 204,
+        "passed": true
+      },
+      {
+        "name": "missing",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "name": "invalid",
+        "status": 400,
+        "passed": true
+      }
+    ],
+    "durationMs": 45
+  },
+  "smokeLocal": {
+    "passed": 10,
+    "results": [
+      {
+        "name": "principal",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "health",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "list",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "create",
+        "status": 201,
+        "passed": true
+      },
+      {
+        "name": "read",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "complete",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "statistics",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "delete",
+        "status": 204,
+        "passed": true
+      },
+      {
+        "name": "missing",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "name": "invalid",
+        "status": 400,
+        "passed": true
+      }
+    ],
+    "durationMs": 91
+  },
+  "deployment": {
+    "at": "2026-12-03T13:38:23.716Z",
+    "name": "nxdemo-tp1",
+    "containerId": "fd9e9a755da21ef97bdcd08927cac3b743fe3eafaad0e89d28ad7ef1baf639d2",
+    "labels": {
+      "io.github.luidic.nxdemo": "true",
+      "io.github.luidic.nxdemo.artifact": "b880f870315210b1bc3ee94204b1af60a1b777052258fbf9f874bc0bbd0894f9",
+      "io.github.luidic.nxdemo.attempt": "1",
+      "io.github.luidic.nxdemo.node": "24.23.0",
+      "io.github.luidic.nxdemo.run": "47116676326",
+      "org.opencontainers.image.created": "2026-12-03T13:32:44.830Z",
+      "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+      "org.opencontainers.image.revision": "9be9418f092f2732a37f1711c69beb30b0d7e034",
+      "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+      "org.opencontainers.image.version": "1.0.0-candidate"
+    },
+    "readiness": {
+      "url": "http://127.0.0.1:3105",
+      "health": {
+        "status": "ok",
+        "timestamp": "2026-12-03T13:38:23.651Z",
+        "uptime": 5.255385345
+      },
+      "durationMs": 5231
+    }
+  },
+  "deploymentImageReference": "ghcr.io/luidic/nxdemo@sha256:a2a0dfc28de788e7e5a5cd7ac4b8659b6f5e7cbb1c7d0fdcc027f4fbda540394",
+  "version": {
+    "academicProposed": "1.0.0",
+    "actualOciLabel": "1.0.0-candidate",
+    "gitTag": "not-created",
+    "githubRelease": "not-created"
+  },
+  "correctionProposal": {
+    "pr": 3,
+    "url": "https://github.com/LuidiC/NxDemo/pull/3",
+    "head": "a0798bb49de9cc036a563021bba7f0b9fb5e563d",
+    "runId": 47117917975,
+    "merged": false,
+    "jobs": {
+      "commit": "success",
+      "acceptance": "success",
+      "release": "success",
+      "publish": "skipped"
+    },
+    "imageSecurityCounts": {},
+    "imageSecurityBlockers": 0,
+    "smokePassed": 10,
+    "actualLabel": "1.0.0-candidate",
+    "futureMainLabel": "1.0.0; branch-specific path not executed"
+  },
+  "externalPending": [
+    "human review of PGC",
+    "professor/turma/campus",
+    "review PR3 and documentary PR",
+    "final tag/release decision",
+    "Stage07 deliverables and Canvas"
+  ]
+}
