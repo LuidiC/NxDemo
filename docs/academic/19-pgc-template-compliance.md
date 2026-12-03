@@ -33,3 +33,37 @@ Reprodução: cópia convertida em DOCX com estilos/numeração originais; capa,
 | 6 Controle de Software do Subfornecedor e do Fornecedor       | Há componentes externos, sem evidência de fornecedores contratados, contratos comerciais ou SLA. O original joaomarcelocpa/NxDemo é a procedência; autoria/histórico sã... | tabela, texto                                         | PGC técnico §6; Word/PDF     | 13     | Produzido e conferido; revisão humana pendente |
 
 Word/PDF e nomes pessoais não estão neste repositório. Hashes e verificações em [stage06-document-validation.json](evidence/stage06-document-validation.json). A revisão visual não representa aprovação acadêmica ou revisão externa do conteúdo.
+
+## Revisão documental 1.1 — Etapa 07
+
+Cópia do DOCX existente revisada, sem reconstrução do modelo. Seis capítulos e 22 títulos, tabelas, diagrama, hierarquia, numeração, cabeçalho, rodapé e TOC preservados. Word/PDF de 13 páginas conferidos; versão anterior intacta em backup. Ajustados rótulos, espaços, links, SHAs abreviados em tabela e digest copiável sem quebra interna. A tabela de licenças ganhou largura útil para leitura.
+
+| Elemento                                                      | Conteúdo/alteração                                | Página | Estado                                       |
+| ------------------------------------------------------------- | ------------------------------------------------- | ------ | -------------------------------------------- |
+| Capa                                                          | Dados confirmados; campos opcionais omitidos      | 1      | Conferida                                    |
+| Histórico da Revisão                                          | Emissões reais 1.0 e1.1; assistência IA explícita | 2      | Conferido                                    |
+| Índice                                                        | TOC nativo atualizado,22entradas                  | 3      | Conferido                                    |
+| 1 Introdução                                                  | Conteúdo preservado e atualizado conforme a seção | 4      | Conferido; auditoria final externa posterior |
+| 1.1 Objetivo                                                  | Conteúdo preservado e atualizado conforme a seção | 4      | Conferido; auditoria final externa posterior |
+| 1.2 Escopo                                                    | Conteúdo preservado e atualizado conforme a seção | 4      | Conferido; auditoria final externa posterior |
+| 1.3 Definições, Acrônimos e Abreviações                       | Conteúdo preservado e atualizado conforme a seção | 4      | Conferido; auditoria final externa posterior |
+| 1.4 Referências                                               | Conteúdo preservado e atualizado conforme a seção | 5      | Conferido; auditoria final externa posterior |
+| 1.5 Visão Geral                                               | Conteúdo preservado e atualizado conforme a seção | 5      | Conferido; auditoria final externa posterior |
+| 2 Gerenciamento de Configuração de Software                   | Conteúdo preservado e atualizado conforme a seção | 5      | Conferido; auditoria final externa posterior |
+| 2.1 Organização, Responsabilidades e Interfaces               | Conteúdo preservado e atualizado conforme a seção | 6      | Conferido; auditoria final externa posterior |
+| 2.2 Ferramentas, Ambiente e Infra-estrutura                   | Conteúdo preservado e atualizado conforme a seção | 6      | Conferido; auditoria final externa posterior |
+| 3 O Programa de Gerenciamento de Configuração                 | Conteúdo preservado e atualizado conforme a seção | 7      | Conferido; auditoria final externa posterior |
+| 3.1 Identificação da Configuração                             | Conteúdo preservado e atualizado conforme a seção | 7      | Conferido; auditoria final externa posterior |
+| 3.1.1 Métodos de Identificação                                | Conteúdo preservado e atualizado conforme a seção | 7      | Conferido; auditoria final externa posterior |
+| 3.1.2 Linhas de Base do Projeto                               | Conteúdo preservado e atualizado conforme a seção | 8      | Conferido; auditoria final externa posterior |
+| 3.2 Configuração e Controle de Alterações                     | Conteúdo preservado e atualizado conforme a seção | 8      | Conferido; auditoria final externa posterior |
+| 3.2.1 Processamento e Aprovação de Controles de Mudanças      | Conteúdo preservado e atualizado conforme a seção | 9      | Conferido; auditoria final externa posterior |
+| 3.2.2 CCB (Conselho de Controle de Mudanças)                  | Conteúdo preservado e atualizado conforme a seção | 9      | Conferido; auditoria final externa posterior |
+| 3.3 Contabilidade do Status de Configuração                   | Conteúdo preservado e atualizado conforme a seção | 9      | Conferido; auditoria final externa posterior |
+| 3.3.1 Armazenamento de Mídia do Projeto e Processo de Release | Conteúdo preservado e atualizado conforme a seção | 10     | Conferido; auditoria final externa posterior |
+| 3.3.2 Relatórios e Auditorias                                 | Conteúdo preservado e atualizado conforme a seção | 11     | Conferido; auditoria final externa posterior |
+| 4 Marcos                                                      | Conteúdo preservado e atualizado conforme a seção | 12     | Conferido; auditoria final externa posterior |
+| 5 Treinamento e Recursos                                      | Conteúdo preservado e atualizado conforme a seção | 12     | Conferido; auditoria final externa posterior |
+| 6 Controle de Software do Subfornecedor e do Fornecedor       | Conteúdo preservado e atualizado conforme a seção | 13     | Conferido; auditoria final externa posterior |
+
+Validação e hashes: [stage07-document-validation.json](evidence/stage07-document-validation.json). Campos opcionais não exigidos foram omitidos; revisão externa é registrada no manifesto, sem marcação interna no corpo de entrega.

@@ -1,0 +1,309 @@
+{
+  "stage": "07",
+  "date": "2026-12-03",
+  "actor": "LuidiC",
+  "previousSoftwareBaseline": "9be9418f092f2732a37f1711c69beb30b0d7e034",
+  "approvedPr3Head": "a0798bb49de9cc036a563021bba7f0b9fb5e563d",
+  "softwareBaseline": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+  "mergedPr": "https://github.com/LuidiC/NxDemo/pull/3",
+  "mainRun": {
+    "id": 47129723144,
+    "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47129723144",
+    "head_sha": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+    "run_attempt": 1,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-03T14:42:16Z",
+    "updated_at": "2026-12-03T14:46:03Z"
+  },
+  "workflowWindowSeconds": 227,
+  "jobs": [
+    {
+      "id": 144335793687,
+      "name": "Commit Stage",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T14:42:19Z",
+      "completed_at": "2026-12-03T14:43:12Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47129723144/job/144335793687"
+    },
+    {
+      "id": 144336440775,
+      "name": "Acceptance Stage",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T14:43:15Z",
+      "completed_at": "2026-12-03T14:43:59Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47129723144/job/144336440775"
+    },
+    {
+      "id": 144336979896,
+      "name": "Release Stage",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T14:44:02Z",
+      "completed_at": "2026-12-03T14:45:22Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47129723144/job/144336979896"
+    },
+    {
+      "id": 144337947233,
+      "name": "Publish to GHCR (main only)",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T14:45:25Z",
+      "completed_at": "2026-12-03T14:46:03Z",
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47129723144/job/144337947233"
+    }
+  ],
+  "tests": {
+    "unit": {
+      "passed": 56,
+      "failed": 0,
+      "skipped": 0
+    },
+    "integration": {
+      "passed": 62,
+      "failed": 0,
+      "skipped": 0
+    },
+    "acceptance": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "totalTests": 122,
+  "coverage": {
+    "statements": 92.21,
+    "branches": 95.23,
+    "functions": 100,
+    "lines": 92.19
+  },
+  "securityImage": {
+    "counts": {},
+    "findings": [],
+    "secrets": [],
+    "blockers": 0
+  },
+  "fullNpmAudit": {
+    "moderate": 34,
+    "high": 0,
+    "critical": 0,
+    "scope": "development plus production; distinct from image scan"
+  },
+  "npmProductionAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "archive": {
+    "file": "image.tar",
+    "sha256": "0479f92a560c404eebe08dfd018a91ba17e59942fbf80c2c803c0d8122e4537d",
+    "bytes": 194678272
+  },
+  "artifactMetadata": {
+    "checkoutSha": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+    "headSha": null,
+    "runId": "47129723144",
+    "runAttempt": "1",
+    "node": "v24.23.0",
+    "npm": "npm/11.21.3 node/v24.23.0 linux x64 workspaces/false ci/github-actions/dotcom-hosted",
+    "builtAt": "2026-12-03T14:43:06.053Z",
+    "manifestSha256": "913d6d5808221b85190700485632d3c5f1cb84a62157b15abe8542d9837145f6"
+  },
+  "image": {
+    "id": "sha256:6731a6570cbff03b92f067ff3623ab528bf8bd547e2c5ff2a66d9a6b7d800eb6",
+    "tag": "nxdemo:sha-dca43bd1251d27f32999ffd1087c8c7a8ec26be2-run-47129723144-attempt-1",
+    "size": 188748321,
+    "labels": {
+      "io.github.luidic.nxdemo": "true",
+      "io.github.luidic.nxdemo.artifact": "913d6d5808221b85190700485632d3c5f1cb84a62157b15abe8542d9837145f6",
+      "io.github.luidic.nxdemo.attempt": "1",
+      "io.github.luidic.nxdemo.node": "24.23.0",
+      "io.github.luidic.nxdemo.run": "47129723144",
+      "org.opencontainers.image.created": "2026-12-03T14:43:06.053Z",
+      "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+      "org.opencontainers.image.revision": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+      "org.opencontainers.image.version": "1.0.0"
+    },
+    "user": "node",
+    "base": "node:24.23.0-alpine3.24@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c",
+    "configDigest": "sha256:6731a6570cbff03b92f067ff3623ab528bf8bd547e2c5ff2a66d9a6b7d800eb6"
+  },
+  "publication": {
+    "tag": "ghcr.io/luidic/nxdemo:sha-dca43bd1251d27f32999ffd1087c8c7a8ec26be2-run-47129723144-attempt-1",
+    "reference": "ghcr.io/luidic/nxdemo@sha256:b8c1c2bf89e29951888b7d6383982db166a478d29cfe5a4f8a20c3c38a84f649",
+    "digest": "sha256:b8c1c2bf89e29951888b7d6383982db166a478d29cfe5a4f8a20c3c38a84f649",
+    "status": "success",
+    "imageId": "sha256:6731a6570cbff03b92f067ff3623ab528bf8bd547e2c5ff2a66d9a6b7d800eb6",
+    "at": "2026-12-03T14:45:59.451Z"
+  },
+  "imageIdentityVerified": {
+    "tarSha256": true,
+    "configDigestMatches": true,
+    "rootFsLayersMatch": true,
+    "labelsMatch": true,
+    "registryManifestMatches": true
+  },
+  "smokeCi": {
+    "passed": 10,
+    "results": [
+      {
+        "name": "principal",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "health",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "list",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "create",
+        "status": 201,
+        "passed": true
+      },
+      {
+        "name": "read",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "complete",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "statistics",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "delete",
+        "status": 204,
+        "passed": true
+      },
+      {
+        "name": "missing",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "name": "invalid",
+        "status": 400,
+        "passed": true
+      }
+    ],
+    "durationMs": 49
+  },
+  "deployment": {
+    "at": "2026-12-03T14:48:49.077Z",
+    "name": "nxdemo-tp1",
+    "containerId": "8fa26a91fb7b7bfeeda399d714a017d25e17a362e51d702859ff853fed60a8f1",
+    "labels": {
+      "io.github.luidic.nxdemo": "true",
+      "io.github.luidic.nxdemo.artifact": "913d6d5808221b85190700485632d3c5f1cb84a62157b15abe8542d9837145f6",
+      "io.github.luidic.nxdemo.attempt": "1",
+      "io.github.luidic.nxdemo.node": "24.23.0",
+      "io.github.luidic.nxdemo.run": "47129723144",
+      "org.opencontainers.image.created": "2026-12-03T14:43:06.053Z",
+      "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+      "org.opencontainers.image.revision": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+      "org.opencontainers.image.version": "1.0.0"
+    },
+    "readiness": {
+      "url": "http://127.0.0.1:3105",
+      "health": {
+        "status": "ok",
+        "timestamp": "2026-12-03T14:48:49.011Z",
+        "uptime": 5.21400688
+      },
+      "durationMs": 5195
+    }
+  },
+  "smokeLocal": {
+    "passed": 10,
+    "results": [
+      {
+        "name": "principal",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "health",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "list",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "create",
+        "status": 201,
+        "passed": true
+      },
+      {
+        "name": "read",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "complete",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "statistics",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "name": "delete",
+        "status": 204,
+        "passed": true
+      },
+      {
+        "name": "missing",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "name": "invalid",
+        "status": 400,
+        "passed": true
+      }
+    ],
+    "durationMs": 84
+  },
+  "versions": {
+    "softwareDelivery": "1.0.0",
+    "actualOciLabel": "1.0.0",
+    "npmPrivateManifest": "0.0.0 inherited; no npm publication",
+    "document": "1.1",
+    "gitTag": "not created; Stage08",
+    "githubRelease": "not published; Stage08",
+    "academicCandidateSha": "selected documentary head, recorded in external delivery manifest"
+  },
+  "backup": {
+    "retrievedArtifacts": 6,
+    "tarPreserved": true,
+    "integrityVerified": true,
+    "organization": "software SHA/run/attempt",
+    "retentionDays": 14,
+    "expiresOn": "2026-12-17",
+    "independentOffsiteBackup": false
+  }
+}

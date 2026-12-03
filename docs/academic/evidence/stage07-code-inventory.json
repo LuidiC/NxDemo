@@ -1,0 +1,152 @@
+{
+  "typescript": "6.0.3",
+  "inventory": [
+    {
+      "file": "apps/api/src/app/app.controller.ts",
+      "classes": 1,
+      "methods": 1,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": ["getData"],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/app.module.ts",
+      "classes": 1,
+      "methods": 0,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": [],
+      "hasImplementedLogic": false
+    },
+    {
+      "file": "apps/api/src/app/app.service.ts",
+      "classes": 1,
+      "methods": 1,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": ["getData"],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/health.controller.ts",
+      "classes": 1,
+      "methods": 1,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": ["check"],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/todo-query.service.ts",
+      "classes": 1,
+      "methods": 2,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": ["search", "filterByStatus"],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/todo-state.service.ts",
+      "classes": 1,
+      "methods": 2,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": ["complete", "reopen"],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/todo-statistics.service.ts",
+      "classes": 1,
+      "methods": 3,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": ["getStatistics", "countPending", "countCompleted"],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/todo-validation.service.ts",
+      "classes": 1,
+      "methods": 4,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": [
+        "validateCreate",
+        "validateUpdate",
+        "getRecord",
+        "validateTitle"
+      ],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/todos.controller.ts",
+      "classes": 1,
+      "methods": 9,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": [
+        "findAll",
+        "search",
+        "getStatistics",
+        "complete",
+        "reopen",
+        "findOne",
+        "create",
+        "update",
+        "remove"
+      ],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/app/todos.service.ts",
+      "classes": 1,
+      "methods": 6,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": [
+        "findAll",
+        "findOne",
+        "create",
+        "update",
+        "remove",
+        "getTodo"
+      ],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "apps/api/src/main.ts",
+      "classes": 0,
+      "methods": 0,
+      "functions": 1,
+      "interfaces": 0,
+      "implemented": ["bootstrap"],
+      "hasImplementedLogic": true
+    },
+    {
+      "file": "packages/types/src/index.ts",
+      "classes": 0,
+      "methods": 0,
+      "functions": 0,
+      "interfaces": 0,
+      "implemented": [],
+      "hasImplementedLogic": false
+    },
+    {
+      "file": "packages/types/src/lib/types.ts",
+      "classes": 0,
+      "methods": 0,
+      "functions": 0,
+      "interfaces": 8,
+      "implemented": [],
+      "hasImplementedLogic": false
+    }
+  ],
+  "totals": {
+    "productionFiles": 13,
+    "logicFiles": 10,
+    "classes": 10,
+    "methods": 29,
+    "functions": 1,
+    "interfaces": 8
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-03",
+  "originalRepository": "https://github.com/joaomarcelocpa/NxDemo",
+  "fork": "https://github.com/LuidiC/NxDemo",
+  "originalSha": "2b777cc80649a29b4ffb8cca5384a74710d05e27",
+  "originalHistoryChecked": {
+    "2b777cc80649a29b4ffb8cca5384a74710d05e27": [],
+    "09d45dda0d2918ea77ae2f3200d27aecaa957ad3": [],
+    "4021dd4ac2438439188710709d765a7155927b57": [],
+    "dfb02e535668d6c5e0a819732ee6ef75bb5fe511": []
+  },
+  "currentTrackedLicenseOrNoticeFiles": [],
+  "rootManifestLicense": "MIT",
+  "rootPackagePrivate": true,
+  "rootPackageVersion": "0.0.0",
+  "softwareDeliveryVersion": "1.0.0",
+  "attribution": "Original repository link and Git history preserved; existing notices retained",
+  "selectedDependencies": [
+    {
+      "name": "nx",
+      "version": "23.3.3",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "319bb498e9c7ea7dd4a77ed3d304aa0e92828bee64f54d739763841b99ca22a5"
+    },
+    {
+      "name": "@nestjs/common",
+      "version": "11.2.12",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "8905e078668118db0ce04c861c18bd47f296d346439cb17f32f335d24e250668"
+    },
+    {
+      "name": "@nestjs/core",
+      "version": "11.2.12",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "d988e07fc4db6851f3dd3268be28ed157c9dc0df8fcefeda78fac9a405d3a076"
+    },
+    {
+      "name": "@nestjs/platform-express",
+      "version": "11.2.12",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "ec2f8df6b7787ee64fafff97069290465daf7b2c39e7b3643084d6fa45091ce8"
+    },
+    {
+      "name": "jest",
+      "version": "30.3.0",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "1694798d46c53950c49b0082ff5c39ab25d3e4a6c05defce3cb8cdcdfe74effb"
+    },
+    {
+      "name": "tsdown",
+      "version": "0.22.14",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "1ef178ae72781309fc9a563ccbe88804a3682e7aeaa31cba148d589502009155"
+    },
+    {
+      "name": "eslint",
+      "version": "9.39.5",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "361210aa42b55fd814c48a01e3724559ec6f0f3e1c021d0f8aa2e8b00276060e"
+    },
+    {
+      "name": "prettier",
+      "version": "3.6.2",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "b7745c082cb15e870748816bbfdc584867644a81be2cd3c17f91647c1c9a0a66"
+    },
+    {
+      "name": "axios",
+      "version": "1.20.0",
+      "license": "MIT",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "cc221510be6315b0ebf648d7e4346680e47a828fafcbb9cc141922d2d219761e"
+    },
+    {
+      "name": "typescript",
+      "version": "6.0.3",
+      "license": "Apache-2.0",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "9332e97c30d3e53ed54910b89207ed657fb444066484df6e5b6965bf130865e9"
+    },
+    {
+      "name": "rxjs",
+      "version": "7.8.2",
+      "license": "Apache-2.0",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "2399f5d968d1d693ecd206e7972fd26cb7e3daa45931ecc12202b3a924be38b7"
+    },
+    {
+      "name": "reflect-metadata",
+      "version": "0.2.2",
+      "license": "Apache-2.0",
+      "source": "installed package.json resolved from lockfile",
+      "manifestSha256": "e0f6d5cf809e02e338f501d3030e917fa57e3a10044387de890cbf142b4f4083"
+    }
+  ],
+  "authorization": {
+    "authorGithub": "joaomarcelocpa",
+    "confirmedBy": "responsável pelo grupo",
+    "scope": [
+      "uso acadêmico",
+      "modificação",
+      "redistribuição acadêmica",
+      "fork",
+      "pipeline CI/CD",
+      "entrega ao professor"
+    ],
+    "evidenceType": "declaração registrada na conversa pelo responsável do grupo",
+    "authorizationDate": null,
+    "authorizationMedium": null,
+    "formalDocumentCreated": false,
+    "newLicenseCreated": false
+  },
+  "academicExclusivity": "not confirmed",
+  "limits": "Review of provenance, manifests, tracked history and selected notices; not an exhaustive legal audit of transitive dependencies."
+}
