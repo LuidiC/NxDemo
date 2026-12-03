@@ -48,3 +48,5 @@ Thumbs.db
 /reports
 
 /artifact
+
+/deploy/deployment-state*.json
