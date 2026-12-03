@@ -57,3 +57,15 @@ PR#1 no fork. Run47004880341: Commit e Aceitação Linux aprovados; run470053531
 ## Atualização Etapa 05 — 03/12/2026
 
 PR#1 integrado por merge118472d após conferir head aprovado; push main run47018188084 success. Branch05 isolada, sem merge autorizado. Release candidato run47111066804: Commit/Aceitação/Docker aprovados; publicação GHCR skipped em PR. Docker local disponível; imagem remota implantada em loopback3105, health/smoke e rollback entre duas imagens comprovados. Matriz atual em evidence/stage05-requirements-status.json; detalhes em15/16/17. GHCR e lançamento completo em push main permanecem pendentes de revisão05. Histórico acima preservado.
+
+## Atualização — Etapa 06 (03/12/2026)
+
+Snapshot atual; as seções anteriores permanecem históricas. PR #2 integrado exclusivamente após autorização e verificação do head aprovado; baseline `9be9418f092f2732a37f1711c69beb30b0d7e034`. Pipeline completo de push main, GHCR e implantação por digest comprovados. PGC Word/PDF produzido para revisão; dados acadêmicos pendentes não foram inventados. Nenhum merge dos PRs posteriores, tag ou GitHub Release nesta etapa.
+
+Etapa06 executada: integração autorizada, quatro jobs main, publicação comprovada, implantação, PGC RUP, matrizes e revisão visual. Próximo gate: revisão externa da Etapa06 e revisão dos PRs3/documental. Etapa07 não iniciada: complementar dados acadêmicos, revisar PGC, decidir tag/release, preparar ZIP/script/auxiliares/slides, ensaiar pitch e submeter Canvas. Confirmar exclusividade acadêmica e eventuais dispensas com professor. Não presumir aprovação ou entrega.
+
+## Atualização — Etapa 07 (03/12/2026)
+
+Os registros anteriores permanecem históricos. Software 1.0.0 validado na main `dca43bd1251d27f32999ffd1087c8c7a8ec26be2`, após integração autorizada do PR #3. Run47129723144/tentativa 1 aprovou os quatro jobs; digest, label e implantação conferidos. PGC 1.1 e materiais produzidos para revisão, sem aprovação acadêmica ou submissão.
+
+Consolidação técnica, PGC, pacote de implantação, apresentação, comandos e contingência preparados. ZIP candidato e reprodução independente associados ao head no manifesto local. PR #4 permanece aberto para nova revisão. Etapa 08 reservada: auditar entregáveis/head, integrar documentação somente com autorização, executar main completa, selecionar SHA final, conferir 1.0.0, criar tag/release se aprovadas, regenerar ZIP e manifestos, revisar documentos e ensaiar antes da submissão. Nenhuma dessas operações reservadas foi antecipada.

@@ -1,0 +1,518 @@
+{
+  "rows": [
+    {
+      "id": "R01",
+      "description": "Projeto existente e versionado",
+      "source": "p.1, escolha do projeto",
+      "status": "ATENDIDO",
+      "evidence": "Fork vinculado, quatro commits originais",
+      "relatedFile": "Git/README.md",
+      "action": "Manter procedência",
+      "stage": "1",
+      "dimensions": {
+        "implemented": "conforme evidência",
+        "executed": "conforme evidência",
+        "validated": "conforme evidência",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R02",
+      "description": "Pelo menos 10 classes ou arquivos",
+      "source": "p.1, mínimos",
+      "status": "ATENDIDO",
+      "evidence": "Inventário AST reexecutado na Etapa 07: 13 arquivos de produção, 10 com lógica, 10 classes, 29 métodos e 1 função, total 30.",
+      "relatedFile": "evidence/stage07-code-inventory.json",
+      "action": "Manter contagem após evolução",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "inventário AST executado",
+        "validated": "contagens confirmadas na nova baseline",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R03",
+      "description": "Pelo menos 20 métodos ou funções",
+      "source": "p.1, mínimos",
+      "status": "ATENDIDO",
+      "evidence": "Inventário AST reexecutado na Etapa 07: 13 arquivos de produção, 10 com lógica, 10 classes, 29 métodos e 1 função, total 30.",
+      "relatedFile": "evidence/stage07-code-inventory.json",
+      "action": "Preservar responsabilidades úteis",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "inventário AST executado",
+        "validated": "contagens confirmadas na nova baseline",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R04",
+      "description": "Possibilidade de criar casos de teste",
+      "source": "p.1, mínimos",
+      "status": "ATENDIDO",
+      "evidence": "Jest/Nest TestingModule e HTTP executados",
+      "relatedFile": "apps/api*/src",
+      "action": "Ampliar cobertura comportamental",
+      "stage": "3",
+      "dimensions": {
+        "implemented": "conforme evidência",
+        "executed": "conforme evidência",
+        "validated": "conforme evidência",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R05",
+      "description": "Criar Plano de Gerenciamento de Configuração",
+      "source": "p.1, após escolha",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "PGC 1.1 Word/PDF produzido: estrutura RUP, 22 títulos, 13 páginas, índice/campos e equivalência conferidos; revisão externa/entrega ainda pendentes.",
+      "relatedFile": "19-pgc-template-compliance.md; 20-configuration-management-plan.md; evidence/stage07-document-validation.json",
+      "action": "Revisar na Etapa 08 e entregar PDF",
+      "stage": "06; revisão/entrega posterior quando indicado",
+      "dimensions": {
+        "implemented": "produzido",
+        "executed": "Word/PDF exportados",
+        "validated": "estrutura, texto e visual conferidos",
+        "review": "produzido para revisão",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R06",
+      "description": "Pipeline automático em commits main/master",
+      "source": "p.1, pipeline",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R07",
+      "description": "Build na etapa de Commit",
+      "source": "p.1, item 1a",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R08",
+      "description": "Testes unitários na etapa de Commit",
+      "source": "p.2, item 1b-i",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R09",
+      "description": "Testes de integração na etapa de Commit",
+      "source": "p.2, item 1b-ii",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R10",
+      "description": "Ao menos um teste de aceitação automatizado",
+      "source": "p.2, item 2a",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R11",
+      "description": "Validação funcional e/ou não funcional",
+      "source": "p.2, item 2a",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R12",
+      "description": "Lançamento: entrega do sistema aos usuários",
+      "source": "p.2, item 3a",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R13",
+      "description": "Implantar em servidor gratuito ou container Docker",
+      "source": "p.2, item 3b",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R14",
+      "description": "Aplicar build, CI, CD, empacotamento e DevOps",
+      "source": "p.1, contexto do trabalho",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R15",
+      "description": "Apresentação de até 10 minutos com PGC oral",
+      "source": "p.2, Apresentação; substituído",
+      "status": "NÃO APLICÁVEL",
+      "evidence": "Orientação posterior substitui por pitch de 7 min sem PGC oral",
+      "relatedFile": "Orientação fornecida, seção 2",
+      "action": "Seguir atualização e manter PGC entregue",
+      "stage": "7",
+      "dimensions": {
+        "implemented": "conforme evidência",
+        "executed": "conforme evidência",
+        "validated": "conforme evidência",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R16",
+      "description": "Abordar tecnologias e pipeline do projeto",
+      "source": "p.2, Apresentação",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "Slides, roteiro de 7 min, estratégia híbrida, comandos PowerShell/CRUD e contingência preparados; comandos e imagem/TAR/porta 3106 testados. Ensaio oral coletivo e apresentação ao vivo ainda não realizados.",
+      "relatedFile": "22-reproduction-and-demonstration.md; evidence/stage07-demonstration-validation.json",
+      "action": "Atribuir blocos no grupo, ensaiar e apresentar conforme orientação",
+      "stage": "7",
+      "dimensions": {
+        "implemented": "materiais preparados",
+        "executed": "comandos e recuperação testados",
+        "validated": "preparação técnica conferida",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "pendente de apresentação"
+      }
+    },
+    {
+      "id": "R17",
+      "description": "Apresentação refletir PGC e incluir lições aprendidas",
+      "source": "p.2, Apresentação",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "Slides, roteiro de 7 min, estratégia híbrida, comandos PowerShell/CRUD e contingência preparados; comandos e imagem/TAR/porta 3106 testados. Ensaio oral coletivo e apresentação ao vivo ainda não realizados.",
+      "relatedFile": "22-reproduction-and-demonstration.md; evidence/stage07-demonstration-validation.json",
+      "action": "Atribuir blocos no grupo, ensaiar e apresentar conforme orientação",
+      "stage": "06; revisão/entrega posterior quando indicado",
+      "dimensions": {
+        "implemented": "materiais preparados",
+        "executed": "comandos e recuperação testados",
+        "validated": "preparação técnica conferida",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "pendente de apresentação"
+      }
+    },
+    {
+      "id": "R18",
+      "description": "Ordem por sorteio no início da aula",
+      "source": "p.2, Apresentação",
+      "status": "NÃO APLICÁVEL",
+      "evidence": "Procedimento do professor, sem ação técnica no repo",
+      "relatedFile": "PDF p.2",
+      "action": "Acompanhar orientação institucional",
+      "stage": "7",
+      "dimensions": {
+        "implemented": "conforme evidência",
+        "executed": "conforme evidência",
+        "validated": "conforme evidência",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R19",
+      "description": "Entregar artefatos finais via Canvas",
+      "source": "p.2, Entregáveis",
+      "status": "NÃO VALIDADO",
+      "evidence": "Entregáveis locais preparados para revisão; nenhum arquivo submetido ao Canvas.",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; 19-pgc-template-compliance.md; 20-configuration-management-plan.md",
+      "action": "Auditar e submeter pelo responsável após a Etapa 08",
+      "stage": "06; revisão/entrega posterior quando indicado",
+      "dimensions": {
+        "implemented": "conforme evidência",
+        "executed": "conforme evidência",
+        "validated": "conforme evidência",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "pendente de entrega",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R20",
+      "description": "PGC em PDF conforme modelo",
+      "source": "p.2, Entregáveis 1",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "PGC 1.1 Word/PDF produzido: estrutura RUP, 22 títulos, 13 páginas, índice/campos e equivalência conferidos; revisão externa/entrega ainda pendentes.",
+      "relatedFile": "19-pgc-template-compliance.md; 20-configuration-management-plan.md; evidence/stage07-document-validation.json",
+      "action": "Revisar na Etapa 08 e entregar PDF",
+      "stage": "06; revisão/entrega posterior quando indicado",
+      "dimensions": {
+        "implemented": "produzido",
+        "executed": "Word/PDF exportados",
+        "validated": "estrutura, texto e visual conferidos",
+        "review": "produzido para revisão",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R21",
+      "description": "Repositório completo em ZIP",
+      "source": "p.3, Entregáveis 2",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "ZIP candidato do head documental selecionado, com todos os arquivos versionados e configurações ocultas; integridade, extração e reprodução independente registradas no manifesto local após seleção do head.",
+      "relatedFile": "22-reproduction-and-demonstration.md; manifesto local de entrega",
+      "action": "Auditar e regenerar ZIP definitivo após integração documental na Etapa 08",
+      "stage": "7",
+      "dimensions": {
+        "implemented": "ZIP candidato para revisão",
+        "executed": "empacotamento e validação no manifesto local",
+        "validated": "correspondência ao head e reprodução independente a conferir no manifesto local",
+        "review": "não aprovado definitivamente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R22",
+      "description": "Código-fonte do script de implantação",
+      "source": "p.3, Entregáveis 3",
+      "status": "ATENDIDO",
+      "evidence": "Nova main dca43bd1251d, run 47129723144/tentativa 1: quatro jobs aprovados, 56/62/4 testes, imagem 1.0.0 por digest, health e 10 smoke aprovados.",
+      "relatedFile": "21-release-1.0.0-and-delivery-evidence.md; evidence/stage07-main-release.json",
+      "action": "Preservar rastreabilidade e validar futura integração documental",
+      "stage": "07",
+      "dimensions": {
+        "implemented": "implementado",
+        "executed": "executado",
+        "validated": "validado tecnicamente",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R23",
+      "description": "Slides da apresentação em PDF",
+      "source": "p.3, Entregáveis 4",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "Seis slides editáveis e PDF produzidos; revisão visual e correspondência com a nova baseline conferidas; uso durante a fala é opcional, dispensa de entrega não confirmada.",
+      "relatedFile": "evidence/stage07-document-validation.json; arquivos privados fora do Git",
+      "action": "Auditar slides e incluir PDF na entrega",
+      "stage": "7",
+      "dimensions": {
+        "implemented": "PPTX/PDF produzidos",
+        "executed": "exportação realizada",
+        "validated": "seis slides conferidos",
+        "review": "produzido para revisão",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "R24",
+      "description": "Apenas uma equipe usar o projeto público",
+      "source": "p.3, Observações",
+      "status": "NÃO VALIDADO",
+      "evidence": "Exclusividade acadêmica explicitamente não confirmada pelo responsável do grupo; autorização do autor para uso/modificação/redistribuição acadêmica confirmada por declaração, com data e meio sem registro.",
+      "relatedFile": "Fork público",
+      "action": "Confirmar exclusividade com turma/professor",
+      "stage": "Antes da 2",
+      "dimensions": {
+        "implemented": "conforme evidência",
+        "executed": "conforme evidência",
+        "validated": "pendente de confirmação externa",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "U01",
+      "description": "09/12/2026 a partir de 19h; pitch até 7 min",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "NÃO VALIDADO",
+      "evidence": "Apresentação planejada para 09/12/2026 às 19h; roteiro limitado a 420 s, incluindo 20 s de margem. Evento ainda não realizado.",
+      "relatedFile": "03-implementation-roadmap.md",
+      "action": "Ensaiar e cumprir horário/duração",
+      "stage": "7",
+      "dimensions": {
+        "implemented": "conforme evidência",
+        "executed": "conforme evidência",
+        "validated": "conforme evidência",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "não realizada"
+      }
+    },
+    {
+      "id": "U02",
+      "description": "Demonstração prática e ao vivo do pipeline",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "Slides, roteiro de 7 min, estratégia híbrida, comandos PowerShell/CRUD e contingência preparados; comandos e imagem/TAR/porta 3106 testados. Ensaio oral coletivo e apresentação ao vivo ainda não realizados.",
+      "relatedFile": "22-reproduction-and-demonstration.md; evidence/stage07-demonstration-validation.json",
+      "action": "Atribuir blocos no grupo, ensaiar e apresentar conforme orientação",
+      "stage": "06; revisão/entrega posterior quando indicado",
+      "dimensions": {
+        "implemented": "materiais preparados",
+        "executed": "comandos e recuperação testados",
+        "validated": "preparação técnica conferida",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "pendente de apresentação"
+      }
+    },
+    {
+      "id": "U03",
+      "description": "Permitir histórico de runs; sem vídeo/screenshots como substitutos",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "Slides, roteiro de 7 min, estratégia híbrida, comandos PowerShell/CRUD e contingência preparados; comandos e imagem/TAR/porta 3106 testados. Ensaio oral coletivo e apresentação ao vivo ainda não realizados.",
+      "relatedFile": "22-reproduction-and-demonstration.md; evidence/stage07-demonstration-validation.json",
+      "action": "Atribuir blocos no grupo, ensaiar e apresentar conforme orientação",
+      "stage": "7",
+      "dimensions": {
+        "implemented": "materiais preparados",
+        "executed": "comandos e recuperação testados",
+        "validated": "preparação técnica conferida",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "pendente de apresentação"
+      }
+    },
+    {
+      "id": "U04",
+      "description": "Ambientes previamente configurados e testados",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "Slides, roteiro de 7 min, estratégia híbrida, comandos PowerShell/CRUD e contingência preparados; comandos e imagem/TAR/porta 3106 testados. Ensaio oral coletivo e apresentação ao vivo ainda não realizados.",
+      "relatedFile": "22-reproduction-and-demonstration.md; evidence/stage07-demonstration-validation.json",
+      "action": "Atribuir blocos no grupo, ensaiar e apresentar conforme orientação",
+      "stage": "06; revisão/entrega posterior quando indicado",
+      "dimensions": {
+        "implemented": "materiais preparados",
+        "executed": "comandos e recuperação testados",
+        "validated": "preparação técnica conferida",
+        "review": "revisão externa da Etapa 07 pendente",
+        "institutionalDelivery": "não submetido ao Canvas",
+        "presentation": "pendente de apresentação"
+      }
+    }
+  ],
+  "counts": {
+    "ATENDIDO": 14,
+    "PARCIALMENTE ATENDIDO": 9,
+    "NÃO APLICÁVEL": 2,
+    "NÃO VALIDADO": 3
+  },
+  "stage": "07",
+  "date": "2026-12-03",
+  "pipelineEvidence": "stage07-main-release.json",
+  "statusSemantics": "Implementação, execução, validação, produção para revisão, confirmação externa, entrega e apresentação são dimensões distintas. Manifesto local registra o head final do ZIP e os últimos checks sem ciclo de commits."
+}

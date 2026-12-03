@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-03",
+  "softwareBaseline": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+  "script": {
+    "startedAtUtc": "2026-12-03T20:03:59.0914815Z",
+    "finishedAtUtc": "2026-12-03T20:04:00.1581032Z",
+    "durationMs": 1067,
+    "node": "v24.23.0",
+    "baseUrl": "http://127.0.0.1:3105",
+    "checks": [
+      {
+        "name": "health",
+        "passed": true
+      },
+      {
+        "name": "consulta de tarefas",
+        "passed": true
+      },
+      {
+        "name": "criação",
+        "passed": true
+      },
+      {
+        "name": "consulta pelo ID retornado",
+        "passed": true
+      },
+      {
+        "name": "conclusão",
+        "passed": true
+      },
+      {
+        "name": "estatísticas",
+        "passed": true
+      },
+      {
+        "name": "exclusão da tarefa criada",
+        "passed": true
+      },
+      {
+        "name": "dez smoke tests",
+        "passed": true
+      }
+    ],
+    "smoke": {
+      "passed": 10,
+      "results": [
+        {
+          "name": "principal",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "health",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "list",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "create",
+          "status": 201,
+          "passed": true
+        },
+        {
+          "name": "read",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "complete",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "statistics",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "delete",
+          "status": 204,
+          "passed": true
+        },
+        {
+          "name": "missing",
+          "status": 404,
+          "passed": true
+        },
+        {
+          "name": "invalid",
+          "status": 400,
+          "passed": true
+        }
+      ],
+      "durationMs": 135
+    },
+    "status": {
+      "containerId": "8fa26a91fb7b7bfeeda399d714a017d25e17a362e51d702859ff853fed60a8f1",
+      "imageId": "sha256:b8c1c2bf89e29951888b7d6383982db166a478d29cfe5a4f8a20c3c38a84f649",
+      "health": "healthy",
+      "version": "1.0.0",
+      "revision": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "run": "47129723144",
+      "attempt": "1",
+      "ports": {
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "3105"
+          }
+        ]
+      }
+    },
+    "cleanup": "Somente a tarefa criada foi excluída."
+  },
+  "manualCrud": {
+    "manualCrudBlock": "passed",
+    "actions": ["create", "read", "complete", "statistics", "delete"],
+    "cleanup": "only created task",
+    "sourceSha256": "a8faf2dc534fb31f66c517746dac85b4e28503ee36b150ebcaae23473a186b2b",
+    "checkedAtUtc": "2026-12-03T20:04:00.2472118Z"
+  },
+  "oralRehearsalPerformed": false,
+  "presentationPerformed": false,
+  "strategy": "re-run all jobs of a controlled pull_request run, inspect current attempt and previous complete main run directly in GitHub, demonstrate already healthy local API",
+  "livePublishing": "not performed by PR; publish skipped"
+}

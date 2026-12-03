@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-03",
+  "softwareBaseline": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+  "softwareDeliveryVersion": "1.0.0",
+  "documentVersion": "1.1",
+  "pgc": {
+    "pages": 13,
+    "officialHeadings": 22,
+    "tocEntries": 22,
+    "tocPagesMatch": true,
+    "textMatchesWordAndPdf": true,
+    "optionalAcademicFieldsOmitted": true,
+    "allMembersPreserved": true,
+    "templateInstructionsAbsent": true,
+    "digestContiguousInPdf": true,
+    "backupUnchanged": true,
+    "visualPagesReviewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  },
+  "script": {
+    "pages": 2,
+    "plannedSeconds": 420,
+    "textMatchesWordAndPdf": true,
+    "visualPagesReviewed": [1, 2],
+    "oralRehearsalPerformed": false
+  },
+  "slides": {
+    "slides": 6,
+    "ratio": "16:9",
+    "allEditableNativeObjects": true,
+    "openedInPowerPoint": true,
+    "nativeLayoutsSharedEditVerified": true,
+    "notesHeadingsBold": true,
+    "notesBulletsNative": true,
+    "notesSpacingVerified": true,
+    "textMatchesPptxAndPdf": true,
+    "visualSlidesReviewed": [1, 2, 3, 4, 5, 6],
+    "pdfPagesReviewed": [1, 2, 3, 4, 5, 6]
+  },
+  "files": [
+    {
+      "name": "Plano_de_Gerenciamento_de_Configuracao_NxDemo.docx",
+      "format": "DOCX",
+      "bytes": 90059,
+      "sha256": "08a02c3d29972265d14e4888711e891d6a8857f5c6b6b4e06e2c7933fd04e769",
+      "pages": 13,
+      "purpose": "documento editável",
+      "state": "produzido e validado para revisão externa"
+    },
+    {
+      "name": "Plano_de_Gerenciamento_de_Configuracao_NxDemo.pdf",
+      "format": "PDF",
+      "bytes": 315862,
+      "sha256": "b866d013b29ceb4ed3b0f4437912632213d07d4049436246be306807129ab647",
+      "pages": 13,
+      "purpose": "PDF correspondente",
+      "state": "produzido e validado para revisão externa"
+    },
+    {
+      "name": "Roteiro_de_Apresentacao_NxDemo.docx",
+      "format": "DOCX",
+      "bytes": 32842,
+      "sha256": "04ffda598f7d0b3d06a91e4beff6b60031599f5d7157036bf5d5ceb08cbdef11",
+      "pages": 2,
+      "purpose": "documento editável",
+      "state": "produzido e validado para revisão externa"
+    },
+    {
+      "name": "Roteiro_de_Apresentacao_NxDemo.pdf",
+      "format": "PDF",
+      "bytes": 103075,
+      "sha256": "6a3c0a65e5a64f0d4248ef16555f30e9f013cf8e766f5b09d56c93fb102b763e",
+      "pages": 2,
+      "purpose": "PDF correspondente",
+      "state": "produzido e validado para revisão externa"
+    },
+    {
+      "name": "Apresentacao_NxDemo_CI_CD.pptx",
+      "format": "PPTX",
+      "bytes": 47894,
+      "sha256": "f0119b671a26da3ddec92ff483f346b3e9a89a2313b1a7f25242bdea9d356da8",
+      "pages": 6,
+      "purpose": "apresentação editável",
+      "state": "produzido e validado para revisão externa"
+    },
+    {
+      "name": "Apresentacao_NxDemo_CI_CD.pdf",
+      "format": "PDF",
+      "bytes": 72055,
+      "sha256": "5d41014f75048d2b31956044ee87748bb8aaf976641ea10f42d27054fef647a3",
+      "pages": 6,
+      "purpose": "slides em PDF para entrega",
+      "state": "produzido e validado para revisão externa"
+    }
+  ],
+  "externalPending": [
+    "auditoria final da Etapa 08",
+    "revisão do PR4 atualizado",
+    "confirmação de exclusividade acadêmica",
+    "data e meio da autorização sem registro",
+    "ensaio coletivo e apresentação",
+    "submissão Canvas"
+  ]
+}

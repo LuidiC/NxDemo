@@ -1,0 +1,167 @@
+{
+  "packageName": "NxDemo_Script_de_Implantacao.zip",
+  "softwareBaseline": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+  "bytes": 31646,
+  "sha256": "ce7ad065fdcf4ecc0ab0c51bff7b2132e0404b75de75a1161cc0a1bd6f7c66a9",
+  "sourceFiles": [
+    {
+      "path": ".dockerignore",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "a916a2d1e9c197d97fafd0d37bf6fc95f6d1b6a153207abb0c9e686546328bd2"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "9e1c53993c353f0c4572ae2ef8a98fe95f48beaf89290a15b15665b6d1aade9c"
+    },
+    {
+      "path": ".nvmrc",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "e0a62e13470199467d2410d16633b0a3438dd08104b6718461419482e280b331"
+    },
+    {
+      "path": "apps/api/Dockerfile",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "4de2dcc31792a72568ae47e1b76ec6b74c8d6416fee7e23189628a77db525cfe"
+    },
+    {
+      "path": "deploy/README.md",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "f594911c7244f828bb15ec7961510bcdf3b8163ce3b5387a76a2be1e460ed463"
+    },
+    {
+      "path": "deploy/deploy.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "516828962c3e2eb87b1c9c16f383b2d391765ac8d802ab8ae1641a413ec0fc34"
+    },
+    {
+      "path": "deploy/docker.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "21e302ef07ca78252bef370751ce7e66a0d8e17c7b53582d90d56e92397e6fee"
+    },
+    {
+      "path": "deploy/health.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "237c315d348cf89affc64558d79caec74ac4f4d4197c0ee58e29096147bb76a4"
+    },
+    {
+      "path": "deploy/load.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "d9c851cd105ca598a745f832df750f41ae26dc9f429afb1d8a28449c156b7c4d"
+    },
+    {
+      "path": "deploy/smoke.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "5d2df8860509346c558a7e231829eea4a499e3f5dec9bcc954d8606520cd328d"
+    },
+    {
+      "path": "tools/ai-migrations/@nx/eslint/23.1.0/convert-to-flat-config.md",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "00c8a1da7d9b63c6feb09e0d8357961eb14e550af6591c9cc8adb985fd5ea96f"
+    },
+    {
+      "path": "tools/ai-migrations/@nx/eslint/23.1.0/migrate-ban-types-rule.md",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "b9032f597893ab54a83caaa6b8fda724ade7e4449f0abb3c1dc1971c3842488f"
+    },
+    {
+      "path": "tools/ai-migrations/@nx/jest/23.1.0/verify-typecheck.md",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "bfbc91ec6c1cfbc8a973a885c0aed70a31bb8d528a8f32f91fb06a832703f994"
+    },
+    {
+      "path": "tools/artifact.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "70348fdefd402a3b2320870b82f9d1aad3a01fda150e91b58064baf67ada64b2"
+    },
+    {
+      "path": "tools/ci-summary.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "d0e42cce802ae2429664462a8af2aa1e86550e36a77632cdc7029aed949668e6"
+    },
+    {
+      "path": "tools/cleanup.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "d8b93ea24b3ed2c22a23d7199e0f98a169ce78e7d30f2fa773c85cc662f938c5"
+    },
+    {
+      "path": "tools/publish.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "ba37e854cdc3875fcc7b188e2dbd5d8bb7da322575be1a5ef41401c60c656953"
+    },
+    {
+      "path": "tools/release.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "860d41a1e1ece141db1478fb7de23de5951de368167a53ff9a96f7c8fbfa4423"
+    },
+    {
+      "path": "tools/runtime-resolution.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "c7f59ea9e10e6b9a8c6a4ffdcd45f121cbbd298ce9dc383043ea9d27253eccd5"
+    },
+    {
+      "path": "tools/test-runner.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "ee62c79f7234a037be28841a37bd7fd8b3e070e3388d60b065df77b690537dbd"
+    },
+    {
+      "path": "tools/typecheck.cjs",
+      "sourceCommit": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+      "sha256": "575ea792c9cb16798c1367563dcc2034eca2919f5c8fbb84c4f2d01a4b950df2"
+    }
+  ],
+  "relativeImportsChecked": [
+    {
+      "from": "deploy/deploy.cjs",
+      "import": "./docker.cjs",
+      "resolved": "deploy/docker.cjs"
+    },
+    {
+      "from": "deploy/docker.cjs",
+      "import": "./health.cjs",
+      "resolved": "deploy/health.cjs"
+    },
+    {
+      "from": "deploy/load.cjs",
+      "import": "./docker.cjs",
+      "resolved": "deploy/docker.cjs"
+    },
+    {
+      "from": "deploy/smoke.cjs",
+      "import": "./health.cjs",
+      "resolved": "deploy/health.cjs"
+    },
+    {
+      "from": "tools/cleanup.cjs",
+      "import": "../deploy/docker.cjs",
+      "resolved": "deploy/docker.cjs"
+    },
+    {
+      "from": "tools/publish.cjs",
+      "import": "../deploy/docker.cjs",
+      "resolved": "deploy/docker.cjs"
+    },
+    {
+      "from": "tools/release.cjs",
+      "import": "../deploy/docker.cjs",
+      "resolved": "deploy/docker.cjs"
+    },
+    {
+      "from": "tools/release.cjs",
+      "import": "../deploy/smoke.cjs",
+      "resolved": "deploy/smoke.cjs"
+    }
+  ],
+  "zipIntegrity": true,
+  "extractedFilesMatch": true,
+  "runtime": {
+    "status": "passed",
+    "tarRecoveredAndVerified": true,
+    "isolatedPort": 3106,
+    "smokePassed": 10,
+    "primaryContainerPreserved": true,
+    "isolatedContainerRemoved": true,
+    "syntaxFilesChecked": 13
+  },
+  "scope": "Standalone local deployment from immutable image or verified TAR; full CI requires complete repository archive."
+}

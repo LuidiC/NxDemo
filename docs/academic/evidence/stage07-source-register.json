@@ -1,0 +1,144 @@
+{
+  "stage": "07",
+  "softwareBaseline": "dca43bd1251d27f32999ffd1087c8c7a8ec26be2",
+  "sourceFiles": [
+    {
+      "path": "README.md",
+      "bytes": 3297,
+      "sha256": "db3a74ebb1d730fec55aab4ef16901ee90ecb58881c36eaef3a07c987c7a86eb"
+    },
+    {
+      "path": "docs/academic/01-project-baseline.md",
+      "bytes": 13681,
+      "sha256": "40585dbd02675011e8866121d5472bca34c925e9e1cbd6008974acfda17c0982"
+    },
+    {
+      "path": "docs/academic/02-requirements-traceability.md",
+      "bytes": 36901,
+      "sha256": "0be3a5011183bcb29e97e5d6aff167ff972e70727e52ae1f0755692bf6515773"
+    },
+    {
+      "path": "docs/academic/03-implementation-roadmap.md",
+      "bytes": 13254,
+      "sha256": "c3c7ace49a42217f78b25717aacd79617908c52334099b9ae859f259f320bba3"
+    },
+    {
+      "path": "docs/academic/04-technical-decisions.md",
+      "bytes": 11623,
+      "sha256": "d4a98b68ca1591f1201460bb134ae1a18d4529aa2883e54111c486745687a0be"
+    },
+    {
+      "path": "docs/academic/05-validation-evidence.md",
+      "bytes": 16728,
+      "sha256": "06a73f43f2d694da6251706fcca6fdbb2741674157b736fe8a4b22f39fb11242"
+    },
+    {
+      "path": "docs/academic/06-functional-expansion.md",
+      "bytes": 32077,
+      "sha256": "154e0284033f0bb87972c86ddafcea1f4b5451cc21fdb6958af1398cc0557fc3"
+    },
+    {
+      "path": "docs/academic/07-api-contracts.md",
+      "bytes": 6315,
+      "sha256": "22e929b78a728d5190f975f8723f50978a1f9b798a2aee26bfc2c1891bd1459b"
+    },
+    {
+      "path": "docs/academic/08-security-assessment.md",
+      "bytes": 23526,
+      "sha256": "5b805b7a8c489ac1b3c38c21c2a0fc1deb0606fc8435553987662a0ac52fe56c"
+    },
+    {
+      "path": "docs/academic/09-automated-test-strategy.md",
+      "bytes": 3888,
+      "sha256": "bfba17ec7119684cda12f069f136b7ae995f9183deaa3722f9d4077891352788"
+    },
+    {
+      "path": "docs/academic/10-test-cases-and-acceptance-criteria.md",
+      "bytes": 43773,
+      "sha256": "008cfbaf16a0af3a03b7070c08da27b65f066d9ff07a96f445db2ba01d3c7e02"
+    },
+    {
+      "path": "docs/academic/11-test-results-and-coverage.md",
+      "bytes": 3975,
+      "sha256": "aefbcb2fa69b874010378c40fae3671a33083c4d9a78b61606905ff5c685e363"
+    },
+    {
+      "path": "docs/academic/12-continuous-integration-architecture.md",
+      "bytes": 4868,
+      "sha256": "c4ac12b24ef676d104a0b1b4a423d7538584f7e9aaca8709bdfba2ac5b3c9036"
+    },
+    {
+      "path": "docs/academic/13-pipeline-execution-and-evidence.md",
+      "bytes": 4956,
+      "sha256": "07081e89a0a8c1702aaf44aa62c85dd84c6e41be5550d337b97a0dc121969ed0"
+    },
+    {
+      "path": "docs/academic/14-runtime-and-dependency-security.md",
+      "bytes": 3471,
+      "sha256": "08ab922724c61d9b44e1ee539c7bc3665f7bb603490dc9dc0208f52ce137b9d9"
+    },
+    {
+      "path": "docs/academic/15-continuous-delivery-architecture.md",
+      "bytes": 4101,
+      "sha256": "d5ddacfaff0417cfd43422593ad4859d2d0cdb405611528882fb48b3c7de887b"
+    },
+    {
+      "path": "docs/academic/16-docker-packaging-and-security.md",
+      "bytes": 4582,
+      "sha256": "9a4207f512374281146a4a7d7d4b6889936c8f9bec8c453e3374dc2f5e057575"
+    },
+    {
+      "path": "docs/academic/17-deployment-and-rollback-guide.md",
+      "bytes": 4304,
+      "sha256": "024ec43b8a792d80afac63ecf8b0ead4415ee588261e2193337f23f2a6210c1b"
+    },
+    {
+      "path": "docs/academic/18-final-pipeline-and-release-evidence.md",
+      "bytes": 4743,
+      "sha256": "333e2669b4141fc92c1deafebaae2f4b79d458953f6c48e8d0efe656200e3a25"
+    },
+    {
+      "path": "docs/academic/19-pgc-template-compliance.md",
+      "bytes": 17226,
+      "sha256": "072a73c2db0bae8d00658be08a446476d3073fe3c7bf165628e3b2cc93888b5b"
+    },
+    {
+      "path": "docs/academic/20-configuration-management-plan.md",
+      "bytes": 40519,
+      "sha256": "3fa20ed8ea9bfd109bc067bc97d9b04046d3844b7fccc0f29a67c8ba93dbd381"
+    },
+    {
+      "path": "docs/academic/21-release-1.0.0-and-delivery-evidence.md",
+      "bytes": 4563,
+      "sha256": "bb68c3f09523189057c2f9658412be364ddecc0ac2d677b72dab2c9c4f1d8304"
+    },
+    {
+      "path": "docs/academic/22-reproduction-and-demonstration.md",
+      "bytes": 3912,
+      "sha256": "f5824c054684a26e8a68984766e99dc72f1e772d215be67d7662c9879bb1838c"
+    },
+    {
+      "path": "docs/academic/23-license-and-provenance-review.md",
+      "bytes": 1424,
+      "sha256": "f9ac48353e4318c718ec996ed4203703c74f2149a32f41900974712603824ddd"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 7330,
+      "sha256": "9e1c53993c353f0c4572ae2ef8a98fe95f48beaf89290a15b15665b6d1aade9c"
+    },
+    {
+      "path": "apps/api/Dockerfile",
+      "bytes": 1935,
+      "sha256": "4de2dcc31792a72568ae47e1b76ec6b74c8d6416fee7e23189628a77db525cfe"
+    },
+    {
+      "path": "tools/release.cjs",
+      "bytes": 10307,
+      "sha256": "860d41a1e1ece141db1478fb7de23de5951de368167a53ff9a96f7c8fbfa4423"
+    }
+  ],
+  "academicSources": "PDF original, comunicado atualizado e modelo RUP inspecionados; arquivos restritos e nominais não redistribuídos",
+  "candidateCommit": "selected after documentation formatting; exact SHA recorded in external manifest",
+  "historicalSnapshots": "stage01–stage06 remain unchanged as historical records"
+}

@@ -67,3 +67,15 @@ PR#1 no fork. Run47004880341: Commit e Aceitação Linux aprovados; run470053531
 ## Atualização Etapa 05 — 03/12/2026
 
 PR#1 integrado por merge118472d após conferir head aprovado; push main run47018188084 success. Branch05 isolada, sem merge autorizado. Release candidato run47111066804: Commit/Aceitação/Docker aprovados; publicação GHCR skipped em PR. Docker local disponível; imagem remota implantada em loopback3105, health/smoke e rollback entre duas imagens comprovados. Matriz atual em evidence/stage05-requirements-status.json; detalhes em15/16/17. GHCR e lançamento completo em push main permanecem pendentes de revisão05. Histórico acima preservado.
+
+## Atualização — Etapa 06 (03/12/2026)
+
+Snapshot atual; as seções anteriores permanecem históricas. PR #2 integrado exclusivamente após autorização e verificação do head aprovado; baseline `9be9418f092f2732a37f1711c69beb30b0d7e034`. Pipeline completo de push main, GHCR e implantação por digest comprovados. PGC Word/PDF produzido para revisão; dados acadêmicos pendentes não foram inventados. Nenhum merge dos PRs posteriores, tag ou GitHub Release nesta etapa.
+
+Decisões: preservar SHA/run/attempt/digest como identidade; registrar label candidate real; propor1.0.0/tagv1.0.0 para auditoria futura. Isolar correção zlib/label no PR3, sem integrar. Gerenciamento coletivo sem atribuições individuais inventadas. PGC usa exatamente estrutura RUP; dados nominais somente em arquivos locais. Publicar conteúdo técnico e hashes, sem modelo original/PDF professor/credenciais/logs pessoais. Artifacts por14dias não equivalem a backup independente.
+
+## Atualização — Etapa 07 (03/12/2026)
+
+Os registros anteriores permanecem históricos. Software 1.0.0 validado na main `dca43bd1251d27f32999ffd1087c8c7a8ec26be2`, após integração autorizada do PR #3. Run47129723144/tentativa 1 aprovou os quatro jobs; digest, label e implantação conferidos. PGC 1.1 e materiais produzidos para revisão, sem aprovação acadêmica ou submissão.
+
+Decisões: integrar somente PR3 no SHA autorizado; nova imagem por digest com label 1.0.0 e scan efetivo sem alertas, mantendo audit dev separado. Preservar PGC existente e backup, versão documental 1.1, responsabilidades coletivas e declaração correta de assistência IA. Omitir campos acadêmicos opcionais sem dados, manter exclusividade e detalhes não registrados da autorização no checklist externo. ZIP usa árvore versionada do head documental, sem .git/config ou privados; último run e SHA registrados fora do próprio commit. Demo por reexecução de PR controlado e histórico real de main, sem nova publicação ou mudança de código ao vivo.
