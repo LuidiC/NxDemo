@@ -322,5 +322,12 @@
       "functions": 1,
       "interfaces": 8
     }
+  },
+  "randomOrder": {
+    "command": "npm run test:unit -- --randomize --seed=42",
+    "exitCode": 0,
+    "testsPassed": 56,
+    "suitesPassed": 5,
+    "jestSeconds": 4.748
   }
 }

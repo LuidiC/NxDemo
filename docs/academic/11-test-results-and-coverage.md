@@ -1,6 +1,6 @@
 # 11 - Resultados locais e cobertura
 
-Execuções locais Windows em 02/12/2026. Não são runs GitHub Actions. Relatórios completos regeneráveis em reports/ e coverage/, resumos versionados em evidence/. Duas execuções completas sem cache foram realizadas; isso aumenta confiança mas não prova ausência absoluta de flakiness. Ordem alternativa não validada. Linux não executado. Dependências vulneráveis continuam conforme Etapa 02, sem atualização.
+Execuções locais Windows em 02/12/2026. Não são runs GitHub Actions. Relatórios completos regeneráveis em reports/ e coverage/, resumos versionados em evidence/. Duas execuções completas sem cache foram realizadas; isso aumenta confiança mas não prova ausência absoluta de flakiness. Unitários também aprovados com --randomize --seed=42: 56 testes, 5 suítes, saída 0, tempo Jest 4,748 s. Integração/aceitação não tiveram ordem alternativa medida. Linux não executado. Dependências vulneráveis continuam conforme Etapa 02, sem atualização.
 
 | Categoria   | Suítes | Executados | Aprovados | Reprovados | Ignorados | Duração s |
 | ----------- | -----: | ---------: | --------: | ---------: | --------: | --------: |
