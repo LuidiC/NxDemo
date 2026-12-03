@@ -94,7 +94,12 @@ async function main() {
   const tag = `nxdemo:sha-${metadata.checkoutSha}-run-${metadata.runId}-attempt-${metadata.runAttempt}`;
   const values = {
     REVISION: metadata.checkoutSha,
-    VERSION: '1.0.0-candidate',
+    VERSION:
+      process.env.GITHUB_REPOSITORY === 'LuidiC/NxDemo' &&
+      process.env.GITHUB_EVENT_NAME === 'push' &&
+      process.env.GITHUB_REF === 'refs/heads/main'
+        ? '1.0.0'
+        : '1.0.0-candidate',
     CREATED: metadata.builtAt,
     RUN_ID: metadata.runId,
     RUN_ATTEMPT: metadata.runAttempt,
