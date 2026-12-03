@@ -60,3 +60,7 @@ O quadro e as evidências anteriores permanecem como snapshot histórico da Etap
 | U04 - ambientes prévios                  | PARCIALMENTE ATENDIDO | PARCIALMENTE ATENDIDO | Ambiente local validado; deploy/Docker futuros                                      |
 
 Resumo atual de 28 itens: **4 atendidos, 8 parciais, 9 não atendidos, 5 não validados, 2 não aplicáveis**. Os demais itens mantêm classificação e origem anteriores. Exclusividade acadêmica continua dependente de confirmação externa; a autorização expressa do prompt permitiu executar a Etapa 02 sem inventar essa confirmação. O resultado não representa aprovação acadêmica definitiva.
+
+## Atualização Etapa 03
+
+Suítes locais formalizadas conforme 09/10/11 e stage03-\*.json. Testes antes mistos reclassificados como integração real. Bootstrap recebeu comunicação IPC mínima para porta atribuída pelo SO; sem mudança de contrato HTTP. CI remoto permanece pendente na Etapa 04; histórico e evidências anteriores preservados.

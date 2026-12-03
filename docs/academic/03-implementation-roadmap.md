@@ -41,3 +41,7 @@ Push automático em main é requisito final; merges continuam condicionados à a
 Etapa 01 aprovada pelo Tech Lead conforme autorização fornecida. Etapa 02 implementada e submetida à revisão: quatro serviços, rotas, validação atômica, cópias defensivas, política LF, triagem completa/produção, 30 métodos/funções, 64 testes e 59 cenários HTTP aprovados. O plano anterior permanece como registro histórico; a proposta funcional agora está implementada conforme 06/07.
 
 Próximo passo condicionado à revisão: Etapa 03, separar unidade por serviço, integração TestingModule/AppModule/controllers/armazenamento e aceitação por HTTP de processo real. Cobrir CRUD, busca, filtros, estatísticas, validações, estado, erros e idempotência com fixtures isoladas. Remover posteriormente passWithNoTests, configurar relatórios/cobertura e cleanup por processo próprio. A suíte completa não foi antecipada. Segurança exige rodada seletiva aprovada; CI, Actions e deploy permanecem para 04/05. Apresentação de 09/12/2026 segue planejada, sem evidência de entrega/aprovação final.
+
+## Atualização Etapa 03
+
+Suítes locais formalizadas conforme 09/10/11 e stage03-\*.json. Testes antes mistos reclassificados como integração real. Bootstrap recebeu comunicação IPC mínima para porta atribuída pelo SO; sem mudança de contrato HTTP. CI remoto permanece pendente na Etapa 04; histórico e evidências anteriores preservados.

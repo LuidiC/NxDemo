@@ -1,0 +1,326 @@
+{
+  "commands": [
+    {
+      "name": "empty-unit",
+      "command": [
+        "npm.cmd",
+        "run",
+        "test:unit",
+        "--",
+        "--testPathPatterns=__no_matching_file__"
+      ],
+      "exitCode": 1,
+      "durationSeconds": 6.165
+    },
+    {
+      "name": "empty-integration",
+      "command": [
+        "npm.cmd",
+        "run",
+        "test:integration",
+        "--",
+        "--testPathPatterns=__no_matching_file__"
+      ],
+      "exitCode": 1,
+      "durationSeconds": 6.929
+    },
+    {
+      "name": "empty-acceptance",
+      "command": [
+        "npm.cmd",
+        "run",
+        "test:acceptance",
+        "--",
+        "--testPathPatterns=__no_matching_file__"
+      ],
+      "exitCode": 1,
+      "durationSeconds": 9.094
+    },
+    {
+      "name": "failure",
+      "command": [
+        "node",
+        "node_modules/jest/bin/jest.js",
+        "--config",
+        "reports/negative.config.json",
+        "--runInBand"
+      ],
+      "exitCode": 1,
+      "durationSeconds": 1.005
+    },
+    {
+      "name": "all-repeat",
+      "command": ["npm.cmd", "run", "test:all"],
+      "exitCode": 0,
+      "durationSeconds": 36.201
+    },
+    {
+      "name": "coverage",
+      "command": ["npm.cmd", "run", "test:coverage"],
+      "exitCode": 0,
+      "durationSeconds": 13.105
+    },
+    {
+      "name": "lint",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "run-many",
+        "-t",
+        "lint",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 10.782
+    },
+    {
+      "name": "apps-api-tsconfig.app.json",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "tsc",
+        "-p",
+        "apps/api/tsconfig.app.json",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 2.462
+    },
+    {
+      "name": "apps-api-tsconfig.spec.json",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "tsc",
+        "-p",
+        "apps/api/tsconfig.spec.json",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 3.245
+    },
+    {
+      "name": "apps-api-e2e-tsconfig.spec.json",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "tsc",
+        "-p",
+        "apps/api-e2e/tsconfig.spec.json",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 2.451
+    },
+    {
+      "name": "packages-types-tsconfig.lib.json",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "tsc",
+        "-p",
+        "packages/types/tsconfig.lib.json",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.844
+    },
+    {
+      "name": "prune",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "run",
+        "api:prune",
+        "--configuration=production",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 9.741
+    },
+    {
+      "name": "historical-http",
+      "command": [
+        "node",
+        "docs/academic/scripts/stage02-http-audit.cjs",
+        "../audit-stage03/http.json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 6.558
+    },
+    {
+      "name": "format",
+      "command": ["npm.cmd", "exec", "--", "nx", "format:check", "--all"],
+      "exitCode": 0,
+      "durationSeconds": 3.839
+    }
+  ],
+  "firstCompleteRun": {
+    "exitCode": 0,
+    "log": "local audit-stage03/all1.log"
+  },
+  "initialFailures": [
+    "Caminho inicial do binário Nx incorreto e subpath não exportado; corrigido consultando package.json.bin",
+    "Executor @nx/jest concluiu asserções mas abortou no cleanup nativo Windows; substituído por nx:run-commands com Jest filho"
+  ],
+  "inventory": {
+    "typescript": "6.0.3",
+    "inventory": [
+      {
+        "file": "apps/api/src/app/app.controller.ts",
+        "classes": 1,
+        "methods": 1,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["getData"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/app.module.ts",
+        "classes": 1,
+        "methods": 0,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [],
+        "hasImplementedLogic": false
+      },
+      {
+        "file": "apps/api/src/app/app.service.ts",
+        "classes": 1,
+        "methods": 1,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["getData"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/health.controller.ts",
+        "classes": 1,
+        "methods": 1,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["check"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-query.service.ts",
+        "classes": 1,
+        "methods": 2,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["search", "filterByStatus"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-state.service.ts",
+        "classes": 1,
+        "methods": 2,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["complete", "reopen"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-statistics.service.ts",
+        "classes": 1,
+        "methods": 3,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["getStatistics", "countPending", "countCompleted"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-validation.service.ts",
+        "classes": 1,
+        "methods": 4,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [
+          "validateCreate",
+          "validateUpdate",
+          "getRecord",
+          "validateTitle"
+        ],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todos.controller.ts",
+        "classes": 1,
+        "methods": 9,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [
+          "findAll",
+          "search",
+          "getStatistics",
+          "complete",
+          "reopen",
+          "findOne",
+          "create",
+          "update",
+          "remove"
+        ],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todos.service.ts",
+        "classes": 1,
+        "methods": 6,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [
+          "findAll",
+          "findOne",
+          "create",
+          "update",
+          "remove",
+          "getTodo"
+        ],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/main.ts",
+        "classes": 0,
+        "methods": 0,
+        "functions": 1,
+        "interfaces": 0,
+        "implemented": ["bootstrap"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "packages/types/src/index.ts",
+        "classes": 0,
+        "methods": 0,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [],
+        "hasImplementedLogic": false
+      },
+      {
+        "file": "packages/types/src/lib/types.ts",
+        "classes": 0,
+        "methods": 0,
+        "functions": 0,
+        "interfaces": 8,
+        "implemented": [],
+        "hasImplementedLogic": false
+      }
+    ],
+    "totals": {
+      "productionFiles": 13,
+      "logicFiles": 10,
+      "classes": 10,
+      "methods": 29,
+      "functions": 1,
+      "interfaces": 8
+    }
+  }
+}

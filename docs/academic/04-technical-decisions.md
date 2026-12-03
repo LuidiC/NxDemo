@@ -51,3 +51,7 @@ O prompt desta etapa aprovou a Etapa 01 e autorizou explicitamente a evolução 
 - **D13 - LF:** atributos de repositório/editor/Prettier, sem alterar Git global. Checkout físico normalizado, sem mudar conteúdo versionado do lockfile/workflow/Docker ou snapshots históricos. Commit puramente de formatação separado.
 - **D14 - Segurança:** audits separados e caminhos npm explain confirmados. Crítico somente dev no snapshot atual; sem mudança de dependências. Alternativas compatíveis e migração major Nx descritas em 08, pendentes de aprovação específica. Não confundir versão raiz corrigida com cópia aninhada vulnerável.
 - **D15 - Evidências:** script AST histórico intacto, contagem após staging, JSONs stage02 separados. Regressões essenciais em Jest e diagnóstico HTTP com asserções; cobertura integral e organização das três categorias ficam para a 03. Documentação 01/05 e evidências originais preservadas; 02/03/04 atualizados por apêndices.
+
+## Atualização Etapa 03
+
+Suítes locais formalizadas conforme 09/10/11 e stage03-\*.json. Testes antes mistos reclassificados como integração real. Bootstrap recebeu comunicação IPC mínima para porta atribuída pelo SO; sem mudança de contrato HTTP. CI remoto permanece pendente na Etapa 04; histórico e evidências anteriores preservados.

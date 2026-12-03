@@ -73,3 +73,7 @@ npm.cmd exec -- nx e2e api-e2e --skip-nx-cache --runInBand
 Etapa 02: 13 arquivos de produção, 10 com lógica, 10 classes e 30 métodos/funções; 63 testes unitários + 1 e2e e 59 cenários HTTP diagnósticos aprovados. Essas evidências não representam cobertura integral nem aprovação definitiva.
 
 Audit completo reporta 44 alertas; omit=dev reporta 5 (4 altos, 1 moderado), sem crítico em produção. Dependências permanecem inalteradas; recomendações individuais em 08. GitHub Actions do fork segue desabilitado; workflow herdado depende de Nx Cloud sem conexão válida e será tratado na Etapa 04. Docker/deploy pertencem à Etapa 05. PassWithNoTests e teardown serão revisados na Etapa 03. Publicação atual por branches, sem PR/merge automático.
+
+## Testes formais - Etapa 03
+
+Use `npm run test:unit`, `npm run test:integration`, `npm run test:acceptance`, `npm run test:all` e `npm run test:coverage`. Relatórios em reports/; cobertura HTML/LCOV em coverage/unit. Scripts configuram Nx Cloud/daemon somente no processo. Veja docs/academic/09-automated-test-strategy.md e 11-test-results-and-coverage.md. As contagens anteriores acima são snapshots históricos.

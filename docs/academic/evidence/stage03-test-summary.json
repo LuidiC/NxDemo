@@ -1,0 +1,642 @@
+{
+  "unit": {
+    "numTotalTests": 56,
+    "numPassedTests": 56,
+    "numFailedTests": 0,
+    "numPendingTests": 0,
+    "numTotalTestSuites": 5,
+    "durationSeconds": 7.384,
+    "cases": [
+      {
+        "file": "apps\\api\\src\\app\\todos.controller.spec.ts",
+        "name": "delegates every task operation without changing the response",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\app.service.spec.ts",
+        "name": "AppService getData should return \"Hello API\"",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\app.controller.spec.ts",
+        "name": "delegates the principal response",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation {}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation null",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation []",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation {\"title\":\"\"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation {\"title\":\" \"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation {\"title\":1}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation {\"title\":null}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation {\"title\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation {\"title\":\"ok\",\"id\":1}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid creation \"2026-12-03T00:03:43.422Z\"",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation normalizes without mutation and accepts boundary",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates null",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates []",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"id\":1}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"createdAt\":\"x\"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"completed\":\"true\"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"completed\":\"false\"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"completed\":1}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"title\":1}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"title\":\" \"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation rejects invalid updates {\"title\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation accepts boolean true",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation accepts boolean false",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated validation normalizes update without mutation",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers searches Alpha",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers searches ALPHA",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers searches  alpha   work ",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers handles empty, absent and unmatched queries",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers filters and combines without mutation",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers rejects invalid query {\"q\":1}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers rejects invalid query {\"other\":1}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers rejects invalid query {\"status\":[\"pending\"]}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers rejects invalid query null",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers rejects invalid query []",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers rejects status",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers calculates distribution []",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers calculates distribution [{\"id\":1,\"title\":\"Alpha  Work\",\"completed\":false,\"createdAt\":\"2026-01-01\"},{\"id\":2,\"title\":\"Beta\",\"completed\":true,\"createdAt\":\"2026-01-01\"}]",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers calculates distribution [{\"id\":1,\"title\":\"Alpha  Work\",\"completed\":true,\"createdAt\":\"2026-01-01\"},{\"id\":2,\"title\":\"Beta\",\"completed\":true,\"createdAt\":\"2026-01-01\"}]",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers calculates distribution [{\"id\":1,\"title\":\"Alpha  Work\",\"completed\":false,\"createdAt\":\"2026-01-01\"},{\"id\":2,\"title\":\"Beta\",\"completed\":false,\"createdAt\":\"2026-01-01\"}]",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers calculates distribution [{\"id\":1,\"title\":\"Alpha  Work\",\"completed\":false,\"createdAt\":\"2026-01-01\"},{\"id\":2,\"title\":\"Beta\",\"completed\":true,\"createdAt\":\"2026-01-01\"},{\"id\":3,\"title\":\"Alpha  Work\",\"completed\":false,\"createdAt\":\"2026-01-01\"}]",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers delegates state true",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers delegates state false",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated consumers propagates state errors",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage supports CRUD with controlled validation",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage does not consume ID or mutate state after validation failure",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage returns defensive copies",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage rejects invalid ID 0",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage rejects invalid ID -1",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage rejects invalid ID 1.5",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage rejects invalid ID NaN",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\task-services.spec.ts",
+        "name": "isolated storage rejects invalid ID Infinity",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\app\\health.controller.spec.ts",
+        "name": "returns a valid health contract",
+        "status": "passed"
+      }
+    ]
+  },
+  "integration": {
+    "numTotalTests": 62,
+    "numPassedTests": 62,
+    "numFailedTests": 0,
+    "numPendingTests": 0,
+    "numTotalTestSuites": 2,
+    "durationSeconds": 5.579,
+    "cases": [
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation normalizes a valid creation without mutating its input",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: missing title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: empty title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: whitespace title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: numeric title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: null title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: long title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: unknown field",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: immutable field",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: array",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: null body",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: string body",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: undefined body",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects creation: non-JSON object",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation accepts the title length boundary after trimming",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: string true",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: string false",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: numeric completed",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: null completed",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: empty update",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: unknown field",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: immutable id",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: immutable date",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: empty title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: whitespace title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: numeric title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: long title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: array body",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: null body",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: non-JSON object",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: partially valid body",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation rejects update atomically: valid and immutable fields",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Validation accepts real booleans and normalizes an updated title",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries finds a partial title with normalized spaces and case: something great",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries finds a partial title with normalized spaces and case: SOMETHING GREAT",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries finds a partial title with normalized spaces and case:   something   GREAT  ",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries returns all tasks for an empty query: undefined",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries returns all tasks for an empty query: ",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries returns all tasks for an empty query:   ",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries returns an empty list without matches",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries filters both statuses and combines search with status",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries rejects an invalid status",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries rejects invalid query parameters: {\"q\":[\"Nx\",\"Cloud\"]}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries rejects invalid query parameters: {\"q\":4}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries rejects invalid query parameters: {\"status\":[\"pending\",\"completed\"]}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries rejects invalid query parameters: {\"unknown\":\"value\"}",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Queries does not expose or mutate internal data",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Statistics reports the initial counts",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Statistics derives current counts after creation, completion, reopening and removal",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression Statistics returns zero completion for an empty collection",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity completes idempotently while preserving identity, title and creation date",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity reopens idempotently while preserving other fields",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity returns not found for operations on a missing task",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity rejects an invalid direct-service ID: 0",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity rejects an invalid direct-service ID: -1",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity rejects an invalid direct-service ID: 1.5",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity rejects an invalid direct-service ID: NaN",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity rejects an invalid direct-service ID: Infinity",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity rejects an invalid direct-service ID: 9007199254740992",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity keeps IDs unique without consuming IDs on failed creations",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\todos.integration.spec.ts",
+        "name": "Task management regression State and storage integrity returns defensive copies for CRUD and list results",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api\\src\\integration\\http.integration.spec.ts",
+        "name": "HTTP composition resolves static routes and propagates HTTP errors",
+        "status": "passed"
+      }
+    ]
+  },
+  "acceptance": {
+    "numTotalTests": 4,
+    "numPassedTests": 4,
+    "numFailedTests": 0,
+    "numPendingTests": 0,
+    "numTotalTestSuites": 1,
+    "durationSeconds": 4.961,
+    "cases": [
+      {
+        "file": "apps\\api-e2e\\src\\api\\api.spec.ts",
+        "name": "built API acceptance Given an available API, returns principal and health contracts",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api-e2e\\src\\api\\api.spec.ts",
+        "name": "built API acceptance Given a task, when updated, completed, reopened and deleted, preserves identity",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api-e2e\\src\\api\\api.spec.ts",
+        "name": "built API acceptance Given known data, queries and statistics reflect changes",
+        "status": "passed"
+      },
+      {
+        "file": "apps\\api-e2e\\src\\api\\api.spec.ts",
+        "name": "built API acceptance Given invalid inputs, rejects them without changing the task",
+        "status": "passed"
+      }
+    ]
+  }
+}
