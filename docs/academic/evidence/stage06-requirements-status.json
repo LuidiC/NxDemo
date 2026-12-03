@@ -65,70 +65,70 @@
       "description": "Build na etapa de Commit",
       "source": "p.1, item 1a",
       "status": "ATENDIDO",
-      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
-      "relatedFile": "13-pipeline-execution-and-evidence.md",
-      "action": "Preservar gates e confirmar último SHA no PR",
-      "stage": "4"
+      "evidence": "Commit da main run47116676326 executou build com sucesso",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Manter build e metadados vinculados ao SHA",
+      "stage": "06"
     },
     {
       "id": "R08",
       "description": "Testes unitários na etapa de Commit",
       "source": "p.2, item 1b-i",
       "status": "ATENDIDO",
-      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
-      "relatedFile": "13-pipeline-execution-and-evidence.md",
-      "action": "Preservar gates e confirmar último SHA no PR",
-      "stage": "3 e 4"
+      "evidence": "Commit da main executou formato, lint, tipos, 56 testes unitários e cobertura; zero falhos/ignorados",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Preservar gates de Commit",
+      "stage": "06"
     },
     {
       "id": "R09",
       "description": "Testes de integração na etapa de Commit",
       "source": "p.2, item 1b-ii",
       "status": "ATENDIDO",
-      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
-      "relatedFile": "13-pipeline-execution-and-evidence.md",
-      "action": "Preservar gates e confirmar último SHA no PR",
-      "stage": "3 e 4"
+      "evidence": "Commit da main executou 62 testes de integração aprovados",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Preservar testes de integração",
+      "stage": "06"
     },
     {
       "id": "R10",
       "description": "Ao menos um teste de aceitação automatizado",
       "source": "p.2, item 2a",
       "status": "ATENDIDO",
-      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
-      "relatedFile": "13-pipeline-execution-and-evidence.md",
-      "action": "Preservar gates e confirmar último SHA no PR",
-      "stage": "3 e 4"
+      "evidence": "Acceptance da main aprovou 4 testes do pacote isolado sem reconstrução",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Preservar validação do artefato recebido",
+      "stage": "06"
     },
     {
       "id": "R11",
       "description": "Validação funcional e/ou não funcional",
       "source": "p.2, item 2a",
       "status": "ATENDIDO",
-      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
-      "relatedFile": "13-pipeline-execution-and-evidence.md",
-      "action": "Preservar gates e confirmar último SHA no PR",
-      "stage": "3"
+      "evidence": "Main run47116676326: 56/62/4 testes, zero falhos/ignorados; cobertura92,21/95,23/100/92,19%",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Manter gates e relatórios da execução definitiva",
+      "stage": "06"
     },
     {
       "id": "R12",
       "description": "Lançamento: entrega do sistema aos usuários",
       "source": "p.2, item 3a",
       "status": "ATENDIDO",
-      "evidence": "Imagem candidata remota recuperada e implantada localmente via script em loopback; health e smoke aprovados",
-      "relatedFile": "ci.yml",
-      "action": "Manter imagem e ensaiar demonstração",
-      "stage": "5"
+      "evidence": "GHCR publicou imagem da main e digest foi recuperado/implantado localmente; health e10smoke aprovados",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Preservar identidade por SHA/run/attempt/digest",
+      "stage": "06"
     },
     {
       "id": "R13",
       "description": "Implantar em servidor gratuito ou container Docker",
       "source": "p.2, item 3b",
       "status": "ATENDIDO",
-      "evidence": "Container Docker local persistente comprovado; destino autorizado de demonstração",
-      "relatedFile": "apps/api/Dockerfile",
-      "action": "Publicação oficial e main-release aguardam revisão05",
-      "stage": "5"
+      "evidence": "Container Docker da main saudável em127.0.0.1:3105, implantado pelo script por digest GHCR",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Revalidar ambiente antes da apresentação",
+      "stage": "06"
     },
     {
       "id": "R14",
@@ -215,10 +215,10 @@
       "description": "Código-fonte do script de implantação",
       "source": "p.3, Entregáveis 3",
       "status": "ATENDIDO",
-      "evidence": "Scripts deploy/load/deploy/health/smoke versionados e efetivamente utilizados",
-      "relatedFile": "ci.yml; Dockerfile",
-      "action": "Entregar código no pacote acadêmico posterior",
-      "stage": "5"
+      "evidence": "deploy/deploy.cjs e deploy/smoke.cjs versionados e usados na implantação da main por digest",
+      "relatedFile": "18-final-pipeline-and-release-evidence.md; deploy/; .github/workflows/ci.yml",
+      "action": "Incluir fontes no pacote acadêmico da Etapa07",
+      "stage": "06"
     },
     {
       "id": "R23",
