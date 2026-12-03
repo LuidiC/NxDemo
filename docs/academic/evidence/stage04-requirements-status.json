@@ -135,9 +135,9 @@
       "description": "Aplicar build, CI, CD, empacotamento e DevOps",
       "source": "p.1, contexto do trabalho",
       "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "Git/Nx/build/prune reais; CI falho e CD ausente",
+      "evidence": "Git/Nx/build/prune e CI Commit→Aceitação validados em Linux; CD e lançamento ausentes",
       "relatedFile": "nx.json; ci.yml; Dockerfile",
-      "action": "Completar gates, release e evidências",
+      "action": "Preservar CI e implementar release com evidências na Etapa 05",
       "stage": "4 a 6"
     },
     {
@@ -255,9 +255,9 @@
       "description": "Demonstração prática e ao vivo do pipeline",
       "source": "Orientação posterior fornecida, seção 2",
       "status": "NÃO ATENDIDO",
-      "evidence": "Pipeline do fork ainda não operacional",
+      "evidence": "Pipeline de CI operacional no fork com runs verdes e bloqueio negativo comprovado; demonstração prática ao vivo ainda futura",
       "relatedFile": "ci.yml",
-      "action": "Preparar pipeline e demonstração real",
+      "action": "Ensaiar demonstração ao vivo com histórico real e complementar lançamento na Etapa 05",
       "stage": "4, 5 e 7"
     },
     {
@@ -275,9 +275,9 @@
       "description": "Ambientes previamente configurados e testados",
       "source": "Orientação posterior fornecida, seção 2",
       "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "Build, tipos, lint, formato, prune, 64 testes e 59 cenários HTTP locais aprovados; deploy/Docker seguem futuros",
+      "evidence": "Node padronizado, 122 testes locais e CI Linux aprovados; ambiente de deploy/Docker e ensaio da apresentação ainda pendentes",
       "relatedFile": "05-validation-evidence.md",
-      "action": "Validar destino e ensaiar antes da aula",
+      "action": "Validar destino na Etapa 05 e ensaiar antes da aula",
       "stage": "5 e 7"
     }
   ],
