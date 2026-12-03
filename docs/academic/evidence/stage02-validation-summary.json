@@ -1,0 +1,181 @@
+{
+  "stage": "02",
+  "date": "2026-12-02",
+  "timezone": "America/Sao_Paulo",
+  "parentCommit": "aa80a7eeb56a2e67865f68865ea786b9ec1bdcc3",
+  "commands": [
+    {
+      "name": "build",
+      "command": "npm exec -- nx build api --skip-nx-cache --outputStyle=static",
+      "exitCode": 0,
+      "durationSeconds": 6.37
+    },
+    {
+      "name": "lint",
+      "command": "npm exec -- nx run-many -t lint --skip-nx-cache --outputStyle=static",
+      "exitCode": 0,
+      "durationSeconds": 7.879
+    },
+    {
+      "name": "types-api",
+      "command": "npm exec -- tsc -p apps/api/tsconfig.app.json --noEmit",
+      "exitCode": 0,
+      "durationSeconds": 2.081
+    },
+    {
+      "name": "types-unit",
+      "command": "npm exec -- tsc -p apps/api/tsconfig.spec.json --noEmit",
+      "exitCode": 0,
+      "durationSeconds": 2.509
+    },
+    {
+      "name": "types-e2e",
+      "command": "npm exec -- tsc -p apps/api-e2e/tsconfig.spec.json --noEmit",
+      "exitCode": 0,
+      "durationSeconds": 1.791
+    },
+    {
+      "name": "types-lib",
+      "command": "npm exec -- tsc -p packages/types/tsconfig.lib.json --noEmit",
+      "exitCode": 0,
+      "durationSeconds": 1.547
+    },
+    {
+      "name": "prune",
+      "command": "npm exec -- nx run api:prune --configuration=production --skip-nx-cache --outputStyle=static",
+      "exitCode": 0,
+      "durationSeconds": 7.178
+    },
+    {
+      "name": "graph",
+      "command": "npm exec -- nx graph --file=../audit-stage02/project-graph.json",
+      "exitCode": 0,
+      "durationSeconds": 4.738
+    },
+    {
+      "durationSeconds": 19.575,
+      "command": "npm exec -- nx e2e api-e2e --skip-nx-cache --outputStyle=static --runInBand --json --outputFile=../audit-stage02/e2e-results.json",
+      "name": "e2e",
+      "exitCode": 0
+    },
+    {
+      "durationSeconds": 4.352,
+      "exitCode": 0,
+      "name": "format",
+      "command": "npm exec -- nx format:check --all"
+    },
+    {
+      "name": "unit",
+      "command": "npm exec -- nx test api --skip-nx-cache --outputStyle=static --runInBand --json --outputFile=../../../audit-stage02/unit-results.json",
+      "exitCode": 0,
+      "durationSeconds": 13.5822047
+    },
+    {
+      "exitCode": 0,
+      "durationSeconds": 5.9586231,
+      "name": "http",
+      "command": "node docs/academic/scripts/stage02-http-audit.cjs ../audit-stage02/http-results.json"
+    },
+    {
+      "exitCode": 1,
+      "durationSeconds": 8.8527718,
+      "command": "npm audit --json"
+    },
+    {
+      "exitCode": 1,
+      "command": "npm audit --omit=dev --json",
+      "durationSeconds": 2.2964498
+    }
+  ],
+  "tests": {
+    "unit": {
+      "numTotalTestSuites": 3,
+      "numPassedTestSuites": 3,
+      "numFailedTestSuites": 0,
+      "numTotalTests": 63,
+      "numPassedTests": 63,
+      "numFailedTests": 0,
+      "numPendingTests": 0,
+      "numTodoTests": 0,
+      "success": true
+    },
+    "e2e": {
+      "numTotalTestSuites": 1,
+      "numPassedTestSuites": 1,
+      "numFailedTestSuites": 0,
+      "numTotalTests": 1,
+      "numPassedTests": 1,
+      "numFailedTests": 0,
+      "numPendingTests": 0,
+      "numTodoTests": 0,
+      "success": true
+    }
+  },
+  "httpSummary": {
+    "stage": "02",
+    "port": 59665,
+    "processStopped": true,
+    "portReleased": true,
+    "durationSeconds": 0.88,
+    "total": 59,
+    "passed": 59,
+    "failed": 0,
+    "fatalError": null
+  },
+  "diagnosticCorrections": [
+    {
+      "command": "npm exec -- tsc -p apps/api/tsconfig.app.json --noEmit",
+      "exitCode": 1,
+      "cause": "Object.hasOwn exige lib ES2022; substituído por keys.includes, preservando tsconfig e centralização."
+    },
+    {
+      "command": "npm exec -- prettier --write ... .editorconfig .prettierrc",
+      "exitCode": null,
+      "cause": "Prettier não infere parser para .editorconfig; código individual não capturado; política editada diretamente e arquivo validado por revisão; format:check usa somente formatos suportados."
+    }
+  ],
+  "limitations": [
+    "Sem cobertura percentual medida",
+    "passWithNoTests herdado preservado para revisão na Etapa 03",
+    "Sem mudança de dependências/pipeline/Docker",
+    "E2E mantém avisos herdados de watch/teardown; contagem JSON real verificada"
+  ],
+  "finalReview": {
+    "protectedFilesUnchanged": [
+      "docs/academic/01-project-baseline.md",
+      "docs/academic/05-validation-evidence.md",
+      "docs/academic/scripts/code-inventory.cjs",
+      "docs/academic/evidence/code-inventory.json",
+      "docs/academic/evidence/requirements-status.json",
+      "docs/academic/evidence/validation-summary.json",
+      "package.json",
+      "package-lock.json",
+      ".github/workflows/ci.yml",
+      "apps/api/Dockerfile",
+      "apps/api/src/app/app.controller.spec.ts",
+      "apps/api/src/app/app.service.spec.ts",
+      "apps/api-e2e/src/api/api.spec.ts"
+    ],
+    "historicalDocumentsAppendOnly": [
+      "02-requirements-traceability.md",
+      "03-implementation-roadmap.md",
+      "04-technical-decisions.md"
+    ],
+    "inventoryReproduced": true,
+    "testsHaveNoSkippedOrTodo": true,
+    "remainingProjectProcesses": 0
+  },
+  "additionalFinalChecks": [
+    {
+      "exitCode": 0,
+      "durationSeconds": 8.866,
+      "name": "format-final",
+      "command": "npm exec -- nx format:check --all"
+    },
+    {
+      "command": "git diff --cached --check",
+      "exitCode": 0,
+      "durationSeconds": 0.079
+    }
+  ]
+}

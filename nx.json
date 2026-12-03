@@ -36,6 +36,5 @@
       "inputs": ["production", "^production"]
     }
   },
-  "nxCloudId": "6ace6a4fa5c5e2bed2e29a3c",
-  "analytics": true
+  "analytics": false
 }

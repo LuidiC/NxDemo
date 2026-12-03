@@ -1,0 +1,436 @@
+{
+  "commands": [
+    {
+      "name": "format-write",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "prettier",
+        "--write",
+        "tools/artifact.cjs",
+        "tools/ci-summary.cjs",
+        "tools/runtime-resolution.cjs",
+        "tools/typecheck.cjs",
+        "tools/test-runner.cjs",
+        "apps/api-e2e/src/api/api.spec.ts",
+        "apps/api-e2e/src/support/test-setup.ts",
+        "package.json",
+        ".github/workflows/ci.yml"
+      ],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 0.937
+    },
+    {
+      "name": "format",
+      "command": ["npm.cmd", "exec", "--", "nx", "format:check", "--all"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 2.228
+    },
+    {
+      "name": "lint",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "run-many",
+        "-t",
+        "lint",
+        "--projects=api,api-e2e,types",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 10.934
+    },
+    {
+      "name": "typecheck",
+      "command": ["npm.cmd", "run", "typecheck"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 4.061
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "build",
+        "api",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 4.089
+    },
+    {
+      "name": "coverage",
+      "command": ["npm.cmd", "run", "test:coverage"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 6.163
+    },
+    {
+      "name": "integration",
+      "command": ["npm.cmd", "run", "test:integration"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 5.829
+    },
+    {
+      "name": "acceptance",
+      "command": ["npm.cmd", "run", "test:acceptance"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 7.512
+    },
+    {
+      "name": "prune",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "run",
+        "api:prune",
+        "--configuration=production",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 4.34
+    },
+    {
+      "name": "pack",
+      "command": [
+        "npm.cmd",
+        "run",
+        "artifact:pack",
+        "--",
+        "<workspace>\\audit-stage04\\app"
+      ],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 0.593
+    },
+    {
+      "name": "absent",
+      "command": [
+        "node",
+        "tools/artifact.cjs",
+        "verify",
+        "<workspace>\\audit-stage04\\not-present"
+      ],
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "durationSeconds": 0.07
+    },
+    {
+      "name": "corrupted",
+      "command": [
+        "node",
+        "tools/artifact.cjs",
+        "verify",
+        "<workspace>\\audit-stage04\\app"
+      ],
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "durationSeconds": 0.096
+    },
+    {
+      "name": "integrity",
+      "command": [
+        "node",
+        "tools/artifact.cjs",
+        "verify",
+        "<workspace>\\audit-stage04\\app"
+      ],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 0.115
+    },
+    {
+      "name": "isolated-install",
+      "command": ["npm.cmd", "ci", "--omit=dev", "--ignore-scripts"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 10.02
+    },
+    {
+      "name": "artifact-audit",
+      "command": ["npm.cmd", "audit", "--omit=dev", "--json"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 3.919
+    },
+    {
+      "name": "resolution",
+      "command": ["node", "tools/runtime-resolution.cjs"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 0.073
+    },
+    {
+      "name": "artifact-acceptance",
+      "command": ["npm.cmd", "run", "test:acceptance:artifact"],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 6.09
+    },
+    {
+      "name": "report-summary",
+      "command": [
+        "node",
+        "tools/ci-summary.cjs",
+        "unit",
+        "integration",
+        "acceptance"
+      ],
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "durationSeconds": 0.057
+    }
+  ],
+  "negative": [
+    {
+      "name": "coverage-block",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "durationSeconds": 3.228,
+      "command": [
+        "node",
+        "node_modules/jest/bin/jest.js",
+        "--config",
+        "apps/api/jest.config.cts",
+        "--runInBand",
+        "--coverage",
+        "--coverageThreshold",
+        "{\"global\": {\"statements\": 101}}"
+      ]
+    },
+    {
+      "name": "empty-tests",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "durationSeconds": 3.518,
+      "command": [
+        "npm.cmd",
+        "run",
+        "test:unit",
+        "--",
+        "--testPathPatterns=__no_files__"
+      ]
+    },
+    {
+      "name": "missing-report",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "durationSeconds": 0.046,
+      "command": ["node", "tools/ci-summary.cjs", "acceptance"]
+    },
+    {
+      "name": "sha-mismatch",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "durationSeconds": 0.055,
+      "command": [
+        "node",
+        "tools/artifact.cjs",
+        "verify",
+        "<workspace>\\audit-stage04\\app"
+      ]
+    }
+  ],
+  "node": "24.23.0",
+  "npm": "11.21.3",
+  "cleanInstall": {
+    "exitCode": 0,
+    "log": "npm-ci-final.log (local)"
+  },
+  "initialIssues": [
+    "Schematics does not share runtime version 11.2.12; preserved its original range",
+    "Updated npm lockfile required Prettier normalization"
+  ],
+  "tests": {
+    "unit": {
+      "numTotalTests": 56,
+      "numPassedTests": 56,
+      "numFailedTests": 0,
+      "numPendingTests": 0
+    },
+    "integration": {
+      "numTotalTests": 62,
+      "numPassedTests": 62,
+      "numFailedTests": 0,
+      "numPendingTests": 0
+    },
+    "acceptance": {
+      "numTotalTests": 4,
+      "numPassedTests": 4,
+      "numFailedTests": 0,
+      "numPendingTests": 0
+    }
+  },
+  "afterNegativeRevert": {
+    "command": "npm run test:all",
+    "exitCode": 0,
+    "tests": 122
+  },
+  "inventory": {
+    "typescript": "6.0.3",
+    "inventory": [
+      {
+        "file": "apps/api/src/app/app.controller.ts",
+        "classes": 1,
+        "methods": 1,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["getData"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/app.module.ts",
+        "classes": 1,
+        "methods": 0,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [],
+        "hasImplementedLogic": false
+      },
+      {
+        "file": "apps/api/src/app/app.service.ts",
+        "classes": 1,
+        "methods": 1,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["getData"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/health.controller.ts",
+        "classes": 1,
+        "methods": 1,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["check"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-query.service.ts",
+        "classes": 1,
+        "methods": 2,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["search", "filterByStatus"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-state.service.ts",
+        "classes": 1,
+        "methods": 2,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["complete", "reopen"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-statistics.service.ts",
+        "classes": 1,
+        "methods": 3,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": ["getStatistics", "countPending", "countCompleted"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todo-validation.service.ts",
+        "classes": 1,
+        "methods": 4,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [
+          "validateCreate",
+          "validateUpdate",
+          "getRecord",
+          "validateTitle"
+        ],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todos.controller.ts",
+        "classes": 1,
+        "methods": 9,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [
+          "findAll",
+          "search",
+          "getStatistics",
+          "complete",
+          "reopen",
+          "findOne",
+          "create",
+          "update",
+          "remove"
+        ],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/app/todos.service.ts",
+        "classes": 1,
+        "methods": 6,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [
+          "findAll",
+          "findOne",
+          "create",
+          "update",
+          "remove",
+          "getTodo"
+        ],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "apps/api/src/main.ts",
+        "classes": 0,
+        "methods": 0,
+        "functions": 1,
+        "interfaces": 0,
+        "implemented": ["bootstrap"],
+        "hasImplementedLogic": true
+      },
+      {
+        "file": "packages/types/src/index.ts",
+        "classes": 0,
+        "methods": 0,
+        "functions": 0,
+        "interfaces": 0,
+        "implemented": [],
+        "hasImplementedLogic": false
+      },
+      {
+        "file": "packages/types/src/lib/types.ts",
+        "classes": 0,
+        "methods": 0,
+        "functions": 0,
+        "interfaces": 8,
+        "implemented": [],
+        "hasImplementedLogic": false
+      }
+    ],
+    "totals": {
+      "productionFiles": 13,
+      "logicFiles": 10,
+      "classes": 10,
+      "methods": 29,
+      "functions": 1,
+      "interfaces": 8
+    }
+  }
+}

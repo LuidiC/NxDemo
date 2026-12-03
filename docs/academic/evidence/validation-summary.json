@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-02",
+  "timezone": "America/Sao_Paulo",
+  "baseline": "2b777cc80649a29b4ffb8cca5384a74710d05e27",
+  "commands": [
+    {
+      "durationSeconds": 1.214,
+      "command": "npm exec -- nx --version",
+      "name": "nx-version",
+      "exitCode": 0
+    },
+    {
+      "durationSeconds": 6.941,
+      "command": "npm exec -- nx show projects --json",
+      "name": "nx-projects",
+      "exitCode": 0
+    },
+    {
+      "durationSeconds": 6.303,
+      "command": "npm exec -- nx show project api --json",
+      "name": "nx-api",
+      "exitCode": 0
+    },
+    {
+      "durationSeconds": 6.992,
+      "command": "npm exec -- nx show project api-e2e --json",
+      "name": "nx-e2e",
+      "exitCode": 0
+    },
+    {
+      "durationSeconds": 6.141,
+      "command": "npm exec -- nx show project types --json",
+      "name": "nx-types",
+      "exitCode": 0
+    },
+    {
+      "durationSeconds": 6.528,
+      "command": "npm exec -- nx graph --file=../audit-local/project-graph.json",
+      "name": "nx-graph",
+      "exitCode": 0
+    },
+    {
+      "exitCode": 0,
+      "durationSeconds": 6.531,
+      "command": "npm exec -- nx build api --skip-nx-cache --outputStyle=static",
+      "name": "build-recovery"
+    },
+    {
+      "exitCode": 0,
+      "command": "npm exec -- nx test api --skip-nx-cache --outputStyle=static --runInBand --json --outputFile=../../../audit-local/unit-results.json",
+      "name": "unit",
+      "durationSeconds": 11.049
+    },
+    {
+      "exitCode": 0,
+      "durationSeconds": 7.777,
+      "command": "npm exec -- nx run-many -t lint --skip-nx-cache --outputStyle=static",
+      "name": "lint-recovery"
+    },
+    {
+      "exitCode": 1,
+      "command": "npm exec -- nx format:check --all",
+      "name": "format",
+      "durationSeconds": 2.947
+    },
+    {
+      "exitCode": 0,
+      "command": "npm exec -- tsc -p apps/api/tsconfig.app.json --noEmit",
+      "name": "types-api",
+      "durationSeconds": 2.224
+    },
+    {
+      "exitCode": 0,
+      "command": "npm exec -- tsc -p apps/api/tsconfig.spec.json --noEmit",
+      "name": "types-unit",
+      "durationSeconds": 2.367
+    },
+    {
+      "exitCode": 0,
+      "command": "npm exec -- tsc -p apps/api-e2e/tsconfig.spec.json --noEmit",
+      "name": "types-e2e",
+      "durationSeconds": 1.85
+    },
+    {
+      "exitCode": 0,
+      "command": "npm exec -- tsc -p packages/types/tsconfig.lib.json --noEmit",
+      "name": "types-lib",
+      "durationSeconds": 1.509
+    },
+    {
+      "exitCode": 0,
+      "command": "npm exec -- nx e2e api-e2e --skip-nx-cache --outputStyle=static --runInBand --json --outputFile=../audit-local/e2e-results.json",
+      "durationSeconds": 18.702,
+      "name": "e2e"
+    },
+    {
+      "exitCode": 0,
+      "durationSeconds": 91.3131658,
+      "command": "npm ci"
+    },
+    {
+      "durationSeconds": 7.1763441,
+      "exitCode": 0,
+      "command": "npm exec -- nx run api:prune --configuration=production --skip-nx-cache --outputStyle=static"
+    },
+    {
+      "command": "docker build -f apps/api/Dockerfile -t tp1-nxdemo-baseline:diagnostic .",
+      "exitCode": 1,
+      "durationSeconds": 0.3618412
+    },
+    {
+      "command": "npm audit --json",
+      "durationSeconds": 12.8229692,
+      "exitCode": 1
+    },
+    {
+      "command": "python http-audit.py (node bundle + HTTP real)",
+      "durationSeconds": 3.4893075,
+      "exitCode": 0
+    }
+  ],
+  "tests": {
+    "unit": {
+      "numTotalTestSuites": 2,
+      "numPassedTestSuites": 2,
+      "numFailedTestSuites": 0,
+      "numTotalTests": 2,
+      "numPassedTests": 2,
+      "numFailedTests": 0,
+      "numPendingTests": 0,
+      "numTodoTests": 0,
+      "success": true
+    },
+    "e2e": {
+      "numTotalTestSuites": 1,
+      "numPassedTestSuites": 1,
+      "numFailedTestSuites": 0,
+      "numTotalTests": 1,
+      "numPassedTests": 1,
+      "numFailedTests": 0,
+      "numPendingTests": 0,
+      "numTodoTests": 0,
+      "success": true
+    }
+  },
+  "http": {
+    "command": "node dist/apps/api/main.cjs + real HTTP requests (urllib)",
+    "port": 49159,
+    "durationSeconds": 3.338,
+    "processStopped": true,
+    "portClosed": true,
+    "requests": [
+      {
+        "method": "GET",
+        "path": "/api",
+        "requestBody": null,
+        "status": 200,
+        "response": {
+          "message": "Hello API"
+        },
+        "durationMs": 52.05
+      },
+      {
+        "method": "GET",
+        "path": "/api/health",
+        "requestBody": null,
+        "status": 200,
+        "response": {
+          "status": "ok",
+          "timestamp": "2026-12-02T23:04:17.406Z",
+          "uptime": 1.1254698
+        },
+        "durationMs": 27.92
+      },
+      {
+        "method": "GET",
+        "path": "/api/todos",
+        "requestBody": null,
+        "status": 200,
+        "response": {
+          "data": [
+            {
+              "id": 1,
+              "title": "Build something great with Nx",
+              "completed": false,
+              "createdAt": "2026-12-02T23:04:17.101Z"
+            },
+            {
+              "id": 2,
+              "title": "Add remote caching with Nx Cloud",
+              "completed": false,
+              "createdAt": "2026-12-02T23:04:17.101Z"
+            }
+          ],
+          "total": 2
+        },
+        "durationMs": 3.22
+      },
+      {
+        "method": "POST",
+        "path": "/api/todos",
+        "requestBody": {
+          "title": "Auditoria TP1 temporaria"
+        },
+        "status": 201,
+        "response": {
+          "id": 3,
+          "title": "Auditoria TP1 temporaria",
+          "completed": false,
+          "createdAt": "2026-12-02T23:04:17.435Z"
+        },
+        "durationMs": 24.03
+      },
+      {
+        "method": "GET",
+        "path": "/api/todos/3",
+        "requestBody": null,
+        "status": 200,
+        "response": {
+          "id": 3,
+          "title": "Auditoria TP1 temporaria",
+          "completed": false,
+          "createdAt": "2026-12-02T23:04:17.435Z"
+        },
+        "durationMs": 18.11
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/todos/3",
+        "requestBody": {
+          "title": "Auditoria atualizada",
+          "completed": true
+        },
+        "status": 200,
+        "response": {
+          "id": 3,
+          "title": "Auditoria atualizada",
+          "completed": true,
+          "createdAt": "2026-12-02T23:04:17.435Z"
+        },
+        "durationMs": 17.58
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/todos/3",
+        "requestBody": null,
+        "status": 204,
+        "response": null,
+        "durationMs": 14.44
+      },
+      {
+        "method": "GET",
+        "path": "/api/todos/3",
+        "requestBody": null,
+        "status": 404,
+        "response": {
+          "message": "Todo #3 not found",
+          "error": "Not Found",
+          "statusCode": 404
+        },
+        "durationMs": 15.91
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/todos/999999",
+        "requestBody": {
+          "completed": true
+        },
+        "status": 404,
+        "response": {
+          "message": "Todo #999999 not found",
+          "error": "Not Found",
+          "statusCode": 404
+        },
+        "durationMs": 15.37
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/todos/999999",
+        "requestBody": null,
+        "status": 404,
+        "response": {
+          "message": "Todo #999999 not found",
+          "error": "Not Found",
+          "statusCode": 404
+        },
+        "durationMs": 2.19
+      },
+      {
+        "method": "GET",
+        "path": "/api/todos/not-an-integer",
+        "requestBody": null,
+        "status": 400,
+        "response": {
+          "message": "Validation failed (numeric string is expected)",
+          "error": "Bad Request",
+          "statusCode": 400
+        },
+        "durationMs": 12.52
+      },
+      {
+        "method": "POST",
+        "path": "/api/todos",
+        "requestBody": {},
+        "status": 201,
+        "response": {
+          "id": 4,
+          "completed": false,
+          "createdAt": "2026-12-02T23:04:17.547Z"
+        },
+        "durationMs": 16.33
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/todos/4",
+        "requestBody": null,
+        "status": 204,
+        "response": null,
+        "durationMs": 1.69
+      },
+      {
+        "method": "GET",
+        "path": "/api/todos",
+        "requestBody": null,
+        "status": 200,
+        "response": {
+          "data": [
+            {
+              "id": 1,
+              "title": "Build something great with Nx",
+              "completed": false,
+              "createdAt": "2026-12-02T23:04:17.101Z"
+            },
+            {
+              "id": 2,
+              "title": "Add remote caching with Nx Cloud",
+              "completed": false,
+              "createdAt": "2026-12-02T23:04:17.101Z"
+            }
+          ],
+          "total": 2
+        },
+        "durationMs": 11.86
+      }
+    ]
+  },
+  "npmAudit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 35,
+      "high": 8,
+      "critical": 1,
+      "total": 44
+    },
+    "highOrCritical": [
+      {
+        "package": "@nestjs/platform-express",
+        "severity": "high",
+        "direct": true,
+        "range": "10.4.18 - 10.4.22 || 11.1.2 - 11.2.8 || 12.0.0-alpha.0 - 12.2.0"
+      },
+      {
+        "package": "axios",
+        "severity": "high",
+        "direct": false,
+        "range": "1.0.0 - 1.19.0"
+      },
+      {
+        "package": "body-parser",
+        "severity": "high",
+        "direct": false,
+        "range": "2.0.0 - 2.3.0"
+      },
+      {
+        "package": "brace-expansion",
+        "severity": "high",
+        "direct": false,
+        "range": "4.0.0 - 5.0.11"
+      },
+      {
+        "package": "cross-spawn",
+        "severity": "critical",
+        "direct": false,
+        "range": "7.0.0 - 7.0.6"
+      },
+      {
+        "package": "follow-redirects",
+        "severity": "high",
+        "direct": false,
+        "range": "1.16.0 - 1.16.1"
+      },
+      {
+        "package": "multer",
+        "severity": "high",
+        "direct": false,
+        "range": "2.0.0 - 2.4.0"
+      },
+      {
+        "package": "nx",
+        "severity": "high",
+        "direct": true,
+        "range": "<=0.0.0-pr-34253-d811c6c || 17.0.4 - 17.0.5 || 17.3.0-beta.1 - 24.0.6 || 24.1.0-beta.0 - 24.1.0-rc.0"
+      },
+      {
+        "package": "smol-toml",
+        "severity": "high",
+        "direct": false,
+        "range": "<=1.8.0"
+      }
+    ]
+  },
+  "formatLfBlobs": {
+    "method": "Prettier check on LF blobs from HEAD, no files modified",
+    "failures": [
+      ".github/skills/nx-import/references/JEST.md",
+      ".github/skills/nx-import/references/VITE.md",
+      ".github/skills/nx-workspace/SKILL.md",
+      "README.md"
+    ]
+  },
+  "initialDiagnosticFailures": [
+    {
+      "command": "git clone https://github.com/LuidiC/NxDemo.git TP1-Gerenciamento-Configuracao-NxDemo",
+      "exitCode": 1,
+      "cause": "Sandbox: getaddrinfo() thread failed to start; clone aprovado fora do sandbox concluiu com 0."
+    },
+    {
+      "commands": [
+        "nx run --help",
+        "nx show projects --json",
+        "nx show project api --json",
+        "nx show project api-e2e --json",
+        "nx show project types --json",
+        "nx graph --file=../audit-local/project-graph.json"
+      ],
+      "exitCode": 1,
+      "cause": "Sockets excedem 95 caracteres no caminho temporário do sandbox; repetidos com NX_SOCKET_DIR curto fora do sandbox."
+    },
+    {
+      "command": "npm exec -- nx run --help",
+      "exitCode": 1,
+      "cause": "nx run --help exige projeto e target nesta versão; ajuda global nx --help utilizada com sucesso."
+    },
+    {
+      "command": "npm exec -- nx build api --skip-nx-cache --outputStyle=static",
+      "exitCode": 130,
+      "cause": "NX_CACHE_PROJECT_GRAPH=false no harness diagnóstico impediu leitura do grafo pelo executor; opção removida, build repetido e aprovado."
+    },
+    {
+      "command": "nx run-many -t lint --skip-nx-cache",
+      "exitCode": 0,
+      "cause": "Primeira execução com grafo desativado pulou enforce-module-boundaries; não aceita como validação completa. Repetição com grafo aprovado, sem esse aviso."
+    },
+    {
+      "command": "python http-audit.py (sandbox)",
+      "exitCode": 1,
+      "cause": "Timeout de conexão local apesar de servidor iniciado; repetição fora da rede isolada aprovada; processo e porta encerrados em ambas."
+    },
+    {
+      "command": "docker build -f apps/api/Dockerfile -t tp1-nxdemo-baseline:diagnostic . (sandbox)",
+      "exitCode": 1,
+      "cause": "Acesso negado a buildx/.lock. Repetição fora do sandbox comprovou daemon ausente."
+    }
+  ],
+  "remoteEvidence": {
+    "authenticatedLogin": "LuidiC",
+    "fork": "LuidiC/NxDemo",
+    "parent": "joaomarcelocpa/NxDemo",
+    "forkRelationVerified": "GitHub UI: forked from joaomarcelocpa/NxDemo; plugin get_repo confirma owner/admin.",
+    "initialMainAheadBehind": [0, 0],
+    "forkActions": "disabled_inherited_workflows",
+    "runs": [
+      {
+        "url": "https://github.com/joaomarcelocpa/NxDemo/actions/runs/39332425431",
+        "jobId": 118333608070,
+        "conclusion": "failure",
+        "failedStep": "npx nx start-ci-run",
+        "httpStatusInLog": 401,
+        "downstreamSteps": "setup-node/npm ci/format/build/test skipped"
+      },
+      {
+        "url": "https://github.com/joaomarcelocpa/NxDemo/actions/runs/38448923040",
+        "jobId": 115474493356,
+        "conclusion": "failure",
+        "failedStep": "npx nx start-ci-run",
+        "httpStatusInLog": null,
+        "downstreamSteps": "setup-node/npm ci/format/build/test skipped; log completo não consultado"
+      }
+    ]
+  }
+}

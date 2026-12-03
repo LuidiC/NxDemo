@@ -1,0 +1,1182 @@
+{
+  "stage": "02",
+  "port": 59665,
+  "processStopped": true,
+  "portReleased": true,
+  "durationSeconds": 0.88,
+  "total": 59,
+  "passed": 59,
+  "failed": 0,
+  "fatalError": null,
+  "scenarios": [
+    {
+      "scenario": "01 - Principal",
+      "method": "GET",
+      "endpoint": "/api",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "message": "Hello API"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "message": "Hello API"
+      },
+      "passed": true,
+      "durationMs": 2.75
+    },
+    {
+      "scenario": "02 - Health",
+      "method": "GET",
+      "endpoint": "/api/health",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "status ok, ISO timestamp, nonnegative uptime",
+      "observedStatus": 200,
+      "observedResult": {
+        "status": "ok",
+        "timestamp": "2026-12-02T23:27:29.104Z",
+        "uptime": 0.7809395
+      },
+      "passed": true,
+      "durationMs": 1.38
+    },
+    {
+      "scenario": "03 - Listagem original",
+      "method": "GET",
+      "endpoint": "/api/todos",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "two initial pending tasks",
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 1,
+            "title": "Build something great with Nx",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          },
+          {
+            "id": 2,
+            "title": "Add remote caching with Nx Cloud",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          }
+        ],
+        "total": 2
+      },
+      "passed": true,
+      "durationMs": 1.59
+    },
+    {
+      "scenario": "04 - Criacao com trim",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": "  Audit Functional Task  "
+      },
+      "expectedStatus": 201,
+      "expectedResult": "id 3, trimmed title, pending, ISO createdAt",
+      "observedStatus": 201,
+      "observedResult": {
+        "id": 3,
+        "title": "Audit Functional Task",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.120Z"
+      },
+      "passed": true,
+      "durationMs": 15.19
+    },
+    {
+      "scenario": "05 - Consulta individual",
+      "method": "GET",
+      "endpoint": "/api/todos/3",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "id": 3,
+        "title": "Audit Functional Task",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.120Z"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 3,
+        "title": "Audit Functional Task",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.120Z"
+      },
+      "passed": true,
+      "durationMs": 1.44
+    },
+    {
+      "scenario": "06 - Atualizacao original",
+      "method": "PATCH",
+      "endpoint": "/api/todos/3",
+      "input": {
+        "title": "  Audit Updated Task  "
+      },
+      "expectedStatus": 200,
+      "expectedResult": "trimmed new title, original id and date",
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 3,
+        "title": "Audit Updated Task",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.120Z"
+      },
+      "passed": true,
+      "durationMs": 1.56
+    },
+    {
+      "scenario": "07 - Exclusao",
+      "method": "DELETE",
+      "endpoint": "/api/todos/3",
+      "input": null,
+      "expectedStatus": 204,
+      "expectedResult": null,
+      "observedStatus": 204,
+      "observedResult": null,
+      "passed": true,
+      "durationMs": 1.05
+    },
+    {
+      "scenario": "08 - Consulta apos exclusao",
+      "method": "GET",
+      "endpoint": "/api/todos/3",
+      "input": null,
+      "expectedStatus": 404,
+      "expectedResult": "Not Found",
+      "observedStatus": 404,
+      "observedResult": {
+        "message": "Todo #3 not found",
+        "error": "Not Found",
+        "statusCode": 404
+      },
+      "passed": true,
+      "durationMs": 1.31
+    },
+    {
+      "scenario": "09 - Consulta inexistente",
+      "method": "GET",
+      "endpoint": "/api/todos/999999",
+      "input": null,
+      "expectedStatus": 404,
+      "expectedResult": "Not Found",
+      "observedStatus": 404,
+      "observedResult": {
+        "message": "Todo #999999 not found",
+        "error": "Not Found",
+        "statusCode": 404
+      },
+      "passed": true,
+      "durationMs": 1.03
+    },
+    {
+      "scenario": "17 - Estatisticas iniciais e rota estatica",
+      "method": "GET",
+      "endpoint": "/api/todos/statistics",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "total": 2,
+        "completed": 0,
+        "pending": 2,
+        "completionPercentage": 0
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "total": 2,
+        "completed": 0,
+        "pending": 2,
+        "completionPercentage": 0
+      },
+      "passed": true,
+      "durationMs": 0.85
+    },
+    {
+      "scenario": "Preparacao - Alpha",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": "Review Alpha Work"
+      },
+      "expectedStatus": 201,
+      "expectedResult": "new pending task",
+      "observedStatus": 201,
+      "observedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "passed": true,
+      "durationMs": 1.16
+    },
+    {
+      "scenario": "18 - Estatisticas apos criacao",
+      "method": "GET",
+      "endpoint": "/api/todos/statistics",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "total": 3,
+        "completed": 0,
+        "pending": 3,
+        "completionPercentage": 0
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "total": 3,
+        "completed": 0,
+        "pending": 3,
+        "completionPercentage": 0
+      },
+      "passed": true,
+      "durationMs": 0.73
+    },
+    {
+      "scenario": "Preparacao - Beta",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": "Review Beta Work"
+      },
+      "expectedStatus": 201,
+      "expectedResult": "new pending task",
+      "observedStatus": 201,
+      "observedResult": {
+        "id": 5,
+        "title": "Review Beta Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.131Z"
+      },
+      "passed": true,
+      "durationMs": 1.23
+    },
+    {
+      "scenario": "Preparacao - Beta concluida",
+      "method": "PATCH",
+      "endpoint": "/api/todos/5/complete",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "id": 5,
+        "title": "Review Beta Work",
+        "completed": true,
+        "createdAt": "2026-12-02T23:27:29.131Z"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 5,
+        "title": "Review Beta Work",
+        "completed": true,
+        "createdAt": "2026-12-02T23:27:29.131Z"
+      },
+      "passed": true,
+      "durationMs": 1.07
+    },
+    {
+      "scenario": "10 - Busca completa",
+      "method": "GET",
+      "endpoint": "/api/todos/search?q=Review%20Alpha%20Work",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "passed": true,
+      "durationMs": 0.93
+    },
+    {
+      "scenario": "11 - Busca parcial",
+      "method": "GET",
+      "endpoint": "/api/todos/search?q=Alpha",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "passed": true,
+      "durationMs": 0.92
+    },
+    {
+      "scenario": "12 - Busca case-insensitive e espacos",
+      "method": "GET",
+      "endpoint": "/api/todos/search?q=%20%20REVIEW%20%20%20alpha%20%20",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "passed": true,
+      "durationMs": 0.68
+    },
+    {
+      "scenario": "13 - Busca sem correspondencia",
+      "method": "GET",
+      "endpoint": "/api/todos/search?q=missing-xyz",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "data": [],
+        "total": 0
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [],
+        "total": 0
+      },
+      "passed": true,
+      "durationMs": 0.54
+    },
+    {
+      "scenario": "14 - Filtro pending",
+      "method": "GET",
+      "endpoint": "/api/todos?status=pending",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "three pending tasks",
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 1,
+            "title": "Build something great with Nx",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          },
+          {
+            "id": 2,
+            "title": "Add remote caching with Nx Cloud",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          },
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 3
+      },
+      "passed": true,
+      "durationMs": 0.8
+    },
+    {
+      "scenario": "15 - Filtro completed",
+      "method": "GET",
+      "endpoint": "/api/todos?status=completed",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "only Beta completed",
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 5,
+            "title": "Review Beta Work",
+            "completed": true,
+            "createdAt": "2026-12-02T23:27:29.131Z"
+          }
+        ],
+        "total": 1
+      },
+      "passed": true,
+      "durationMs": 0.61
+    },
+    {
+      "scenario": "16 - Busca com filtro em search",
+      "method": "GET",
+      "endpoint": "/api/todos/search?q=Review&status=completed",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "only Beta completed",
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 5,
+            "title": "Review Beta Work",
+            "completed": true,
+            "createdAt": "2026-12-02T23:27:29.131Z"
+          }
+        ],
+        "total": 1
+      },
+      "passed": true,
+      "durationMs": 0.6
+    },
+    {
+      "scenario": "Extra - Busca com filtro na listagem",
+      "method": "GET",
+      "endpoint": "/api/todos?q=Alpha&status=pending",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          }
+        ],
+        "total": 1
+      },
+      "passed": true,
+      "durationMs": 0.58
+    },
+    {
+      "scenario": "Extra - Busca vazia",
+      "method": "GET",
+      "endpoint": "/api/todos/search?q=%20%20",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "four tasks",
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 1,
+            "title": "Build something great with Nx",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          },
+          {
+            "id": 2,
+            "title": "Add remote caching with Nx Cloud",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          },
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          },
+          {
+            "id": 5,
+            "title": "Review Beta Work",
+            "completed": true,
+            "createdAt": "2026-12-02T23:27:29.131Z"
+          }
+        ],
+        "total": 4
+      },
+      "passed": true,
+      "durationMs": 0.5
+    },
+    {
+      "scenario": "19 - Conclusao",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4/complete",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": true,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": true,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "passed": true,
+      "durationMs": 0.66
+    },
+    {
+      "scenario": "20 - Conclusao repetida",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4/complete",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": true,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": true,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "passed": true,
+      "durationMs": 0.61
+    },
+    {
+      "scenario": "Extra - Estatisticas com duas concluidas",
+      "method": "GET",
+      "endpoint": "/api/todos/statistics",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "total 4, completed 2, pending 2, 50%",
+      "observedStatus": 200,
+      "observedResult": {
+        "total": 4,
+        "completed": 2,
+        "pending": 2,
+        "completionPercentage": 50
+      },
+      "passed": true,
+      "durationMs": 0.49
+    },
+    {
+      "scenario": "21 - Reabertura",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4/reopen",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "passed": true,
+      "durationMs": 0.6
+    },
+    {
+      "scenario": "22 - Reabertura repetida",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4/reopen",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "passed": true,
+      "durationMs": 0.66
+    },
+    {
+      "scenario": "23 - Estatisticas apos mudancas de estado",
+      "method": "GET",
+      "endpoint": "/api/todos/statistics",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "total 4, completed 1, pending 3, 25%",
+      "observedStatus": 200,
+      "observedResult": {
+        "total": 4,
+        "completed": 1,
+        "pending": 3,
+        "completionPercentage": 25
+      },
+      "passed": true,
+      "durationMs": 0.5
+    },
+    {
+      "scenario": "24 - Conclusao inexistente",
+      "method": "PATCH",
+      "endpoint": "/api/todos/999999/complete",
+      "input": null,
+      "expectedStatus": 404,
+      "expectedResult": "Not Found",
+      "observedStatus": 404,
+      "observedResult": {
+        "message": "Todo #999999 not found",
+        "error": "Not Found",
+        "statusCode": 404
+      },
+      "passed": true,
+      "durationMs": 0.86
+    },
+    {
+      "scenario": "25 - Reabertura inexistente",
+      "method": "PATCH",
+      "endpoint": "/api/todos/999999/reopen",
+      "input": null,
+      "expectedStatus": 404,
+      "expectedResult": "Not Found",
+      "observedStatus": 404,
+      "observedResult": {
+        "message": "Todo #999999 not found",
+        "error": "Not Found",
+        "statusCode": 404
+      },
+      "passed": true,
+      "durationMs": 0.68
+    },
+    {
+      "scenario": "26 - Criacao sem titulo",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {},
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Only title is allowed when creating a todo",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.89
+    },
+    {
+      "scenario": "27 - Titulo vazio",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": ""
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "title must contain 1 to 200 characters after trim",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.67
+    },
+    {
+      "scenario": "28 - Titulo somente espacos",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": "  "
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "title must contain 1 to 200 characters after trim",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.68
+    },
+    {
+      "scenario": "29 - Titulo incorreto",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": 123
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "title must be a string",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.98
+    },
+    {
+      "scenario": "Extra - Corpo array",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": [],
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Body must be a JSON object",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.79
+    },
+    {
+      "scenario": "Extra - Corpo nulo",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Unexpected token 'n', \"null\" is not valid JSON",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 1.44
+    },
+    {
+      "scenario": "Extra - Titulo longo",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "title must contain 1 to 200 characters after trim",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.84
+    },
+    {
+      "scenario": "Extra - Campo extra na criacao",
+      "method": "POST",
+      "endpoint": "/api/todos",
+      "input": {
+        "title": "Valid",
+        "id": 50
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, no task created",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Only title is allowed when creating a todo",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.7
+    },
+    {
+      "scenario": "30 - Completed incorreto",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4",
+      "input": {
+        "completed": "true"
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "completed must be a boolean",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.61
+    },
+    {
+      "scenario": "31 - Atualizacao vazia",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4",
+      "input": {},
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Update must contain only title or completed",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.58
+    },
+    {
+      "scenario": "32 - Campo imutavel",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4",
+      "input": {
+        "id": 10
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Update must contain only title or completed",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.57
+    },
+    {
+      "scenario": "Extra - Data imutavel",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4",
+      "input": {
+        "createdAt": "changed"
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Update must contain only title or completed",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.57
+    },
+    {
+      "scenario": "Extra - Atualizacao parcialmente valida",
+      "method": "PATCH",
+      "endpoint": "/api/todos/4",
+      "input": {
+        "title": "Should not change",
+        "completed": "false"
+      },
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request, atomic rejection",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "completed must be a boolean",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.52
+    },
+    {
+      "scenario": "33 - ID invalido",
+      "method": "GET",
+      "endpoint": "/api/todos/not-an-integer",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Validation failed (numeric string is expected)",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.45
+    },
+    {
+      "scenario": "Extra - ID 0",
+      "method": "GET",
+      "endpoint": "/api/todos/0",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "id must be a positive safe integer",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.46
+    },
+    {
+      "scenario": "Extra - ID -1",
+      "method": "GET",
+      "endpoint": "/api/todos/-1",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "id must be a positive safe integer",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.46
+    },
+    {
+      "scenario": "Extra - ID 1.5",
+      "method": "GET",
+      "endpoint": "/api/todos/1.5",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Validation failed (numeric string is expected)",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.5
+    },
+    {
+      "scenario": "Extra - ID 9007199254740992",
+      "method": "GET",
+      "endpoint": "/api/todos/9007199254740992",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "id must be a positive safe integer",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.47
+    },
+    {
+      "scenario": "34 - Status invalido",
+      "method": "GET",
+      "endpoint": "/api/todos?status=done",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "status must be pending or completed",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.45
+    },
+    {
+      "scenario": "Extra - Parametro repetido",
+      "method": "GET",
+      "endpoint": "/api/todos/search?q=Alpha&q=Beta",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Query accepts only a single q string and status",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.51
+    },
+    {
+      "scenario": "Extra - Parametro desconhecido",
+      "method": "GET",
+      "endpoint": "/api/todos?other=value",
+      "input": null,
+      "expectedStatus": 400,
+      "expectedResult": "Bad Request",
+      "observedStatus": 400,
+      "observedResult": {
+        "message": "Query accepts only a single q string and status",
+        "error": "Bad Request",
+        "statusCode": 400
+      },
+      "passed": true,
+      "durationMs": 0.5
+    },
+    {
+      "scenario": "35 - Integridade apos atualizacao invalida",
+      "method": "GET",
+      "endpoint": "/api/todos/4",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "observedStatus": 200,
+      "observedResult": {
+        "id": 4,
+        "title": "Review Alpha Work",
+        "completed": false,
+        "createdAt": "2026-12-02T23:27:29.129Z"
+      },
+      "passed": true,
+      "durationMs": 0.57
+    },
+    {
+      "scenario": "Extra - Integridade da colecao",
+      "method": "GET",
+      "endpoint": "/api/todos",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "four unique IDs; rejected creations had no effect",
+      "observedStatus": 200,
+      "observedResult": {
+        "data": [
+          {
+            "id": 1,
+            "title": "Build something great with Nx",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          },
+          {
+            "id": 2,
+            "title": "Add remote caching with Nx Cloud",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.044Z"
+          },
+          {
+            "id": 4,
+            "title": "Review Alpha Work",
+            "completed": false,
+            "createdAt": "2026-12-02T23:27:29.129Z"
+          },
+          {
+            "id": 5,
+            "title": "Review Beta Work",
+            "completed": true,
+            "createdAt": "2026-12-02T23:27:29.131Z"
+          }
+        ],
+        "total": 4
+      },
+      "passed": true,
+      "durationMs": 0.57
+    },
+    {
+      "scenario": "Limpeza - Exclusao",
+      "method": "DELETE",
+      "endpoint": "/api/todos/1",
+      "input": null,
+      "expectedStatus": 204,
+      "expectedResult": null,
+      "observedStatus": 204,
+      "observedResult": null,
+      "passed": true,
+      "durationMs": 0.4
+    },
+    {
+      "scenario": "Limpeza - Exclusao",
+      "method": "DELETE",
+      "endpoint": "/api/todos/2",
+      "input": null,
+      "expectedStatus": 204,
+      "expectedResult": null,
+      "observedStatus": 204,
+      "observedResult": null,
+      "passed": true,
+      "durationMs": 0.31
+    },
+    {
+      "scenario": "Limpeza - Exclusao",
+      "method": "DELETE",
+      "endpoint": "/api/todos/4",
+      "input": null,
+      "expectedStatus": 204,
+      "expectedResult": null,
+      "observedStatus": 204,
+      "observedResult": null,
+      "passed": true,
+      "durationMs": 0.35
+    },
+    {
+      "scenario": "Limpeza - Exclusao",
+      "method": "DELETE",
+      "endpoint": "/api/todos/5",
+      "input": null,
+      "expectedStatus": 204,
+      "expectedResult": null,
+      "observedStatus": 204,
+      "observedResult": null,
+      "passed": true,
+      "durationMs": 0.4
+    },
+    {
+      "scenario": "Extra - Estatisticas sem tarefas",
+      "method": "GET",
+      "endpoint": "/api/todos/statistics",
+      "input": null,
+      "expectedStatus": 200,
+      "expectedResult": "all counts and percentage zero",
+      "observedStatus": 200,
+      "observedResult": {
+        "total": 0,
+        "completed": 0,
+        "pending": 0,
+        "completionPercentage": 0
+      },
+      "passed": true,
+      "durationMs": 0.54
+    }
+  ]
+}
