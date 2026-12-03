@@ -1,10 +1,12 @@
+import { Test, TestingModule } from '@nestjs/testing';
+import { AppModule } from '../app/app.module';
 import { BadRequestException, NotFoundException } from '@nestjs/common';
 import type { TodoSearchParams, TodoStatus } from '@nestjs-template/types';
-import { TodoQueryService } from './todo-query.service';
-import { TodoStateService } from './todo-state.service';
-import { TodoStatisticsService } from './todo-statistics.service';
-import { TodoValidationService } from './todo-validation.service';
-import { TodosService } from './todos.service';
+import { TodoQueryService } from '../app/todo-query.service';
+import { TodoStateService } from '../app/todo-state.service';
+import { TodoStatisticsService } from '../app/todo-statistics.service';
+import { TodoValidationService } from '../app/todo-validation.service';
+import { TodosService } from '../app/todos.service';
 
 describe('Task management regression', () => {
   let validation: TodoValidationService;
@@ -13,12 +15,17 @@ describe('Task management regression', () => {
   let statistics: TodoStatisticsService;
   let state: TodoStateService;
 
-  beforeEach(() => {
-    validation = new TodoValidationService();
-    todos = new TodosService(validation);
-    queries = new TodoQueryService(todos);
-    statistics = new TodoStatisticsService(todos);
-    state = new TodoStateService(todos);
+  let module: TestingModule;
+  beforeEach(async () => {
+    module = await Test.createTestingModule({ imports: [AppModule] }).compile();
+    validation = module.get(TodoValidationService);
+    todos = module.get(TodosService);
+    queries = module.get(TodoQueryService);
+    statistics = module.get(TodoStatisticsService);
+    state = module.get(TodoStateService);
+  });
+  afterEach(async () => {
+    await module.close();
   });
 
   describe('Validation', () => {

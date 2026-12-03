@@ -2,7 +2,13 @@
   "name": "@nestjs-template/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "test:unit": "node tools/test-runner.cjs unit",
+    "test:integration": "node tools/test-runner.cjs integration",
+    "test:acceptance": "node tools/test-runner.cjs acceptance",
+    "test:all": "node tools/test-runner.cjs all",
+    "test:coverage": "node tools/test-runner.cjs coverage"
+  },
   "private": true,
   "dependencies": {
     "@nestjs/common": "^11.0.0",

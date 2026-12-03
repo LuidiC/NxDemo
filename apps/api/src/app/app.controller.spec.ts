@@ -1,21 +1,10 @@
-import { Test, TestingModule } from '@nestjs/testing';
 import { AppController } from './app.controller';
-import { AppService } from './app.service';
-
-describe('AppController', () => {
-  let app: TestingModule;
-
-  beforeAll(async () => {
-    app = await Test.createTestingModule({
-      controllers: [AppController],
-      providers: [AppService],
-    }).compile();
+it('delegates the principal response', () => {
+  const service = {
+    getData: jest.fn().mockReturnValue({ message: 'Hello API' }),
+  };
+  expect(new AppController(service).getData()).toEqual({
+    message: 'Hello API',
   });
-
-  describe('getData', () => {
-    it('should return "Hello API"', () => {
-      const appController = app.get<AppController>(AppController);
-      expect(appController.getData()).toEqual({ message: 'Hello API' });
-    });
-  });
+  expect(service.getData).toHaveBeenCalledTimes(1);
 });

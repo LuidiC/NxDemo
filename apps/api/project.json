@@ -81,7 +81,27 @@
     },
     "test": {
       "options": {
-        "passWithNoTests": true
+        "passWithNoTests": false
+      }
+    },
+    "test-unit": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node node_modules/jest/bin/jest.js --config apps/api/jest.config.cts",
+        "cwd": ".",
+        "env": {
+          "TS_NODE_COMPILER_OPTIONS": "{\"moduleResolution\":\"node10\",\"module\":\"commonjs\",\"customConditions\":null}"
+        }
+      }
+    },
+    "test-integration": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node node_modules/jest/bin/jest.js --config apps/api/jest.integration.config.cjs",
+        "cwd": ".",
+        "env": {
+          "TS_NODE_COMPILER_OPTIONS": "{\"moduleResolution\":\"node10\",\"module\":\"commonjs\",\"customConditions\":null}"
+        }
       }
     }
   }
