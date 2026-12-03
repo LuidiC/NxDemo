@@ -1,0 +1,29 @@
+{
+  "isolated": true,
+  "rootFallbackPrevented": true,
+  "noBuildTargetInArtifactMode": true,
+  "packageUnchanged": true,
+  "metadata": {
+    "checkoutSha": "44804564c0f859ffb21aea08edf038a5c992f655",
+    "headSha": null,
+    "runId": "local",
+    "node": "v24.23.0",
+    "npm": "npm/11.21.3 node/v24.23.0 win32 x64 workspaces/false",
+    "builtAt": "2026-12-03T00:33:12.714Z"
+  },
+  "hashes": {
+    "build-metadata.json": "63a002ebd6a638ed3e88a0948398db4ff10b44a844eb48705255fcb38ae6a6a0",
+    "main.cjs": "b6456930d46eb751d9d174a7a76c014b313aaaa9a49be3214cf43d91b30b6dd9",
+    "main.cjs.map": "d95441a3ae55e49cf2bce2531981758202f559f9dba40c2820f99f4cf76e3494",
+    "package-lock.json": "08c0990a386f1d9f2807137358dae8723527b05bc54c049344190214d1f504df",
+    "package.json": "6cfb13e9b096815526c64c742f062f8e3a86fc4abff27976713ac45eb81ed30e",
+    "workspace_modules/@nestjs-template/types/README.md": "e8fb064a8a012acb335acae9ac756f4401af45bd4952bf79894dd9f8003133a5",
+    "workspace_modules/@nestjs-template/types/eslint.config.mjs": "91a71f6ed52722594692ddc1c39669a33f230c02135a89903c7bf13977087323",
+    "workspace_modules/@nestjs-template/types/package.json": "7505203ebb634df629fe78450df057891e81f8fd111204dd967cd71be6d98bb0",
+    "workspace_modules/@nestjs-template/types/project.json": "8d9dc34644a0bba7bb36e6bcfbd47ee1d78279684a30749bded2ddb6519d35a3",
+    "workspace_modules/@nestjs-template/types/src/index.ts": "c09be3a8454c5b93cbf67adfe83f3fea3c0bb808954970a2f80aa234a8ce11ab",
+    "workspace_modules/@nestjs-template/types/src/lib/types.ts": "2270b8e70823451f898b3f721c43c73a1235be65ce21b11f918c0b03422aa6f1",
+    "workspace_modules/@nestjs-template/types/tsconfig.json": "827341751175d3ac13039d3eb0a131456bcaa405c0c874b29a174690a2f2680f",
+    "workspace_modules/@nestjs-template/types/tsconfig.lib.json": "1f0de5048e4b34d3c2cb5d4a8d32725948e845e43bee2bae0afe03a35c4e29ef"
+  }
+}

@@ -77,3 +77,7 @@ Audit completo reporta 44 alertas; omit=dev reporta 5 (4 altos, 1 moderado), sem
 ## Testes formais - Etapa 03
 
 Use `npm run test:unit`, `npm run test:integration`, `npm run test:acceptance`, `npm run test:all` e `npm run test:coverage`. Relatórios em reports/; cobertura HTML/LCOV em coverage/unit. Scripts configuram Nx Cloud/daemon somente no processo. Veja docs/academic/09-automated-test-strategy.md e 11-test-results-and-coverage.md. As contagens anteriores acima são snapshots históricos.
+
+## CI - Etapa 04
+
+Versão atual padronizada: Node24.23.0/npm11.21.3; .nvmrc é a referência, versões anteriores acima são snapshots. Novo workflow Commit → Aceitação em PR para main e push main, sem Nx Cloud. Execute npm ci, npm run typecheck, npm run test:coverage e npm run test:integration. Para pacote pronto, defina API_ARTIFACT_DIR com caminho absoluto fora do checkout, verifique com node tools/artifact.cjs verify e execute npm run test:acceptance:artifact; esse modo não reconstrói. Detalhes em docs/academic/12-continuous-integration-architecture.md. Docker/deploy ainda não implementados.

@@ -1,40 +1,107 @@
-name: CI
-
+name: Continuous Integration
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   pull_request:
-
+    branches: [main]
 permissions:
-  actions: read
   contents: read
-
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  NX_NO_CLOUD: 'true'
+  NX_DAEMON: 'false'
+  NX_TUI: 'false'
+  CI: 'true'
 jobs:
-  main:
-    runs-on: ubuntu-latest
+  commit:
+    name: Commit Stage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          filter: tree:0
-          fetch-depth: 0
-
-      # This enables task distribution via Nx Cloud
-      # Run this command as early as possible, before dependencies are installed
-      # Learn more at https://nx.dev/docs/reference/nx-cloud-cli#npx-nxcloud-startcirun
-      - run: npx nx start-ci-run --distribute-on="3 linux-medium-js" --stop-agents-after="e2e"
-
-      # Cache node_modules
-      - uses: actions/setup-node@v5
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Runtime and checkout
+        run: |
+          node --version
+          npm --version
+          git rev-parse HEAD
+      - name: Reproducible installation
+        run: npm ci
+      - name: Formatting
+        run: npx nx format:check --all
+      - name: Lint all projects
+        run: npx nx run-many -t lint --projects=api,api-e2e,types --skip-nx-cache
+      - name: Type checking
+        run: npm run typecheck
+      - name: Build
+        run: npx nx build api --skip-nx-cache
+      - name: Unit tests and coverage thresholds
+        run: npm run test:coverage
+      - name: Integration tests
+        run: npm run test:integration
+      - name: Package deployable application
+        run: npx nx run api:prune --configuration=production --skip-nx-cache
+      - name: Build metadata and SHA256 manifest
+        run: npm run artifact:pack
+        env:
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      - name: Validate mandatory reports
+        run: node tools/ci-summary.cjs unit integration
+      - name: Upload application artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          node-version: 24
-          cache: 'npm'
-
-      - run: npm ci
-
-      # Prepend any command with "nx record --" to record its logs to Nx Cloud
-      - run: npx nx record -- npx nx format:check --base="remotes/origin/main"
-      - run: npx nx run-many -t lint test build typecheck e2e
-      # Nx Cloud recommends fixes for failures to help you get CI green faster. Learn more: https://nx.dev/docs/features/ci-features/self-healing-ci
-      - run: npx nx fix-ci
+          name: app-${{ github.sha }}-${{ github.run_id }}
+          path: artifact/app/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload commit reports
         if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: commit-reports-${{ github.run_id }}
+          path: |
+            reports/
+            coverage/unit/
+          retention-days: 14
+  acceptance:
+    name: Acceptance Stage
+    needs: commit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      API_ARTIFACT_DIR: /tmp/tp1-app-${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install test runner
+        run: npm ci
+      - name: Download application from this run
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: app-${{ github.sha }}-${{ github.run_id }}
+          path: /tmp/tp1-app-${{ github.run_id }}
+      - name: Verify checkout SHA, run ID and file hashes
+        run: node tools/artifact.cjs verify "$API_ARTIFACT_DIR"
+      - name: Install isolated runtime dependencies
+        run: npm ci --omit=dev --ignore-scripts --prefix "$API_ARTIFACT_DIR"
+      - name: Check isolated dependency resolution
+        run: node tools/runtime-resolution.cjs
+      - name: Acceptance against verified artifact without build
+        run: npm run test:acceptance:artifact
+      - name: Validate acceptance report
+        run: node tools/ci-summary.cjs acceptance
+      - name: Upload acceptance reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: acceptance-reports-${{ github.run_id }}
+          path: reports/
+          retention-days: 14

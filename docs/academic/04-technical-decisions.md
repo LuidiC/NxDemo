@@ -55,3 +55,7 @@ O prompt desta etapa aprovou a Etapa 01 e autorizou explicitamente a evolução 
 ## Atualização Etapa 03
 
 Suítes locais formalizadas conforme 09/10/11 e stage03-\*.json. Testes antes mistos reclassificados como integração real. Bootstrap recebeu comunicação IPC mínima para porta atribuída pelo SO; sem mudança de contrato HTTP. CI remoto permanece pendente na Etapa 04; histórico e evidências anteriores preservados.
+
+## Atualização Etapa 04
+
+Commit e Aceitação implementados conforme 12/13/14. Evidências stage04 preservam distinção local/remoto. Node24.23.0, npm11.21.3, Nx23.3.3, Nest11.2.12; correções compatíveis e override restrito undici documentados. Push main apenas configurado até merge autorizado; Release/deploy ficam para05.
