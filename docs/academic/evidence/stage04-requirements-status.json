@@ -55,7 +55,7 @@
       "description": "Pipeline automático em commits main/master",
       "source": "p.1, pipeline",
       "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "on.push.main; duas execuções upstream; fork desabilitado",
+      "evidence": "push main e PR main configurados; evento PR executado; push main não observado sem merge autorizado",
       "relatedFile": ".github/workflows/ci.yml",
       "action": "Corrigir e habilitar no fork",
       "stage": "4"
@@ -64,50 +64,50 @@
       "id": "R07",
       "description": "Build na etapa de Commit",
       "source": "p.1, item 1a",
-      "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "Build local aprovado; remoto pulado após falha Cloud",
-      "relatedFile": "apps/api/project.json; ci.yml",
-      "action": "Validar remotamente como gate",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
       "stage": "4"
     },
     {
       "id": "R08",
       "description": "Testes unitários na etapa de Commit",
       "source": "p.2, item 1b-i",
-      "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "Suítes locais unitária/integração/aceitação formalmente separadas e executadas; CI remoto permanece para Etapa 04",
-      "relatedFile": "09-automated-test-strategy.md",
-      "action": "Ampliar e organizar na Etapa 3; provar CI na 4",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
       "stage": "3 e 4"
     },
     {
       "id": "R09",
       "description": "Testes de integração na etapa de Commit",
       "source": "p.2, item 1b-ii",
-      "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "Suítes locais unitária/integração/aceitação formalmente separadas e executadas; CI remoto permanece para Etapa 04",
-      "relatedFile": "09-automated-test-strategy.md",
-      "action": "Testar integração controller/service e erros; job explícito",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
       "stage": "3 e 4"
     },
     {
       "id": "R10",
       "description": "Ao menos um teste de aceitação automatizado",
       "source": "p.2, item 2a",
-      "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "Suítes locais unitária/integração/aceitação formalmente separadas e executadas; CI remoto permanece para Etapa 04",
-      "relatedFile": "09-automated-test-strategy.md",
-      "action": "Acrescentar cenário de usuário e gate de aceitação",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
       "stage": "3 e 4"
     },
     {
       "id": "R11",
       "description": "Validação funcional e/ou não funcional",
       "source": "p.2, item 2a",
-      "status": "PARCIALMENTE ATENDIDO",
-      "evidence": "Suítes locais unitária/integração/aceitação formalmente separadas e executadas; CI remoto permanece para Etapa 04",
-      "relatedFile": "09-automated-test-strategy.md",
-      "action": "Automatizar critérios funcionais de tarefas",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
       "stage": "3"
     },
     {
@@ -282,13 +282,13 @@
     }
   ],
   "counts": {
-    "ATENDIDO": 4,
+    "ATENDIDO": 9,
     "NÃO ATENDIDO": 9,
-    "PARCIALMENTE ATENDIDO": 8,
+    "PARCIALMENTE ATENDIDO": 3,
     "NÃO APLICÁVEL": 2,
     "NÃO VALIDADO": 5
   },
   "stage": "04",
   "date": "2026-12-02",
-  "pipelineEvidence": "Execuções remotas serão registradas em stage04-pipeline-runs.json e no PR; push main configurado, evento ainda não observado."
+  "pipelineEvidence": "Runs reais e prova negativa em stage04-pipeline-runs.json; último SHA no comentário de encerramento do PR#1."
 }

@@ -49,3 +49,7 @@ Suítes locais formalizadas conforme 09/10/11 e stage03-\*.json. Testes antes mi
 ## Atualização Etapa 04
 
 Commit e Aceitação implementados conforme 12/13/14. Evidências stage04 preservam distinção local/remoto. Node24.23.0, npm11.21.3, Nx23.3.3, Nest11.2.12; correções compatíveis e override restrito undici documentados. Push main apenas configurado até merge autorizado; Release/deploy ficam para05.
+
+### Evidência remota da Etapa 04
+
+PR#1 no fork. Run47004880341: Commit e Aceitação Linux aprovados; run47005353197: falha unitária controlada e Aceitação skipped, seguida de reversão. Matriz atual:9 atendidos,3 parciais,9 não atendidos,5 não validados,2 não aplicáveis. Push main configurado, ainda não observado. Última execução do SHA publicado é registrada no comentário final do PR para manter rastreabilidade sem ciclo documental.
