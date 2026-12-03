@@ -1,6 +1,10 @@
-node_modules
-dist
-.git
-.nx/cache
-tmp
-*.log
+# Root checkout is not a supported build context; use tools/release.cjs.
+**
+!Dockerfile
+!verify.cjs
+!health.cjs
+!app/
+!app/**
+**/node_modules
+**/.git
+**/.env*

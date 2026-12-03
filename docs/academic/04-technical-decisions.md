@@ -63,3 +63,7 @@ Commit e Aceitação implementados conforme 12/13/14. Evidências stage04 preser
 ### Evidência remota da Etapa 04
 
 PR#1 no fork. Run47004880341: Commit e Aceitação Linux aprovados; run47005353197: falha unitária controlada e Aceitação skipped, seguida de reversão. Matriz atual:9 atendidos,3 parciais,9 não atendidos,5 não validados,2 não aplicáveis. Push main configurado, ainda não observado. Última execução do SHA publicado é registrada no comentário final do PR para manter rastreabilidade sem ciclo documental.
+
+## Atualização Etapa 05 — 03/12/2026
+
+PR#1 integrado por merge118472d após conferir head aprovado; push main run47018188084 success. Branch05 isolada, sem merge autorizado. Release candidato run47111066804: Commit/Aceitação/Docker aprovados; publicação GHCR skipped em PR. Docker local disponível; imagem remota implantada em loopback3105, health/smoke e rollback entre duas imagens comprovados. Matriz atual em evidence/stage05-requirements-status.json; detalhes em15/16/17. GHCR e lançamento completo em push main permanecem pendentes de revisão05. Histórico acima preservado.

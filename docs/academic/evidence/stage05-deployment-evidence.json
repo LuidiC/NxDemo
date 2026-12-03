@@ -1,0 +1,442 @@
+{
+  "historicalOperations": {
+    "deploy-local.json": {
+      "at": "2026-12-03T12:58:29.291Z",
+      "name": "nxdemo-tp1",
+      "containerId": "6874a43b8d07911cc9fc167e705b2971f634bc173c1e76187d106025a033c54d",
+      "imageId": "sha256:6075759dc8e4a17c8f040593059f7b880a182e3d53700aba3cc80de8c0cc8db9",
+      "labels": {
+        "io.github.luidic.nxdemo": "true",
+        "io.github.luidic.nxdemo.artifact": "b17e178e1efc03f165db040e88eeb217752f8327aca86646d965fcecfe2ba8e5",
+        "io.github.luidic.nxdemo.attempt": "1",
+        "io.github.luidic.nxdemo.node": "24.23.0",
+        "io.github.luidic.nxdemo.run": "local",
+        "org.opencontainers.image.created": "2026-12-03T02:51:11.760Z",
+        "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+        "org.opencontainers.image.revision": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+        "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+        "org.opencontainers.image.version": "1.0.0-candidate"
+      },
+      "readiness": {
+        "url": "http://127.0.0.1:3105",
+        "health": {
+          "status": "ok",
+          "timestamp": "2026-12-03T12:58:29.226Z",
+          "uptime": 5.20758879
+        },
+        "durationMs": 5184
+      },
+      "previous": null
+    },
+    "restart-local.json": {
+      "at": "2026-12-03T13:00:43.474Z",
+      "name": "nxdemo-tp1",
+      "containerId": "6874a43b8d07911cc9fc167e705b2971f634bc173c1e76187d106025a033c54d",
+      "imageId": "sha256:6075759dc8e4a17c8f040593059f7b880a182e3d53700aba3cc80de8c0cc8db9",
+      "labels": {
+        "io.github.luidic.nxdemo": "true",
+        "io.github.luidic.nxdemo.artifact": "b17e178e1efc03f165db040e88eeb217752f8327aca86646d965fcecfe2ba8e5",
+        "io.github.luidic.nxdemo.attempt": "1",
+        "io.github.luidic.nxdemo.node": "24.23.0",
+        "io.github.luidic.nxdemo.run": "local",
+        "org.opencontainers.image.created": "2026-12-03T02:51:11.760Z",
+        "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+        "org.opencontainers.image.revision": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+        "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+        "org.opencontainers.image.version": "1.0.0-candidate"
+      },
+      "readiness": {
+        "url": "http://127.0.0.1:3105",
+        "health": {
+          "status": "ok",
+          "timestamp": "2026-12-03T13:00:43.459Z",
+          "uptime": 5.480724766
+        },
+        "durationMs": 5373
+      },
+      "previous": null
+    },
+    "smoke-after-restart.json": {
+      "passed": 10,
+      "results": [
+        {
+          "name": "principal",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "health",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "list",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "create",
+          "status": 201,
+          "passed": true
+        },
+        {
+          "name": "read",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "complete",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "statistics",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "delete",
+          "status": 204,
+          "passed": true
+        },
+        {
+          "name": "missing",
+          "status": 404,
+          "passed": true
+        },
+        {
+          "name": "invalid",
+          "status": 400,
+          "passed": true
+        }
+      ],
+      "durationMs": 97
+    },
+    "load-remote-first.json": {
+      "sourceImageId": "sha256:d6c8c833b43c8f27c3560ea15da2470bc3962313264829ce54fdad3294198030",
+      "imageId": "sha256:39e37bf047b96c6aa89353fe82654f72a130751cc5b2fb8a0746803dd62b736f",
+      "configDigest": "sha256:d6c8c833b43c8f27c3560ea15da2470bc3962313264829ce54fdad3294198030",
+      "archiveVerified": true,
+      "checkoutSha": "a977cdb783c5f195bda034cce1391354956e57a8"
+    },
+    "deploy-remote-first.json": {
+      "at": "2026-12-03T13:03:35.715Z",
+      "name": "nxdemo-tp1",
+      "containerId": "892c91be918ba555d31125aedbf7127c633da7bdea1962d6165c0e787c3dfe0f",
+      "imageId": "sha256:39e37bf047b96c6aa89353fe82654f72a130751cc5b2fb8a0746803dd62b736f",
+      "labels": {
+        "io.github.luidic.nxdemo": "true",
+        "io.github.luidic.nxdemo.artifact": "2b222baaf73e38b96261c3f13b3e3875a94f549a38ef5aaa8ecf5a4164459d4c",
+        "io.github.luidic.nxdemo.attempt": "1",
+        "io.github.luidic.nxdemo.node": "24.23.0",
+        "io.github.luidic.nxdemo.run": "47111066804",
+        "org.opencontainers.image.created": "2026-12-03T13:00:13.279Z",
+        "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+        "org.opencontainers.image.revision": "a977cdb783c5f195bda034cce1391354956e57a8",
+        "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+        "org.opencontainers.image.version": "1.0.0-candidate"
+      },
+      "readiness": {
+        "url": "http://127.0.0.1:3105",
+        "health": {
+          "status": "ok",
+          "timestamp": "2026-12-03T13:03:35.651Z",
+          "uptime": 5.183922364
+        },
+        "durationMs": 5161
+      },
+      "previous": {
+        "containerId": "6874a43b8d07911cc9fc167e705b2971f634bc173c1e76187d106025a033c54d",
+        "imageId": "sha256:6075759dc8e4a17c8f040593059f7b880a182e3d53700aba3cc80de8c0cc8db9",
+        "backup": "nxdemo-tp1-previous-1796303006826"
+      }
+    },
+    "smoke-remote-first.json": {
+      "passed": 10,
+      "results": [
+        {
+          "name": "principal",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "health",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "list",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "create",
+          "status": 201,
+          "passed": true
+        },
+        {
+          "name": "read",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "complete",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "statistics",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "delete",
+          "status": 204,
+          "passed": true
+        },
+        {
+          "name": "missing",
+          "status": 404,
+          "passed": true
+        },
+        {
+          "name": "invalid",
+          "status": 400,
+          "passed": true
+        }
+      ],
+      "durationMs": 76
+    },
+    "rollback-first.json": {
+      "at": "2026-12-03T13:03:51.682Z",
+      "name": "nxdemo-tp1",
+      "containerId": "9f46d5c9969fd1966cde1f0ba39b90a7172d43c52c0a22264a78929ed9c172e4",
+      "imageId": "sha256:6075759dc8e4a17c8f040593059f7b880a182e3d53700aba3cc80de8c0cc8db9",
+      "labels": {
+        "io.github.luidic.nxdemo": "true",
+        "io.github.luidic.nxdemo.artifact": "b17e178e1efc03f165db040e88eeb217752f8327aca86646d965fcecfe2ba8e5",
+        "io.github.luidic.nxdemo.attempt": "1",
+        "io.github.luidic.nxdemo.node": "24.23.0",
+        "io.github.luidic.nxdemo.run": "local",
+        "org.opencontainers.image.created": "2026-12-03T02:51:11.760Z",
+        "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+        "org.opencontainers.image.revision": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+        "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+        "org.opencontainers.image.version": "1.0.0-candidate"
+      },
+      "readiness": {
+        "url": "http://127.0.0.1:3105",
+        "health": {
+          "status": "ok",
+          "timestamp": "2026-12-03T13:03:51.608Z",
+          "uptime": 5.376975646
+        },
+        "durationMs": 5353
+      },
+      "previous": {
+        "containerId": "892c91be918ba555d31125aedbf7127c633da7bdea1962d6165c0e787c3dfe0f",
+        "imageId": "sha256:39e37bf047b96c6aa89353fe82654f72a130751cc5b2fb8a0746803dd62b736f",
+        "backup": "nxdemo-tp1-previous-1796303022483"
+      }
+    },
+    "smoke-rollback-first.json": {
+      "passed": 10,
+      "results": [
+        {
+          "name": "principal",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "health",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "list",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "create",
+          "status": 201,
+          "passed": true
+        },
+        {
+          "name": "read",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "complete",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "statistics",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "delete",
+          "status": 204,
+          "passed": true
+        },
+        {
+          "name": "missing",
+          "status": 404,
+          "passed": true
+        },
+        {
+          "name": "invalid",
+          "status": 400,
+          "passed": true
+        }
+      ],
+      "durationMs": 101
+    },
+    "invalid-update.json": {
+      "image": "sha256:f8ba7237b2b1ff8baf2bf2feeb1f18b0e039caa2f925b82d691b538eae1e6e32",
+      "exitCode": 1,
+      "durationSeconds": 2.965,
+      "error": "Container unhealthy or exited: b6e28cbc8057013d31c8294f30a13bf06f4aa5200af011ba477d4853a85dae0c",
+      "currentPreserved": true,
+      "published": false
+    },
+    "redeploy-remote-first.json": {
+      "at": "2026-12-03T13:05:24.437Z",
+      "name": "nxdemo-tp1",
+      "containerId": "4a8b0379ef8b6cfb90f16d3c5168d6d286d62ed6bdd276065d50c54d99982c38",
+      "imageId": "sha256:39e37bf047b96c6aa89353fe82654f72a130751cc5b2fb8a0746803dd62b736f",
+      "labels": {
+        "io.github.luidic.nxdemo": "true",
+        "io.github.luidic.nxdemo.artifact": "2b222baaf73e38b96261c3f13b3e3875a94f549a38ef5aaa8ecf5a4164459d4c",
+        "io.github.luidic.nxdemo.attempt": "1",
+        "io.github.luidic.nxdemo.node": "24.23.0",
+        "io.github.luidic.nxdemo.run": "47111066804",
+        "org.opencontainers.image.created": "2026-12-03T13:00:13.279Z",
+        "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+        "org.opencontainers.image.revision": "a977cdb783c5f195bda034cce1391354956e57a8",
+        "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+        "org.opencontainers.image.version": "1.0.0-candidate"
+      },
+      "readiness": {
+        "url": "http://127.0.0.1:3105",
+        "health": {
+          "status": "ok",
+          "timestamp": "2026-12-03T13:05:24.375Z",
+          "uptime": 5.170889803
+        },
+        "durationMs": 5152
+      },
+      "previous": {
+        "containerId": "9f46d5c9969fd1966cde1f0ba39b90a7172d43c52c0a22264a78929ed9c172e4",
+        "imageId": "sha256:6075759dc8e4a17c8f040593059f7b880a182e3d53700aba3cc80de8c0cc8db9",
+        "backup": "nxdemo-tp1-previous-1796303115496"
+      }
+    },
+    "smoke-redeploy-remote-first.json": {
+      "passed": 10,
+      "results": [
+        {
+          "name": "principal",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "health",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "list",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "create",
+          "status": 201,
+          "passed": true
+        },
+        {
+          "name": "read",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "complete",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "statistics",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "delete",
+          "status": 204,
+          "passed": true
+        },
+        {
+          "name": "missing",
+          "status": 404,
+          "passed": true
+        },
+        {
+          "name": "invalid",
+          "status": 400,
+          "passed": true
+        }
+      ],
+      "durationMs": 72
+    }
+  },
+  "negative": {
+    "results": [
+      {
+        "name": "attempt-mismatch",
+        "exitCode": 1,
+        "expected": 1,
+        "durationMs": 83,
+        "error": "<workspace>\\TP1-Gerenciamento-Configuracao-NxDemo\\tools\\artifact.cjs:90\r\n  throw new Error('Run attempt mismatch');\r\n  ^\r\n\r\nError: Run attempt mismatch\r\n    at Object.<anonymous> (<workspace>\\TP1-Gerenciamento-Configuracao-NxDemo\\tools\\artifact.cjs:90:9)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47\r\n\r\nNode.js v24.23.0"
+      },
+      {
+        "name": "mutable-image-rejected",
+        "exitCode": 1,
+        "expected": 1,
+        "durationMs": 1012,
+        "error": "Use a full local image ID or registry reference pinned by digest"
+      },
+      {
+        "name": "port-conflict",
+        "exitCode": 1,
+        "expected": 1,
+        "durationMs": 771,
+        "error": "listen EADDRINUSE: address already in use 127.0.0.1:50936"
+      },
+      {
+        "name": "ownership-conflict",
+        "exitCode": 1,
+        "expected": 1,
+        "durationMs": 803,
+        "error": "Container does not belong to NxDemo"
+      },
+      {
+        "name": "archive-checksum-mismatch",
+        "exitCode": 1,
+        "expected": 1,
+        "durationMs": 174,
+        "error": "node:assert:152\r\n  throw new AssertionError(obj);\r\n  ^\r\n\r\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\r\n+ actual - expected\r\n\r\n+ 'd9450d979a256854f4b7da3042e500327a62c6b763fa1dfe79e2bf0c55bbe611'\r\n- '0000000000000000000000000000000000000000000000000000000000000000'\r\n\r\n    at Object.<anonymous> (<workspace>\\TP1-Gerenciamento-Configuracao-NxDemo\\deploy\\load.cjs:11:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: 'd9450d979a256854f4b7da3042e500327a62c6b763fa1dfe79e2bf0c55bbe611',\r\n  expected: '0000000000000000000000000000000000000000000000000000000000000000',\r\n  operator: 'strictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.23.0"
+      }
+    ],
+    "originalContainerPreserved": true
+  },
+  "destination": "http://127.0.0.1:3105/api",
+  "persistentContainer": "nxdemo-tp1",
+  "registryDeployment": false,
+  "rollbackProven": true,
+  "versions": "Patched local diagnostic image and first remote candidate, different verifiable image IDs",
+  "storage": "In-memory; restart/update/rollback reset tasks",
+  "latestDeploymentRecord": "Closing PR#2 comment and final response; final image follows final published SHA."
+}

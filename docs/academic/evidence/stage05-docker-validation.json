@@ -1,0 +1,488 @@
+{
+  "stage": "05",
+  "date": "2026-12-03",
+  "environment": {
+    "cli": "29.7.2",
+    "engine": "29.7.2",
+    "desktop": "4.86.0",
+    "compose": "5.3.1",
+    "context": "desktop-linux",
+    "os": "linux",
+    "arch": "amd64",
+    "initialDaemon": "unavailable",
+    "existingDesktopStarted": true,
+    "initialFreeBytes": 39433768960,
+    "otherProjectsPreserved": true
+  },
+  "commands": [
+    {
+      "name": "npm-ci",
+      "command": ["npm.cmd", "ci"],
+      "exitCode": 0,
+      "durationSeconds": 1332.232
+    },
+    {
+      "name": "format",
+      "command": ["npm.cmd", "exec", "--", "nx", "format:check", "--all"],
+      "exitCode": 0,
+      "durationSeconds": 49.106
+    },
+    {
+      "name": "lint",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "run-many",
+        "-t",
+        "lint",
+        "--projects=api,api-e2e,types",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 124.198
+    },
+    {
+      "name": "typecheck",
+      "command": ["npm.cmd", "run", "typecheck"],
+      "exitCode": 0,
+      "durationSeconds": 28.106
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "build",
+        "api",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 42.504
+    },
+    {
+      "name": "coverage",
+      "command": ["npm.cmd", "run", "test:coverage"],
+      "exitCode": 0,
+      "durationSeconds": 52.893
+    },
+    {
+      "name": "integration",
+      "command": ["npm.cmd", "run", "test:integration"],
+      "exitCode": 0,
+      "durationSeconds": 17.456
+    },
+    {
+      "name": "acceptance",
+      "command": ["npm.cmd", "run", "test:acceptance"],
+      "exitCode": 0,
+      "durationSeconds": 11.762
+    },
+    {
+      "name": "prune",
+      "command": [
+        "npm.cmd",
+        "exec",
+        "--",
+        "nx",
+        "run",
+        "api:prune",
+        "--configuration=production",
+        "--skip-nx-cache"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 7.021
+    },
+    {
+      "name": "artifact-pack",
+      "command": [
+        "npm.cmd",
+        "run",
+        "artifact:pack",
+        "--",
+        "<workspace>\\audit-stage05\\app-local"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.853
+    },
+    {
+      "name": "inventory",
+      "command": ["node", "docs/academic/scripts/code-inventory.cjs"],
+      "exitCode": 0,
+      "durationSeconds": 0.386
+    },
+    {
+      "name": "diff-check",
+      "command": ["git", "diff", "--check"],
+      "exitCode": 0,
+      "durationSeconds": 0.062
+    },
+    {
+      "name": "release-local",
+      "command": ["node", "tools/release.cjs"],
+      "exitCode": 1,
+      "durationSeconds": 208.115
+    },
+    {
+      "name": "release-patched",
+      "command": ["node", "tools/release.cjs"],
+      "exitCode": 0,
+      "durationSeconds": 117.034
+    }
+  ],
+  "tests": {
+    "unit": {
+      "numTotalTests": 56,
+      "numPassedTests": 56,
+      "numFailedTests": 0,
+      "numPendingTests": 0
+    },
+    "integration": {
+      "numTotalTests": 62,
+      "numPassedTests": 62,
+      "numFailedTests": 0,
+      "numPendingTests": 0
+    },
+    "acceptance": {
+      "numTotalTests": 4,
+      "numPassedTests": 4,
+      "numFailedTests": 0,
+      "numPendingTests": 0
+    }
+  },
+  "coverage": {
+    "lines": {
+      "total": 141,
+      "covered": 130,
+      "skipped": 0,
+      "pct": 92.19
+    },
+    "statements": {
+      "total": 167,
+      "covered": 154,
+      "skipped": 0,
+      "pct": 92.21
+    },
+    "functions": {
+      "total": 44,
+      "covered": 44,
+      "skipped": 0,
+      "pct": 100
+    },
+    "branches": {
+      "total": 63,
+      "covered": 60,
+      "skipped": 0,
+      "pct": 95.23
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": "Unknown"
+    }
+  },
+  "inventory": {
+    "productionFiles": 13,
+    "logicFiles": 10,
+    "classes": 10,
+    "methods": 29,
+    "functions": 1,
+    "interfaces": 8
+  },
+  "localRelease": {
+    "startedAt": "2026-12-03T12:55:12.308Z",
+    "status": "success",
+    "commands": [
+      {
+        "command": [
+          "<workspace>\\audit-stage04\\node-v24.23.0-win-x64\\node.exe",
+          "tools/artifact.cjs",
+          "verify",
+          "<workspace>\\audit-stage05\\app-local"
+        ],
+        "exitCode": 0,
+        "durationMs": 70
+      },
+      {
+        "command": [
+          "docker",
+          "build",
+          "--pull",
+          "--tag",
+          "nxdemo:sha-118472d8f483c47e636aeb6bcab9d3eeee3136d3-run-local-attempt-1",
+          "--build-arg",
+          "REVISION=118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+          "--build-arg",
+          "VERSION=1.0.0-candidate",
+          "--build-arg",
+          "CREATED=2026-12-03T02:51:11.760Z",
+          "--build-arg",
+          "RUN_ID=local",
+          "--build-arg",
+          "RUN_ATTEMPT=1",
+          "--build-arg",
+          "ARTIFACT_HASH=b17e178e1efc03f165db040e88eeb217752f8327aca86646d965fcecfe2ba8e5",
+          "<workspace>\\audit-stage05\\release-patched\\context"
+        ],
+        "exitCode": 0,
+        "durationMs": 8659
+      },
+      {
+        "command": [
+          "docker",
+          "save",
+          "--output",
+          "<workspace>\\audit-stage05\\release-patched\\image.tar",
+          "nxdemo:sha-118472d8f483c47e636aeb6bcab9d3eeee3136d3-run-local-attempt-1"
+        ],
+        "exitCode": 0,
+        "durationMs": 3208
+      },
+      {
+        "command": [
+          "docker",
+          "run",
+          "--rm",
+          "--mount",
+          "type=bind,src=<workspace>\\audit-stage05\\release-patched,dst=/scan",
+          "aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
+          "image",
+          "--input",
+          "/scan/image.tar",
+          "--cache-dir",
+          "/scan/cache",
+          "--scanners",
+          "vuln,secret",
+          "--ignorefile",
+          "/dev/null",
+          "--format",
+          "json",
+          "--output",
+          "/scan/trivy.json"
+        ],
+        "exitCode": 0,
+        "durationMs": 91524
+      },
+      {
+        "command": [
+          "tar",
+          "-xOf",
+          "<workspace>\\audit-stage05\\release-patched\\image.tar",
+          "manifest.json"
+        ],
+        "exitCode": 0,
+        "durationMs": 38
+      },
+      {
+        "command": [
+          "tar",
+          "-xOf",
+          "<workspace>\\audit-stage05\\release-patched\\image.tar",
+          "blobs/sha256/a97da32e717b0642ef084973909b354428bd27f2e49943fad2c48222ec024d1d"
+        ],
+        "exitCode": 0,
+        "durationMs": 19
+      }
+    ],
+    "publication": "not-requested",
+    "cleanup": [
+      {
+        "id": "75fc6a35df02e82f7835420b58c9e3dbfd212b38328878639c744a9babd39eca",
+        "removed": true
+      },
+      {
+        "id": "f31e229ea378a1fadcf975eaf16b9d5ed6e1c3638f32389370b2623eeaf8a212",
+        "removed": true
+      }
+    ],
+    "scanner": "aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
+    "artifact": {
+      "checkoutSha": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+      "headSha": null,
+      "runId": "local",
+      "runAttempt": "1",
+      "node": "v24.23.0",
+      "npm": "npm/11.21.3 node/v24.23.0 win32 x64 workspaces/false",
+      "builtAt": "2026-12-03T02:51:11.760Z",
+      "manifestSha256": "b17e178e1efc03f165db040e88eeb217752f8327aca86646d965fcecfe2ba8e5"
+    },
+    "contextEntries": [
+      ".dockerignore",
+      "app",
+      "Dockerfile",
+      "health.cjs",
+      "verify.cjs"
+    ],
+    "image": {
+      "id": "sha256:6075759dc8e4a17c8f040593059f7b880a182e3d53700aba3cc80de8c0cc8db9",
+      "tag": "nxdemo:sha-118472d8f483c47e636aeb6bcab9d3eeee3136d3-run-local-attempt-1",
+      "size": 67949248,
+      "labels": {
+        "io.github.luidic.nxdemo": "true",
+        "io.github.luidic.nxdemo.artifact": "b17e178e1efc03f165db040e88eeb217752f8327aca86646d965fcecfe2ba8e5",
+        "io.github.luidic.nxdemo.attempt": "1",
+        "io.github.luidic.nxdemo.node": "24.23.0",
+        "io.github.luidic.nxdemo.run": "local",
+        "org.opencontainers.image.created": "2026-12-03T02:51:11.760Z",
+        "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+        "org.opencontainers.image.revision": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+        "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+        "org.opencontainers.image.version": "1.0.0-candidate"
+      },
+      "user": "node",
+      "base": "node:24.23.0-alpine3.24@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c",
+      "configDigest": "sha256:a97da32e717b0642ef084973909b354428bd27f2e49943fad2c48222ec024d1d"
+    },
+    "archive": {
+      "file": "image.tar",
+      "sha256": "d9450d979a256854f4b7da3042e500327a62c6b763fa1dfe79e2bf0c55bbe611",
+      "bytes": 67967488
+    },
+    "security": {
+      "counts": {
+        "MEDIUM": 1
+      },
+      "findings": [
+        {
+          "target": "/scan/image.tar (alpine 3.24.4)",
+          "class": "os-pkgs",
+          "type": "alpine",
+          "id": "CVE-2026-4738",
+          "package": "zlib",
+          "installed": "1.3.2-r1",
+          "fixed": "1.4-r0",
+          "severity": "MEDIUM"
+        }
+      ],
+      "secrets": [],
+      "blockers": 0
+    },
+    "container": {
+      "id": "75fc6a35df02e82f7835420b58c9e3dbfd212b38328878639c744a9babd39eca",
+      "name": "nxdemo-ci-43819b2eb2f8"
+    },
+    "readiness": {
+      "url": "http://127.0.0.1:52979",
+      "health": {
+        "status": "ok",
+        "timestamp": "2026-12-03T12:57:01.660Z",
+        "uptime": 5.303999638
+      },
+      "durationMs": 5269
+    },
+    "imageContentMatchesArtifact": true,
+    "runtimePackages": [
+      "alpine-baselayout-3.7.2-r1",
+      "alpine-baselayout-data-3.7.2-r1",
+      "alpine-keys-2.6-r0",
+      "alpine-release-3.24.4-r0",
+      "apk-tools-3.0.9-r0",
+      "busybox-1.37.0-r32",
+      "busybox-binsh-1.37.0-r32",
+      "ca-certificates-bundle-20261020-r0",
+      "libapk-3.0.9-r0",
+      "libatomic-15.2.0-r5",
+      "libcrypto3-3.5.10-r0",
+      "libgcc-15.2.0-r5",
+      "libssl3-3.5.10-r0",
+      "libstdc++-15.2.0-r5",
+      "musl-1.2.6-r3",
+      "musl-utils-1.2.6-r3",
+      "scanelf-1.3.9-r1",
+      "ssl_client-1.37.0-r32",
+      "zlib-1.3.2-r1"
+    ],
+    "smoke": {
+      "passed": 10,
+      "results": [
+        {
+          "name": "principal",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "health",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "list",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "create",
+          "status": 201,
+          "passed": true
+        },
+        {
+          "name": "read",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "complete",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "statistics",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "delete",
+          "status": 204,
+          "passed": true
+        },
+        {
+          "name": "missing",
+          "status": 404,
+          "passed": true
+        },
+        {
+          "name": "invalid",
+          "status": 400,
+          "passed": true
+        }
+      ],
+      "durationMs": 58
+    },
+    "negative": {
+      "blocked": true,
+      "reason": "Container unhealthy or exited: f31e229ea378a1fadcf975eaf16b9d5ed6e1c3638f32389370b2623eeaf8a212",
+      "state": {
+        "Status": "running",
+        "Running": true,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 33573,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-03T12:57:02.771446234Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 1,
+          "Log": [
+            {
+              "Start": "2026-12-03T12:57:07.932787618Z",
+              "End": "2026-12-03T12:57:08.000897534Z",
+              "ExitCode": 1,
+              "Output": ""
+            }
+          ]
+        }
+      }
+    },
+    "finishedAt": "2026-12-03T12:57:09.342Z",
+    "durationMs": 117034
+  },
+  "note": "Local package built while working tree contained stage05 changes; metadata checkout is integrated stage04 SHA. Published candidate run is definitive remote evidence."
+}

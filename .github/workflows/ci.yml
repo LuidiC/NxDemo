@@ -1,4 +1,4 @@
-name: Continuous Integration
+name: Continuous Integration and Delivery
 on:
   push:
     branches: [main]
@@ -55,7 +55,7 @@ jobs:
       - name: Upload application artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: app-${{ github.sha }}-${{ github.run_id }}
+          name: app-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: artifact/app/
           if-no-files-found: error
           retention-days: 14
@@ -63,7 +63,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: commit-reports-${{ github.run_id }}
+          name: commit-reports-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             reports/
             coverage/unit/
@@ -74,7 +74,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
-      API_ARTIFACT_DIR: /tmp/tp1-app-${{ github.run_id }}
+      API_ARTIFACT_DIR: /tmp/tp1-app-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -86,8 +86,8 @@ jobs:
       - name: Download application from this run
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: app-${{ github.sha }}-${{ github.run_id }}
-          path: /tmp/tp1-app-${{ github.run_id }}
+          name: app-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/tp1-app-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify checkout SHA, run ID and file hashes
         run: node tools/artifact.cjs verify "$API_ARTIFACT_DIR"
       - name: Install isolated runtime dependencies
@@ -102,6 +102,81 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: acceptance-reports-${{ github.run_id }}
+          name: acceptance-reports-${{ github.run_id }}-${{ github.run_attempt }}
           path: reports/
+          retention-days: 14
+
+  release:
+    name: Release Stage
+    needs: [commit, acceptance]
+    if: github.repository == 'LuidiC/NxDemo' && (github.event_name == 'push' || github.event.pull_request.head.repo.full_name == 'LuidiC/NxDemo')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      API_ARTIFACT_DIR: /tmp/tp1-release-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - name: Download the accepted application
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: app-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/tp1-release-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Build, audit, run, smoke, prove negative gate and export candidate
+        run: node tools/release.cjs
+      - name: Upload verified candidate image
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: candidate-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            reports/release/image.tar
+            reports/release/SHA256SUMS
+            reports/release/release.json
+          if-no-files-found: error
+          retention-days: 14
+      - name: Cleanup any remaining containers owned by this run
+        if: always()
+        run: node tools/cleanup.cjs
+      - name: Upload release diagnostics
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            reports/release/*.json
+            reports/release/*.log
+          retention-days: 14
+  publish:
+    name: Publish to GHCR (main only)
+    needs: [commit, acceptance, release]
+    if: github.repository == 'LuidiC/NxDemo' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      packages: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - name: Download verified image archive
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: candidate-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/release
+      - name: Verify archive and load exact image
+        run: node deploy/load.cjs reports/release
+      - name: Publish approved image by immutable identity
+        run: node tools/publish.cjs
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Upload registry publication metadata
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: publication-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/release/publication.json
           retention-days: 14

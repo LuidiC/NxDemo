@@ -1,0 +1,294 @@
+{
+  "rows": [
+    {
+      "id": "R01",
+      "description": "Projeto existente e versionado",
+      "source": "p.1, escolha do projeto",
+      "status": "ATENDIDO",
+      "evidence": "Fork vinculado, quatro commits originais",
+      "relatedFile": "Git/README.md",
+      "action": "Manter procedência",
+      "stage": "1"
+    },
+    {
+      "id": "R02",
+      "description": "Pelo menos 10 classes ou arquivos",
+      "source": "p.1, mínimos",
+      "status": "ATENDIDO",
+      "evidence": "13 arquivos de produção; 10 com lógica; 10 classes por AST",
+      "relatedFile": "evidence/stage02-code-inventory.json",
+      "action": "Manter contagem após evolução",
+      "stage": "2 concluída tecnicamente"
+    },
+    {
+      "id": "R03",
+      "description": "Pelo menos 20 métodos ou funções",
+      "source": "p.1, mínimos",
+      "status": "ATENDIDO",
+      "evidence": "29 métodos + 1 função = 30",
+      "relatedFile": "evidence/stage02-code-inventory.json",
+      "action": "Preservar responsabilidades úteis",
+      "stage": "2 concluída tecnicamente"
+    },
+    {
+      "id": "R04",
+      "description": "Possibilidade de criar casos de teste",
+      "source": "p.1, mínimos",
+      "status": "ATENDIDO",
+      "evidence": "Jest/Nest TestingModule e HTTP executados",
+      "relatedFile": "apps/api*/src",
+      "action": "Ampliar cobertura comportamental",
+      "stage": "3"
+    },
+    {
+      "id": "R05",
+      "description": "Criar Plano de Gerenciamento de Configuração",
+      "source": "p.1, após escolha",
+      "status": "NÃO ATENDIDO",
+      "evidence": "Decisões e roadmap são insumos, não PGC final",
+      "relatedFile": "04-technical-decisions.md",
+      "action": "Redigir conforme modelo",
+      "stage": "6"
+    },
+    {
+      "id": "R06",
+      "description": "Pipeline automático em commits main/master",
+      "source": "p.1, pipeline",
+      "status": "ATENDIDO",
+      "evidence": "Push main118472d disparou run47018188084 aprovado com56/62/4 testes",
+      "relatedFile": ".github/workflows/ci.yml",
+      "action": "Preservar evento; validar lançamento completo após merge05",
+      "stage": "4"
+    },
+    {
+      "id": "R07",
+      "description": "Build na etapa de Commit",
+      "source": "p.1, item 1a",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
+      "stage": "4"
+    },
+    {
+      "id": "R08",
+      "description": "Testes unitários na etapa de Commit",
+      "source": "p.2, item 1b-i",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
+      "stage": "3 e 4"
+    },
+    {
+      "id": "R09",
+      "description": "Testes de integração na etapa de Commit",
+      "source": "p.2, item 1b-ii",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
+      "stage": "3 e 4"
+    },
+    {
+      "id": "R10",
+      "description": "Ao menos um teste de aceitação automatizado",
+      "source": "p.2, item 2a",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
+      "stage": "3 e 4"
+    },
+    {
+      "id": "R11",
+      "description": "Validação funcional e/ou não funcional",
+      "source": "p.2, item 2a",
+      "status": "ATENDIDO",
+      "evidence": "Commit e Aceitação Linux aprovados em run47004880341; testes56/62/4 e relatórios reais; run final registrada no PR#1",
+      "relatedFile": "13-pipeline-execution-and-evidence.md",
+      "action": "Preservar gates e confirmar último SHA no PR",
+      "stage": "3"
+    },
+    {
+      "id": "R12",
+      "description": "Lançamento: entrega do sistema aos usuários",
+      "source": "p.2, item 3a",
+      "status": "ATENDIDO",
+      "evidence": "Imagem candidata remota recuperada e implantada localmente via script em loopback; health e smoke aprovados",
+      "relatedFile": "ci.yml",
+      "action": "Manter imagem e ensaiar demonstração",
+      "stage": "5"
+    },
+    {
+      "id": "R13",
+      "description": "Implantar em servidor gratuito ou container Docker",
+      "source": "p.2, item 3b",
+      "status": "ATENDIDO",
+      "evidence": "Container Docker local persistente comprovado; destino autorizado de demonstração",
+      "relatedFile": "apps/api/Dockerfile",
+      "action": "Publicação oficial e main-release aguardam revisão05",
+      "stage": "5"
+    },
+    {
+      "id": "R14",
+      "description": "Aplicar build, CI, CD, empacotamento e DevOps",
+      "source": "p.1, contexto do trabalho",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "Commit/Aceitação/Release candidato aprovados; Docker, entrega por TAR e implantação/rollback locais; GHCR e release em push main ainda pendentes",
+      "relatedFile": "nx.json; ci.yml; Dockerfile",
+      "action": "Integrar05 somente após aprovação e comprovar publicação",
+      "stage": "4 a 6"
+    },
+    {
+      "id": "R15",
+      "description": "Apresentação de até 10 minutos com PGC oral",
+      "source": "p.2, Apresentação; substituído",
+      "status": "NÃO APLICÁVEL",
+      "evidence": "Orientação posterior substitui por pitch de 7 min sem PGC oral",
+      "relatedFile": "Orientação fornecida, seção 2",
+      "action": "Seguir atualização e manter PGC entregue",
+      "stage": "7"
+    },
+    {
+      "id": "R16",
+      "description": "Abordar tecnologias e pipeline do projeto",
+      "source": "p.2, Apresentação",
+      "status": "NÃO VALIDADO",
+      "evidence": "Apresentação ainda não realizada",
+      "relatedFile": "03-implementation-roadmap.md",
+      "action": "Preparar demonstração coerente com produto",
+      "stage": "7"
+    },
+    {
+      "id": "R17",
+      "description": "Apresentação refletir PGC e incluir lições aprendidas",
+      "source": "p.2, Apresentação",
+      "status": "NÃO ATENDIDO",
+      "evidence": "PGC/apresentação não produzidos",
+      "relatedFile": "03-implementation-roadmap.md",
+      "action": "Registrar lições e coerência sem exigir PGC oral",
+      "stage": "6 e 7"
+    },
+    {
+      "id": "R18",
+      "description": "Ordem por sorteio no início da aula",
+      "source": "p.2, Apresentação",
+      "status": "NÃO APLICÁVEL",
+      "evidence": "Procedimento do professor, sem ação técnica no repo",
+      "relatedFile": "PDF p.2",
+      "action": "Acompanhar orientação institucional",
+      "stage": "7"
+    },
+    {
+      "id": "R19",
+      "description": "Entregar artefatos finais via Canvas",
+      "source": "p.2, Entregáveis",
+      "status": "NÃO VALIDADO",
+      "evidence": "Entrega final fora da Etapa 01",
+      "relatedFile": "03-implementation-roadmap.md",
+      "action": "Validar pacote e enviar pelo responsável",
+      "stage": "7"
+    },
+    {
+      "id": "R20",
+      "description": "PGC em PDF conforme modelo",
+      "source": "p.2, Entregáveis 1",
+      "status": "NÃO ATENDIDO",
+      "evidence": "Modelo localizado; acesso não confirmado",
+      "relatedFile": "04-technical-decisions.md",
+      "action": "Obter modelo, redigir e revisar PDF",
+      "stage": "6"
+    },
+    {
+      "id": "R21",
+      "description": "Repositório completo em ZIP",
+      "source": "p.3, Entregáveis 2",
+      "status": "NÃO ATENDIDO",
+      "evidence": "Fork não substitui arquivo ZIP final",
+      "relatedFile": "Git",
+      "action": "Gerar ZIP da versão aprovada e revisar conteúdo",
+      "stage": "7"
+    },
+    {
+      "id": "R22",
+      "description": "Código-fonte do script de implantação",
+      "source": "p.3, Entregáveis 3",
+      "status": "ATENDIDO",
+      "evidence": "Scripts deploy/load/deploy/health/smoke versionados e efetivamente utilizados",
+      "relatedFile": "ci.yml; Dockerfile",
+      "action": "Entregar código no pacote acadêmico posterior",
+      "stage": "5"
+    },
+    {
+      "id": "R23",
+      "description": "Slides da apresentação em PDF",
+      "source": "p.3, Entregáveis 4",
+      "status": "NÃO ATENDIDO",
+      "evidence": "Slides opcionais no pitch; dispensa da entrega não confirmada",
+      "relatedFile": "03-implementation-roadmap.md",
+      "action": "Planejar PDF e confirmar dispensa se houver",
+      "stage": "7"
+    },
+    {
+      "id": "R24",
+      "description": "Apenas uma equipe usar o projeto público",
+      "source": "p.3, Observações",
+      "status": "NÃO VALIDADO",
+      "evidence": "Uso público confirmado; exclusividade acadêmica não verificável via GitHub",
+      "relatedFile": "Fork público",
+      "action": "Responsável confirmar com turma/professor",
+      "stage": "Antes da 2"
+    },
+    {
+      "id": "U01",
+      "description": "09/12/2026 a partir de 19h; pitch até 7 min",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "NÃO VALIDADO",
+      "evidence": "Planejado, evento futuro",
+      "relatedFile": "03-implementation-roadmap.md",
+      "action": "Ensaiar e cumprir horário/duração",
+      "stage": "7"
+    },
+    {
+      "id": "U02",
+      "description": "Demonstração prática e ao vivo do pipeline",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "NÃO ATENDIDO",
+      "evidence": "Pipeline de CI operacional no fork com runs verdes e bloqueio negativo comprovado; demonstração prática ao vivo ainda futura",
+      "relatedFile": "ci.yml",
+      "action": "Ensaiar demonstração ao vivo com histórico real e complementar lançamento na Etapa 05",
+      "stage": "4, 5 e 7"
+    },
+    {
+      "id": "U03",
+      "description": "Permitir histórico de runs; sem vídeo/screenshots como substitutos",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "NÃO VALIDADO",
+      "evidence": "Links reais de falha disponíveis; demonstração ainda futura",
+      "relatedFile": "05-validation-evidence.md",
+      "action": "Demonstrar ferramenta e runs reais de sucesso",
+      "stage": "7"
+    },
+    {
+      "id": "U04",
+      "description": "Ambientes previamente configurados e testados",
+      "source": "Orientação posterior fornecida, seção 2",
+      "status": "PARCIALMENTE ATENDIDO",
+      "evidence": "CI Linux, Docker local, imagem remota, deploy, restart e rollback validados; ensaio e apresentação ainda futuros",
+      "relatedFile": "05-validation-evidence.md",
+      "action": "Preparar ambiente e ensaiar antes de09/12",
+      "stage": "5 e 7"
+    }
+  ],
+  "counts": {
+    "ATENDIDO": 13,
+    "NÃO ATENDIDO": 6,
+    "PARCIALMENTE ATENDIDO": 2,
+    "NÃO APLICÁVEL": 2,
+    "NÃO VALIDADO": 5
+  },
+  "stage": "05",
+  "date": "2026-12-03",
+  "pipelineEvidence": "stage05-release-validation.json e comentário final PR#2"
+}

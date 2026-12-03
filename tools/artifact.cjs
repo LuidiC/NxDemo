@@ -40,6 +40,7 @@ if (mode === 'pack') {
     }).trim(),
     headSha: process.env.PR_HEAD_SHA || null,
     runId: process.env.GITHUB_RUN_ID || 'local',
+    runAttempt: process.env.GITHUB_RUN_ATTEMPT || '1',
     node: process.version,
     npm: process.env.npm_config_user_agent || null,
     builtAt: new Date().toISOString(),
@@ -82,6 +83,11 @@ if (process.env.GITHUB_SHA && metadata.checkoutSha !== process.env.GITHUB_SHA)
   throw new Error('Checkout SHA mismatch');
 if (process.env.GITHUB_RUN_ID && metadata.runId !== process.env.GITHUB_RUN_ID)
   throw new Error('Run ID mismatch');
+if (
+  process.env.GITHUB_RUN_ATTEMPT &&
+  metadata.runAttempt !== process.env.GITHUB_RUN_ATTEMPT
+)
+  throw new Error('Run attempt mismatch');
 console.log(
   JSON.stringify({
     verified: true,

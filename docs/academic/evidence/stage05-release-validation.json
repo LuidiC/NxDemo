@@ -1,0 +1,1212 @@
+{
+  "stage04Integration": {
+    "before": "2b777cc80649a29b4ffb8cca5384a74710d05e27",
+    "approvedHead": "01c474997d1a839249bf8f78f74f8107f846597e",
+    "merge": {
+      "sha": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+      "merged": true,
+      "message": "Pull Request successfully merged"
+    },
+    "previousRun": "https://github.com/LuidiC/NxDemo/actions/runs/47006879629",
+    "checks": [
+      {
+        "name": "Acceptance Stage",
+        "conclusion": "success"
+      },
+      {
+        "name": "Commit Stage",
+        "conclusion": "success"
+      }
+    ],
+    "mainRun": {
+      "id": 47018188084,
+      "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47018188084",
+      "head_sha": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+      "event": "push",
+      "conclusion": "success",
+      "created_at": "2026-12-03T02:15:08Z",
+      "updated_at": "2026-12-03T02:17:51Z"
+    },
+    "jobs": [
+      {
+        "id": 143952918186,
+        "run_id": 47018188084,
+        "workflow_name": "Continuous Integration",
+        "head_branch": "main",
+        "run_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/runs/47018188084",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOWEw8GM8AAAAhhEM2qg",
+        "head_sha": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/jobs/143952918186",
+        "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47018188084/job/143952918186",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-03T02:15:09Z",
+        "started_at": "2026-12-03T02:15:10Z",
+        "completed_at": "2026-12-03T02:17:06Z",
+        "name": "Commit Stage",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-03T02:15:11Z",
+            "completed_at": "2026-12-03T02:15:12Z"
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-03T02:15:12Z",
+            "completed_at": "2026-12-03T02:15:13Z"
+          },
+          {
+            "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-03T02:15:13Z",
+            "completed_at": "2026-12-03T02:15:18Z"
+          },
+          {
+            "name": "Runtime and checkout",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-03T02:15:18Z",
+            "completed_at": "2026-12-03T02:15:18Z"
+          },
+          {
+            "name": "Reproducible installation",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-03T02:15:18Z",
+            "completed_at": "2026-12-03T02:16:33Z"
+          },
+          {
+            "name": "Formatting",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-03T02:16:33Z",
+            "completed_at": "2026-12-03T02:16:36Z"
+          },
+          {
+            "name": "Lint all projects",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-03T02:16:36Z",
+            "completed_at": "2026-12-03T02:16:40Z"
+          },
+          {
+            "name": "Type checking",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-03T02:16:40Z",
+            "completed_at": "2026-12-03T02:16:44Z"
+          },
+          {
+            "name": "Build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-03T02:16:44Z",
+            "completed_at": "2026-12-03T02:16:47Z"
+          },
+          {
+            "name": "Unit tests and coverage thresholds",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-03T02:16:47Z",
+            "completed_at": "2026-12-03T02:16:52Z"
+          },
+          {
+            "name": "Integration tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11,
+            "started_at": "2026-12-03T02:16:52Z",
+            "completed_at": "2026-12-03T02:16:56Z"
+          },
+          {
+            "name": "Package deployable application",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12,
+            "started_at": "2026-12-03T02:16:56Z",
+            "completed_at": "2026-12-03T02:16:59Z"
+          },
+          {
+            "name": "Build metadata and SHA256 manifest",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-12-03T02:16:59Z",
+            "completed_at": "2026-12-03T02:17:00Z"
+          },
+          {
+            "name": "Validate mandatory reports",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14,
+            "started_at": "2026-12-03T02:17:00Z",
+            "completed_at": "2026-12-03T02:17:00Z"
+          },
+          {
+            "name": "Upload application artifact",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15,
+            "started_at": "2026-12-03T02:17:00Z",
+            "completed_at": "2026-12-03T02:17:01Z"
+          },
+          {
+            "name": "Upload commit reports",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16,
+            "started_at": "2026-12-03T02:17:01Z",
+            "completed_at": "2026-12-03T02:17:01Z"
+          },
+          {
+            "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 31,
+            "started_at": "2026-12-03T02:17:01Z",
+            "completed_at": "2026-12-03T02:17:04Z"
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 32,
+            "started_at": "2026-12-03T02:17:04Z",
+            "completed_at": "2026-12-03T02:17:04Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 33,
+            "started_at": "2026-12-03T02:17:04Z",
+            "completed_at": "2026-12-03T02:17:04Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/LuidiC/NxDemo/check-runs/143952918186",
+        "labels": ["ubuntu-24.04"],
+        "runner_id": 1000000223,
+        "runner_name": "GitHub Actions 1000000223",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      },
+      {
+        "id": 143953808303,
+        "run_id": 47018188084,
+        "workflow_name": "Continuous Integration",
+        "head_branch": "main",
+        "run_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/runs/47018188084",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOWEw8GM8AAAAhhFDLrw",
+        "head_sha": "118472d8f483c47e636aeb6bcab9d3eeee3136d3",
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/jobs/143953808303",
+        "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47018188084/job/143953808303",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-03T02:17:06Z",
+        "started_at": "2026-12-03T02:17:08Z",
+        "completed_at": "2026-12-03T02:17:50Z",
+        "name": "Acceptance Stage",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-03T02:17:09Z",
+            "completed_at": "2026-12-03T02:17:11Z"
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-03T02:17:11Z",
+            "completed_at": "2026-12-03T02:17:13Z"
+          },
+          {
+            "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-03T02:17:13Z",
+            "completed_at": "2026-12-03T02:17:20Z"
+          },
+          {
+            "name": "Install test runner",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-03T02:17:20Z",
+            "completed_at": "2026-12-03T02:17:37Z"
+          },
+          {
+            "name": "Download application from this run",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-03T02:17:37Z",
+            "completed_at": "2026-12-03T02:17:38Z"
+          },
+          {
+            "name": "Verify checkout SHA, run ID and file hashes",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-03T02:17:38Z",
+            "completed_at": "2026-12-03T02:17:38Z"
+          },
+          {
+            "name": "Install isolated runtime dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-03T02:17:38Z",
+            "completed_at": "2026-12-03T02:17:40Z"
+          },
+          {
+            "name": "Check isolated dependency resolution",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-03T02:17:40Z",
+            "completed_at": "2026-12-03T02:17:40Z"
+          },
+          {
+            "name": "Acceptance against verified artifact without build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-03T02:17:40Z",
+            "completed_at": "2026-12-03T02:17:46Z"
+          },
+          {
+            "name": "Validate acceptance report",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-03T02:17:46Z",
+            "completed_at": "2026-12-03T02:17:46Z"
+          },
+          {
+            "name": "Upload acceptance reports",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11,
+            "started_at": "2026-12-03T02:17:46Z",
+            "completed_at": "2026-12-03T02:17:47Z"
+          },
+          {
+            "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21,
+            "started_at": "2026-12-03T02:17:47Z",
+            "completed_at": "2026-12-03T02:17:47Z"
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 22,
+            "started_at": "2026-12-03T02:17:47Z",
+            "completed_at": "2026-12-03T02:17:48Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 23,
+            "started_at": "2026-12-03T02:17:48Z",
+            "completed_at": "2026-12-03T02:17:48Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/LuidiC/NxDemo/check-runs/143953808303",
+        "labels": ["ubuntu-24.04"],
+        "runner_id": 1000000224,
+        "runner_name": "GitHub Actions 1000000224",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      }
+    ]
+  },
+  "candidateRun": {
+    "id": 47111066804,
+    "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47111066804",
+    "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-03T12:59:29Z",
+    "updated_at": "2026-12-03T13:02:01Z",
+    "run_attempt": 1,
+    "jobs": [
+      {
+        "id": 144269683080,
+        "run_id": 47111066804,
+        "workflow_name": "Continuous Integration and Delivery",
+        "head_branch": "cd/05-continuous-delivery",
+        "run_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/runs/47111066804",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOWEw8GM8AAAAhlySpiA",
+        "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e",
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/jobs/144269683080",
+        "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47111066804/job/144269683080",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-03T12:59:29Z",
+        "started_at": "2026-12-03T12:59:31Z",
+        "completed_at": "2026-12-03T13:00:16Z",
+        "name": "Commit Stage",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-03T12:59:32Z",
+            "completed_at": "2026-12-03T12:59:34Z"
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-03T12:59:34Z",
+            "completed_at": "2026-12-03T12:59:40Z"
+          },
+          {
+            "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-03T12:59:40Z",
+            "completed_at": "2026-12-03T12:59:44Z"
+          },
+          {
+            "name": "Runtime and checkout",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-03T12:59:44Z",
+            "completed_at": "2026-12-03T12:59:45Z"
+          },
+          {
+            "name": "Reproducible installation",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-03T12:59:45Z",
+            "completed_at": "2026-12-03T12:59:55Z"
+          },
+          {
+            "name": "Formatting",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-03T12:59:55Z",
+            "completed_at": "2026-12-03T12:59:57Z"
+          },
+          {
+            "name": "Lint all projects",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-03T12:59:57Z",
+            "completed_at": "2026-12-03T13:00:00Z"
+          },
+          {
+            "name": "Type checking",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-03T13:00:00Z",
+            "completed_at": "2026-12-03T13:00:02Z"
+          },
+          {
+            "name": "Build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-03T13:00:02Z",
+            "completed_at": "2026-12-03T13:00:04Z"
+          },
+          {
+            "name": "Unit tests and coverage thresholds",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-03T13:00:04Z",
+            "completed_at": "2026-12-03T13:00:08Z"
+          },
+          {
+            "name": "Integration tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11,
+            "started_at": "2026-12-03T13:00:08Z",
+            "completed_at": "2026-12-03T13:00:11Z"
+          },
+          {
+            "name": "Package deployable application",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12,
+            "started_at": "2026-12-03T13:00:11Z",
+            "completed_at": "2026-12-03T13:00:13Z"
+          },
+          {
+            "name": "Build metadata and SHA256 manifest",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-12-03T13:00:13Z",
+            "completed_at": "2026-12-03T13:00:13Z"
+          },
+          {
+            "name": "Validate mandatory reports",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14,
+            "started_at": "2026-12-03T13:00:13Z",
+            "completed_at": "2026-12-03T13:00:13Z"
+          },
+          {
+            "name": "Upload application artifact",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15,
+            "started_at": "2026-12-03T13:00:13Z",
+            "completed_at": "2026-12-03T13:00:14Z"
+          },
+          {
+            "name": "Upload commit reports",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16,
+            "started_at": "2026-12-03T13:00:14Z",
+            "completed_at": "2026-12-03T13:00:14Z"
+          },
+          {
+            "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 31,
+            "started_at": "2026-12-03T13:00:14Z",
+            "completed_at": "2026-12-03T13:00:15Z"
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 32,
+            "started_at": "2026-12-03T13:00:15Z",
+            "completed_at": "2026-12-03T13:00:15Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 33,
+            "started_at": "2026-12-03T13:00:15Z",
+            "completed_at": "2026-12-03T13:00:15Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/LuidiC/NxDemo/check-runs/144269683080",
+        "labels": ["ubuntu-24.04"],
+        "runner_id": 1000000225,
+        "runner_name": "GitHub Actions 1000000225",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      },
+      {
+        "id": 144270147100,
+        "run_id": 47111066804,
+        "workflow_name": "Continuous Integration and Delivery",
+        "head_branch": "cd/05-continuous-delivery",
+        "run_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/runs/47111066804",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOWEw8GM8AAAAhlyu-HA",
+        "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e",
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/jobs/144270147100",
+        "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47111066804/job/144270147100",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-03T13:00:16Z",
+        "started_at": "2026-12-03T13:00:19Z",
+        "completed_at": "2026-12-03T13:00:56Z",
+        "name": "Acceptance Stage",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-03T13:00:20Z",
+            "completed_at": "2026-12-03T13:00:23Z"
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-03T13:00:23Z",
+            "completed_at": "2026-12-03T13:00:27Z"
+          },
+          {
+            "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-03T13:00:27Z",
+            "completed_at": "2026-12-03T13:00:34Z"
+          },
+          {
+            "name": "Install test runner",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-03T13:00:34Z",
+            "completed_at": "2026-12-03T13:00:45Z"
+          },
+          {
+            "name": "Download application from this run",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-03T13:00:45Z",
+            "completed_at": "2026-12-03T13:00:47Z"
+          },
+          {
+            "name": "Verify checkout SHA, run ID and file hashes",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-03T13:00:47Z",
+            "completed_at": "2026-12-03T13:00:47Z"
+          },
+          {
+            "name": "Install isolated runtime dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-03T13:00:47Z",
+            "completed_at": "2026-12-03T13:00:48Z"
+          },
+          {
+            "name": "Check isolated dependency resolution",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-03T13:00:48Z",
+            "completed_at": "2026-12-03T13:00:48Z"
+          },
+          {
+            "name": "Acceptance against verified artifact without build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-03T13:00:48Z",
+            "completed_at": "2026-12-03T13:00:52Z"
+          },
+          {
+            "name": "Validate acceptance report",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-03T13:00:52Z",
+            "completed_at": "2026-12-03T13:00:52Z"
+          },
+          {
+            "name": "Upload acceptance reports",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11,
+            "started_at": "2026-12-03T13:00:52Z",
+            "completed_at": "2026-12-03T13:00:53Z"
+          },
+          {
+            "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21,
+            "started_at": "2026-12-03T13:00:53Z",
+            "completed_at": "2026-12-03T13:00:53Z"
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 22,
+            "started_at": "2026-12-03T13:00:53Z",
+            "completed_at": "2026-12-03T13:00:54Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 23,
+            "started_at": "2026-12-03T13:00:54Z",
+            "completed_at": "2026-12-03T13:00:54Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/LuidiC/NxDemo/check-runs/144270147100",
+        "labels": ["ubuntu-24.04"],
+        "runner_id": 1000000226,
+        "runner_name": "GitHub Actions 1000000226",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      },
+      {
+        "id": 144270553684,
+        "run_id": 47111066804,
+        "workflow_name": "Continuous Integration and Delivery",
+        "head_branch": "cd/05-continuous-delivery",
+        "run_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/runs/47111066804",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOWEw8GM8AAAAhlzHyVA",
+        "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e",
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/jobs/144270553684",
+        "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47111066804/job/144270553684",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-03T13:00:56Z",
+        "started_at": "2026-12-03T13:00:58Z",
+        "completed_at": "2026-12-03T13:02:01Z",
+        "name": "Release Stage",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-03T13:00:58Z",
+            "completed_at": "2026-12-03T13:01:00Z"
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-03T13:01:00Z",
+            "completed_at": "2026-12-03T13:01:00Z"
+          },
+          {
+            "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-03T13:01:00Z",
+            "completed_at": "2026-12-03T13:01:06Z"
+          },
+          {
+            "name": "Download the accepted application",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-03T13:01:06Z",
+            "completed_at": "2026-12-03T13:01:06Z"
+          },
+          {
+            "name": "Build, audit, run, smoke, prove negative gate and export candidate",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-03T13:01:06Z",
+            "completed_at": "2026-12-03T13:01:52Z"
+          },
+          {
+            "name": "Upload verified candidate image",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-03T13:01:52Z",
+            "completed_at": "2026-12-03T13:01:57Z"
+          },
+          {
+            "name": "Cleanup any remaining containers owned by this run",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-03T13:01:57Z",
+            "completed_at": "2026-12-03T13:01:57Z"
+          },
+          {
+            "name": "Upload release diagnostics",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-03T13:01:57Z",
+            "completed_at": "2026-12-03T13:01:58Z"
+          },
+          {
+            "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15,
+            "started_at": "2026-12-03T13:01:58Z",
+            "completed_at": "2026-12-03T13:01:58Z"
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16,
+            "started_at": "2026-12-03T13:01:58Z",
+            "completed_at": "2026-12-03T13:01:59Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17,
+            "started_at": "2026-12-03T13:01:59Z",
+            "completed_at": "2026-12-03T13:01:59Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/LuidiC/NxDemo/check-runs/144270553684",
+        "labels": ["ubuntu-24.04"],
+        "runner_id": 1000000227,
+        "runner_name": "GitHub Actions 1000000227",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      },
+      {
+        "id": 144271208872,
+        "run_id": 47111066804,
+        "workflow_name": "Continuous Integration and Delivery",
+        "head_branch": "cd/05-continuous-delivery",
+        "run_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/runs/47111066804",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOWEw8GM8AAAAhlzvxqA",
+        "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e",
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/jobs/144271208872",
+        "html_url": "https://github.com/LuidiC/NxDemo/actions/runs/47111066804/job/144271208872",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-12-03T13:02:01Z",
+        "started_at": "2026-12-03T13:02:01Z",
+        "completed_at": "2026-12-03T13:02:01Z",
+        "name": "Publish to GHCR (main only)",
+        "steps": [],
+        "check_run_url": "https://api.github.com/repos/LuidiC/NxDemo/check-runs/144271208872",
+        "labels": ["ubuntu-24.04"],
+        "runner_id": null,
+        "runner_name": null,
+        "runner_group_id": null,
+        "runner_group_name": null
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15723180792,
+        "node_id": "MDg6QXJ0aWZhY3QxNTcyMzE4MDc5Mg==",
+        "name": "candidate-a977cdb783c5f195bda034cce1391354956e57a8-47111066804-1",
+        "size_in_bytes": 67645316,
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15723180792",
+        "archive_download_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15723180792/zip",
+        "expired": false,
+        "digest": "sha256:9e61619e7ce0fc02370c56c52d400a0df5e153539428d7e1ed9d7d5efb57eb4c",
+        "created_at": "2026-12-03T13:01:57Z",
+        "updated_at": "2026-12-03T13:01:57Z",
+        "expires_at": "2026-12-17T13:01:52Z",
+        "workflow_run": {
+          "id": 47111066804,
+          "repository_id": 1481391128,
+          "head_repository_id": 1481391128,
+          "head_branch": "cd/05-continuous-delivery",
+          "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e"
+        }
+      },
+      {
+        "id": 15722685721,
+        "node_id": "MDg6QXJ0aWZhY3QxNTcyMjY4NTcyMQ==",
+        "name": "acceptance-reports-47111066804-1",
+        "size_in_bytes": 829,
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15722685721",
+        "archive_download_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15722685721/zip",
+        "expired": false,
+        "digest": "sha256:f0ef8badcf2d53c7673f8a5e2585a3b681835f76937972b16d646b89b7686c2d",
+        "created_at": "2026-12-03T13:00:53Z",
+        "updated_at": "2026-12-03T13:00:53Z",
+        "expires_at": "2026-12-17T13:00:52Z",
+        "workflow_run": {
+          "id": 47111066804,
+          "repository_id": 1481391128,
+          "head_repository_id": 1481391128,
+          "head_branch": "cd/05-continuous-delivery",
+          "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e"
+        }
+      },
+      {
+        "id": 15722382836,
+        "node_id": "MDg6QXJ0aWZhY3QxNTcyMjM4MjgzNg==",
+        "name": "release-reports-47111066804-1",
+        "size_in_bytes": 27792,
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15722382836",
+        "archive_download_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15722382836/zip",
+        "expired": false,
+        "digest": "sha256:76703bc6db5d9e2f49f75aa47ea576045e19234f981b32aa99cd37e788a4501b",
+        "created_at": "2026-12-03T13:01:58Z",
+        "updated_at": "2026-12-03T13:01:58Z",
+        "expires_at": "2026-12-17T13:01:58Z",
+        "workflow_run": {
+          "id": 47111066804,
+          "repository_id": 1481391128,
+          "head_repository_id": 1481391128,
+          "head_branch": "cd/05-continuous-delivery",
+          "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e"
+        }
+      },
+      {
+        "id": 15722216151,
+        "node_id": "MDg6QXJ0aWZhY3QxNTcyMjIxNjE1MQ==",
+        "name": "app-a977cdb783c5f195bda034cce1391354956e57a8-47111066804-1",
+        "size_in_bytes": 24438,
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15722216151",
+        "archive_download_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15722216151/zip",
+        "expired": false,
+        "digest": "sha256:0305e3b0f8b0c30a4b04521e25a30be5110dde253a553646db103d936b556485",
+        "created_at": "2026-12-03T13:00:14Z",
+        "updated_at": "2026-12-03T13:00:14Z",
+        "expires_at": "2026-12-17T13:00:13Z",
+        "workflow_run": {
+          "id": 47111066804,
+          "repository_id": 1481391128,
+          "head_repository_id": 1481391128,
+          "head_branch": "cd/05-continuous-delivery",
+          "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e"
+        }
+      },
+      {
+        "id": 15721926118,
+        "node_id": "MDg6QXJ0aWZhY3QxNTcyMTkyNjExOA==",
+        "name": "commit-reports-47111066804-1",
+        "size_in_bytes": 78552,
+        "url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15721926118",
+        "archive_download_url": "https://api.github.com/repos/LuidiC/NxDemo/actions/artifacts/15721926118/zip",
+        "expired": false,
+        "digest": "sha256:facadbff2a028d0b3f2f6547f29ffd68adaacc1b1c7367ee5f9620bde367becb",
+        "created_at": "2026-12-03T13:00:14Z",
+        "updated_at": "2026-12-03T13:00:14Z",
+        "expires_at": "2026-12-17T13:00:14Z",
+        "workflow_run": {
+          "id": 47111066804,
+          "repository_id": 1481391128,
+          "head_repository_id": 1481391128,
+          "head_branch": "cd/05-continuous-delivery",
+          "head_sha": "87236f016258feae2fefbf3c39f3608d9a6b768e"
+        }
+      }
+    ]
+  },
+  "remoteRelease": {
+    "startedAt": "2026-12-03T13:01:06.567Z",
+    "status": "success",
+    "commands": [
+      {
+        "command": [
+          "/opt/hostedtoolcache/node/24.23.0/x64/bin/node",
+          "tools/artifact.cjs",
+          "verify",
+          "/tmp/tp1-release-47111066804-1"
+        ],
+        "exitCode": 0,
+        "durationMs": 29
+      },
+      {
+        "command": [
+          "docker",
+          "build",
+          "--pull",
+          "--tag",
+          "nxdemo:sha-a977cdb783c5f195bda034cce1391354956e57a8-run-47111066804-attempt-1",
+          "--build-arg",
+          "REVISION=a977cdb783c5f195bda034cce1391354956e57a8",
+          "--build-arg",
+          "VERSION=1.0.0-candidate",
+          "--build-arg",
+          "CREATED=2026-12-03T13:00:13.279Z",
+          "--build-arg",
+          "RUN_ID=47111066804",
+          "--build-arg",
+          "RUN_ATTEMPT=1",
+          "--build-arg",
+          "ARTIFACT_HASH=2b222baaf73e38b96261c3f13b3e3875a94f549a38ef5aaa8ecf5a4164459d4c",
+          "/home/runner/work/NxDemo/NxDemo/reports/release/context"
+        ],
+        "exitCode": 0,
+        "durationMs": 13436
+      },
+      {
+        "command": [
+          "docker",
+          "save",
+          "--output",
+          "/home/runner/work/NxDemo/NxDemo/reports/release/image.tar",
+          "nxdemo:sha-a977cdb783c5f195bda034cce1391354956e57a8-run-47111066804-attempt-1"
+        ],
+        "exitCode": 0,
+        "durationMs": 1997
+      },
+      {
+        "command": [
+          "docker",
+          "run",
+          "--rm",
+          "--mount",
+          "type=bind,src=/home/runner/work/NxDemo/NxDemo/reports/release,dst=/scan",
+          "aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
+          "image",
+          "--input",
+          "/scan/image.tar",
+          "--cache-dir",
+          "/scan/cache",
+          "--scanners",
+          "vuln,secret",
+          "--ignorefile",
+          "/dev/null",
+          "--format",
+          "json",
+          "--output",
+          "/scan/trivy.json"
+        ],
+        "exitCode": 0,
+        "durationMs": 18298
+      },
+      {
+        "command": [
+          "tar",
+          "-xOf",
+          "/home/runner/work/NxDemo/NxDemo/reports/release/image.tar",
+          "manifest.json"
+        ],
+        "exitCode": 0,
+        "durationMs": 2
+      },
+      {
+        "command": [
+          "tar",
+          "-xOf",
+          "/home/runner/work/NxDemo/NxDemo/reports/release/image.tar",
+          "blobs/sha256/d6c8c833b43c8f27c3560ea15da2470bc3962313264829ce54fdad3294198030"
+        ],
+        "exitCode": 0,
+        "durationMs": 1
+      }
+    ],
+    "publication": "not-requested",
+    "cleanup": [
+      {
+        "id": "137c660b442c9bdb35309a4b8b1a29962c4e629fa25c87c9afe8eef420d64d5d",
+        "removed": true
+      },
+      {
+        "id": "d685d6506f2b3dceccae9d14dc78bb13182475d703c629ef69338561c3120629",
+        "removed": true
+      }
+    ],
+    "scanner": "aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
+    "artifact": {
+      "checkoutSha": "a977cdb783c5f195bda034cce1391354956e57a8",
+      "headSha": "87236f016258feae2fefbf3c39f3608d9a6b768e",
+      "runId": "47111066804",
+      "runAttempt": "1",
+      "node": "v24.23.0",
+      "npm": "npm/11.21.3 node/v24.23.0 linux x64 workspaces/false ci/github-actions/dotcom-hosted",
+      "builtAt": "2026-12-03T13:00:13.279Z",
+      "manifestSha256": "2b222baaf73e38b96261c3f13b3e3875a94f549a38ef5aaa8ecf5a4164459d4c"
+    },
+    "contextEntries": [
+      ".dockerignore",
+      "Dockerfile",
+      "app",
+      "health.cjs",
+      "verify.cjs"
+    ],
+    "image": {
+      "id": "sha256:d6c8c833b43c8f27c3560ea15da2470bc3962313264829ce54fdad3294198030",
+      "tag": "nxdemo:sha-a977cdb783c5f195bda034cce1391354956e57a8-run-47111066804-attempt-1",
+      "size": 188639923,
+      "labels": {
+        "io.github.luidic.nxdemo": "true",
+        "io.github.luidic.nxdemo.artifact": "2b222baaf73e38b96261c3f13b3e3875a94f549a38ef5aaa8ecf5a4164459d4c",
+        "io.github.luidic.nxdemo.attempt": "1",
+        "io.github.luidic.nxdemo.node": "24.23.0",
+        "io.github.luidic.nxdemo.run": "47111066804",
+        "org.opencontainers.image.created": "2026-12-03T13:00:13.279Z",
+        "org.opencontainers.image.description": "NxDemo academic delivery of a verified application artifact",
+        "org.opencontainers.image.revision": "a977cdb783c5f195bda034cce1391354956e57a8",
+        "org.opencontainers.image.source": "https://github.com/LuidiC/NxDemo",
+        "org.opencontainers.image.version": "1.0.0-candidate"
+      },
+      "user": "node",
+      "base": "node:24.23.0-alpine3.24@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c",
+      "configDigest": "sha256:d6c8c833b43c8f27c3560ea15da2470bc3962313264829ce54fdad3294198030"
+    },
+    "archive": {
+      "file": "image.tar",
+      "sha256": "0e4e8f4234bd373b87ab89d9648cd7d4b4b1cc319598fceea5207fd087c0b122",
+      "bytes": 194568192
+    },
+    "security": {
+      "counts": {
+        "MEDIUM": 1
+      },
+      "findings": [
+        {
+          "target": "/scan/image.tar (alpine 3.24.4)",
+          "class": "os-pkgs",
+          "type": "alpine",
+          "id": "CVE-2026-4738",
+          "package": "zlib",
+          "installed": "1.3.2-r1",
+          "fixed": "1.4-r0",
+          "severity": "MEDIUM"
+        }
+      ],
+      "secrets": [],
+      "blockers": 0
+    },
+    "container": {
+      "id": "137c660b442c9bdb35309a4b8b1a29962c4e629fa25c87c9afe8eef420d64d5d",
+      "name": "nxdemo-ci-4c2a7105e57b"
+    },
+    "readiness": {
+      "url": "http://127.0.0.1:32768",
+      "health": {
+        "status": "ok",
+        "timestamp": "2026-12-03T13:01:45.899Z",
+        "uptime": 5.191205547
+      },
+      "durationMs": 5199
+    },
+    "imageContentMatchesArtifact": true,
+    "runtimePackages": [
+      "alpine-baselayout-3.7.2-r1",
+      "alpine-baselayout-data-3.7.2-r1",
+      "alpine-keys-2.6-r0",
+      "alpine-release-3.24.4-r0",
+      "apk-tools-3.0.9-r0",
+      "busybox-1.37.0-r32",
+      "busybox-binsh-1.37.0-r32",
+      "ca-certificates-bundle-20261020-r0",
+      "libapk-3.0.9-r0",
+      "libatomic-15.2.0-r5",
+      "libcrypto3-3.5.10-r0",
+      "libgcc-15.2.0-r5",
+      "libssl3-3.5.10-r0",
+      "libstdc++-15.2.0-r5",
+      "musl-1.2.6-r3",
+      "musl-utils-1.2.6-r3",
+      "scanelf-1.3.9-r1",
+      "ssl_client-1.37.0-r32",
+      "zlib-1.3.2-r1"
+    ],
+    "smoke": {
+      "passed": 10,
+      "results": [
+        {
+          "name": "principal",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "health",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "list",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "create",
+          "status": 201,
+          "passed": true
+        },
+        {
+          "name": "read",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "complete",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "statistics",
+          "status": 200,
+          "passed": true
+        },
+        {
+          "name": "delete",
+          "status": 204,
+          "passed": true
+        },
+        {
+          "name": "missing",
+          "status": 404,
+          "passed": true
+        },
+        {
+          "name": "invalid",
+          "status": 400,
+          "passed": true
+        }
+      ],
+      "durationMs": 33
+    },
+    "negative": {
+      "blocked": true,
+      "reason": "Container unhealthy or exited: d685d6506f2b3dceccae9d14dc78bb13182475d703c629ef69338561c3120629",
+      "state": {
+        "Status": "running",
+        "Running": true,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 3080,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-03T13:01:46.490084707Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 1,
+          "Log": [
+            {
+              "Start": "2026-12-03T13:01:51.588315358Z",
+              "End": "2026-12-03T13:01:51.64194374Z",
+              "ExitCode": 1,
+              "Output": ""
+            }
+          ]
+        }
+      }
+    },
+    "finishedAt": "2026-12-03T13:01:52.120Z",
+    "durationMs": 45553
+  },
+  "publication": "Skipped in PR; pending approved stage05 merge and real push main",
+  "finalRunRecord": "Final SHA/run/artifacts and final local deployment are recorded in closing PR#2 comment to avoid self-referential commits."
+}

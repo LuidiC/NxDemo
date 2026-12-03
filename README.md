@@ -81,3 +81,7 @@ Use `npm run test:unit`, `npm run test:integration`, `npm run test:acceptance`, 
 ## CI - Etapa 04
 
 Versão atual padronizada: Node24.23.0/npm11.21.3; .nvmrc é a referência, versões anteriores acima são snapshots. Novo workflow Commit → Aceitação em PR para main e push main, sem Nx Cloud. Execute npm ci, npm run typecheck, npm run test:coverage e npm run test:integration. Para pacote pronto, defina API_ARTIFACT_DIR com caminho absoluto fora do checkout, verifique com node tools/artifact.cjs verify e execute npm run test:acceptance:artifact; esse modo não reconstrói. Detalhes em docs/academic/12-continuous-integration-architecture.md. Docker/deploy ainda não implementados.
+
+## Entrega Docker — Etapa 05
+
+CI da Etapa04 integrado e validado em push main. Etapa05 acrescenta Release candidato em PR: imagem Node24.23.0 a partir do pacote aceito, sem recompilação, auditoria Trivy, health,10 smoke tests, negativo e cleanup. Imagem exportada com checksum; publicação GHCR somente após push main autorizado. [Implantação e rollback](deploy/README.md), [arquitetura](docs/academic/15-continuous-delivery-architecture.md), [segurança](docs/academic/16-docker-packaging-and-security.md), [demonstração](docs/academic/17-deployment-and-rollback-guide.md). Implantação local validada em http://127.0.0.1:3105/api; dados em memória. Etapa05 aguarda revisão, sem merge ou publicação oficial.
