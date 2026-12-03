@@ -22,7 +22,7 @@ if (category === 'artifact') {
 }
 const selected =
   category === 'all'
-    ? Object.keys(targets)
+    ? ['unit', 'integration', 'acceptance']
     : [category === 'coverage' ? 'unit' : category];
 for (const name of selected) {
   const args = [
