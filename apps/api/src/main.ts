@@ -18,7 +18,7 @@ async function bootstrap() {
   await app.listen(port);
   if (process.send) process.send({ type: 'ready', url: await app.getUrl() });
   Logger.log(
-    `ðŸš€ Application is running on: http://localhost:${port}/${globalPrefix}`,
+    `Application is running on: ${await app.getUrl()}/${globalPrefix}`,
   );
 }
 

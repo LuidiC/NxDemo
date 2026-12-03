@@ -8,7 +8,18 @@ const targets = {
   unit: 'api:test-unit',
   integration: 'api:test-integration',
   acceptance: 'api-e2e:e2e',
+  artifact: 'api-e2e:acceptance-artifact',
 };
+if (category === 'artifact') {
+  if (!process.env.API_ARTIFACT_DIR)
+    throw new Error('API_ARTIFACT_DIR is required');
+  const verified = spawnSync(
+    process.execPath,
+    ['tools/artifact.cjs', 'verify', process.env.API_ARTIFACT_DIR],
+    { stdio: 'inherit' },
+  );
+  if (verified.status !== 0) process.exit(verified.status || 1);
+}
 const selected =
   category === 'all'
     ? Object.keys(targets)
@@ -24,7 +35,11 @@ for (const name of selected) {
     '--skip-nx-cache',
     '--runInBand',
     '--json',
-    '--outputFile=' + path.resolve('reports', name + '.json'),
+    '--outputFile=' +
+      path.resolve(
+        'reports',
+        (name === 'artifact' ? 'acceptance' : name) + '.json',
+      ),
     ...process.argv.slice(3),
   ];
   if (category === 'coverage') args.push('--coverage');

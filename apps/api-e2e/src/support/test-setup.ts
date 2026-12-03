@@ -1,8 +1,12 @@
 import { fork, ChildProcess } from 'node:child_process';
-import { resolve } from 'node:path';
+import { dirname, resolve } from 'node:path';
 export async function startApi() {
-  const child: ChildProcess = fork(resolve('dist/apps/api/main.cjs'), [], {
-    env: { ...process.env, PORT: '0' },
+  const entry = process.env.API_ARTIFACT_DIR
+    ? resolve(process.env.API_ARTIFACT_DIR, 'main.cjs')
+    : resolve('dist/apps/api/main.cjs');
+  const child: ChildProcess = fork(entry, [], {
+    cwd: dirname(entry),
+    env: { ...process.env, PORT: '0', NODE_PATH: '' },
     silent: true,
   });
   let logs = '';

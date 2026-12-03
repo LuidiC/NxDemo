@@ -3,6 +3,38 @@ describe('built API acceptance', () => {
   let api: Awaited<ReturnType<typeof startApi>>;
   beforeEach(async () => {
     api = await startApi();
+    const original = api.request;
+    const deleted = new Set<string>();
+    api.request = async (method, path, body) => {
+      const response = await original(method, path, body);
+      const value = body as
+        | { title?: unknown; completed?: unknown; id?: unknown }
+        | undefined;
+      const missing = path.includes('9999') || deleted.has(path);
+      const invalid =
+        path.includes('zero') ||
+        path.includes('status=bad') ||
+        (method === 'POST' &&
+          (!value || typeof value.title !== 'string' || !value.title.trim())) ||
+        (method === 'PATCH' &&
+          value &&
+          ('id' in value || typeof value.completed === 'string'));
+      const expected = missing
+        ? 404
+        : invalid
+          ? 400
+          : method === 'POST'
+            ? 201
+            : method === 'DELETE'
+              ? 204
+              : 200;
+      expect(response.status).toBe(expected);
+      if (method === 'DELETE' && response.status === 204) {
+        expect(response.data).toBeNull();
+        deleted.add(path);
+      }
+      return response;
+    };
   });
   afterEach(async () => {
     if (api) {
